@@ -1,0 +1,214 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page-sections-allergy-uk-template",
+      "blocks": {
+        "full_width_image_hx7yfi": {
+          "type": "full-width-image",
+          "settings": {
+            "image": "shopify://shop_images/allergy-uk-approved.jpg",
+            "color_overlay_background": "rgba(0,0,0,0)",
+            "color_overlay_text": "#333333",
+            "overlay_title": "",
+            "overlay_text": "",
+            "overlay_url_text": "Shop Now",
+            "overlay_url": "shopify://collections/cotton-comfort",
+            "overlay_url_style": "button_1",
+            "overlay_position_x": 50,
+            "overlay_position_y": 100
+          }
+        },
+        "richtext_WBrqxH": {
+          "type": "richtext",
+          "settings": {
+            "title": "",
+            "text": "<p>We are proud that our entire <a href=\"https://eczemaclothing.com/collections/cotton-comfort\"><span style=\"text-decoration:underline\"><strong>Cotton Comfort range</strong></span></a><strong> </strong>has been scientifically assessed and approved by dermatologists on behalf of Allergy UK. Our garments are specially designed for individuals with eczema, sensitive skin  [1], and allergies to dust mites, latex, synthetic fibres, and other irritants.</p><p>Cotton Comfort products are ideal for adults and children with eczema and allergies. They work to reduce irritation and itching, prevent skin damage from scratching, and offer protection from allergens.</p><p>Be sure to find us on the <a href=\"https://www.allergyuk.org/our-services/allergyuk-products/eczema-clothing-nightwear/\"><span style=\"text-decoration:underline\"><strong>Allergy UK site</strong></span></a>.</p><p><em>[1] By sensitive skin, we mean skin that may become irritated, itchy, red or sore (including stinging, burning sensations) as a result of contact or exposure to allergens.</em></p>",
+            "richtext_background_colour": "#ffffff",
+            "richtext_text_colour": "#333333",
+            "align": "left"
+          }
+        },
+        "richtext_zbABf6": {
+          "type": "richtext",
+          "settings": {
+            "title": "",
+            "text": "<h2><strong>Why Cotton Comfort is Perfect for Eczema, Sensitive Skin & Allergies</strong></h2>",
+            "richtext_background_colour": "#f2f2f2",
+            "richtext_text_colour": "#333333",
+            "align": "left"
+          }
+        },
+        "image_with_text_qQUcKQ": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/organic-cotton-icon_2bc9a4f6-a8a2-4f55-bfae-1e19411ccd61.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "center",
+            "title": "",
+            "text": "<h3>100% Organic Cotton</h3><p>Our <a href=\"https://eczemaclothing.com/collections/cotton-comfort\"><span style=\"text-decoration:underline\"><strong>Cotton Comfort garments</strong></span></a> are made from 100% organic cotton. This makes them perfect for those with cotton allergies, sensitivities to synthetic fibres, or latex allergies.</p><p>Unlike many clothing brands that use small amounts of non-cotton fabrics, we ensure every item is entirely free from irritants, offering true comfort and peace of mind.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_iKVfff": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/chemical-free-icon.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "center",
+            "title": "",
+            "text": "<h3>Chemical-Free for Sensitive Skin</h3><p>Our cotton is GOTS and Oeko-Tex certified, meaning it’s made without harsh chemicals or artificial dyes that could irritate sensitive skin. If you're looking for <a href=\"https://eczemaclothing.com/\"><span style=\"text-decoration:underline\"><strong>hypoallergenic clothing</strong></span></a> that’s safe for allergy sufferers, our garments are the ideal choice, made with pure, natural materials to protect your skin.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_6bhR9r": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/washable-at-60-icon.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "center",
+            "title": "",
+            "text": "<h3>Washable at 60°C to Remove Allergens</h3><p>Cotton Comfort is fully washable at 60°C - temperature proven to remove allergens like dust mites, dead skin, and cream residue. Unlike fabrics such as silk or bamboo, which require cooler wash cycles, our clothing ensures that allergens are effectively eliminated, providing relief for those with allergies or sensitive skin.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_QMrqPG": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/latex-free-icon.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "center",
+            "title": "",
+            "text": "<h3>Latex Free Clothing</h3><p>Our clothing contains no latex or exposed elastic, making it safe for those with latex allergies. With our hypoallergenic clothing, you can rest easy knowing there’s nothing to irritate your skin.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_CrQKm7": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/flat-seams-icon.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "center",
+            "title": "",
+            "text": "<h3> Flat Seams to Prevent Irritation</h3><p>All seams in our garments are flat, ensuring a smooth feel against your skin and eliminating irritation from rough internal edges. This thoughtful design detail makes our allergy clothing suitable for even the most sensitive skin.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_qCfQjR": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/no-internal-label-icon.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "center",
+            "title": "",
+            "text": "<h3>No Internal Labels for Comfort</h3><p>To further prevent discomfort, all care labels are placed on the outside of our garments. This means there’s no risk of irritation from internal tags, making our hypoallergenic clothing even more comfortable for daily wear.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "richtext_wPkyKd": {
+          "type": "richtext",
+          "settings": {
+            "title": "",
+            "text": "<p><strong>Here are two examples of our Cotton Comfort range:</strong></p><p><a href=\"/products/adult-eczema-scratch-mitten-t-new-design\" title=\"Adult Eczema Scratch Mitten T\"><span style=\"text-decoration:underline\"><strong>Adult Eczema Scratch Mitten T</strong></span></a><span style=\"text-decoration:underline\"><strong> (also available for Kids)</strong></span></p>",
+            "richtext_background_colour": "#ffffff",
+            "richtext_text_colour": "#0b1e4c",
+            "align": "center"
+          }
+        },
+        "full_width_image_kNAxyh": {
+          "type": "full-width-image",
+          "settings": {
+            "image": "shopify://shop_images/adult-eczema-scratch-mitten-t-banner.jpg",
+            "color_overlay_background": "rgba(0,0,0,0)",
+            "color_overlay_text": "#333333",
+            "overlay_title": "",
+            "overlay_text": "",
+            "overlay_url_text": "Buy Now",
+            "overlay_url": "shopify://products/adult-eczema-scratch-mitten-t-new-design",
+            "overlay_url_style": "button_1",
+            "overlay_position_x": 50,
+            "overlay_position_y": 70
+          }
+        },
+        "richtext_FCVLtG": {
+          "type": "richtext",
+          "settings": {
+            "title": "",
+            "text": "<p><a href=\"/products/eczema-scratch-mitten-pj\" title=\"Eczema Scratch Mitten PJ\"><span style=\"text-decoration:underline\"><strong>Eczema Scratch Mitten PJ</strong></span></a></p>",
+            "richtext_background_colour": "#ffffff",
+            "richtext_text_colour": "#0b1e4c",
+            "align": "center"
+          }
+        },
+        "full_width_image_RhGReN": {
+          "type": "full-width-image",
+          "settings": {
+            "image": "shopify://shop_images/eczema-scratch-mitten-pj-banner.jpg",
+            "color_overlay_background": "rgba(0,0,0,0)",
+            "color_overlay_text": "#333333",
+            "overlay_title": "",
+            "overlay_text": "",
+            "overlay_url_text": "Buy Now",
+            "overlay_url": "shopify://products/eczema-scratch-mitten-pj",
+            "overlay_url_style": "button_1",
+            "overlay_position_x": 50,
+            "overlay_position_y": 70
+          }
+        }
+      },
+      "block_order": [
+        "full_width_image_hx7yfi",
+        "richtext_WBrqxH",
+        "richtext_zbABf6",
+        "image_with_text_qQUcKQ",
+        "image_with_text_iKVfff",
+        "image_with_text_6bhR9r",
+        "image_with_text_QMrqPG",
+        "image_with_text_CrQKm7",
+        "image_with_text_qCfQjR",
+        "richtext_wPkyKd",
+        "full_width_image_kNAxyh",
+        "richtext_FCVLtG",
+        "full_width_image_RhGReN"
+      ],
+      "settings": {
+        "show_title": true
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

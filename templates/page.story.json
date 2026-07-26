@@ -1,0 +1,126 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page-story-template",
+      "blocks": {
+        "image_with_text_HYGPLj": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/jo-bonnie-1_1296x_848a1ea5-ed2a-458a-b68e-55cebcbd0d11.jpg",
+            "section_background_colour": "#f2efdc",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "The Story Behind Eczema Clothing",
+            "text": "<p><strong>We are families whose lives have been dominated by eczema and allergies. </strong></p><p>Jo, who took over the business in 2021, and Dorothy, who founded it in 1980, have daughters who had severe eczema as young children.<br/>Nothing can prepare you or your family for the sheer distress of seeing your child suffering as they scratch at weeping, itchy sore skin or endure sleepless nights and stressful days. </p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_FbFP64": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/cotton-buds.jpg",
+            "section_background_colour": "#f2efdc",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "How Eczema Clothing Came to Life",
+            "text": "<p>This personal experience inspired both Dorothy and Jo to design and seek suitable clothing for their own children and then to provide this for others in similar situations.  </p><p>Cotton was by far the best available fabric – soft yet durable and washable at high temperatures.  Dorothy was a pioneer in the use of Organic Cotton, always focusing on natural products and avoiding the use of chemicals.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_n77jqG": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/X507-3.jpg",
+            "section_background_colour": "#fbeae5",
+            "section_text_colour": "#333333",
+            "align": "left",
+            "title": "The First Piece of Eczema Clothing",
+            "text": "<p>One of our first garments created the foundation for our best selling <a href=\"https://eczemaclothing.com/products/eczema-scratch-mitten-pj-1-4yrs?variant=54078918066561\" title=\"https://eczemaclothing.com/products/eczema-scratch-mitten-pj-1-4yrs?variant=54078918066561\">Eczema Scratch Mitten PJ</a>, made under the brand name ‘Cotton On’ (now ‘Cotton Comfort’). These and other innovative in-house designs were soon complemented by suitable cotton garments found from other brands. </p><p>Over 40 years later, we now sell more than 100 <a href=\"https://eczemaclothing.com/collections/\"><span style=\"text-decoration:underline\">eczema friendly products</span></a> specifically designed or chosen for adults as well as children with eczema or other itchy skin conditions from a broad range of skin friendly brands.  We also provide  independent practical advice for families living with eczema and allergies.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_3mU8aj": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/tried-tested-stamp-olive.jpg",
+            "section_background_colour": "#f2efdc",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Our Commitment to High Quality and Eczema-Friendly Products",
+            "text": "<p>Our team uses its extensive experience and specialist knowledge to test any new products - often with the input of our most loyal customers - and only include items that make the grade, whether in cotton or newer fabrics like Tencel.  </p><p><strong>Tried and tested since 1980.</strong></p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_ayxTLN": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/Cotton_Comfort_July_2024-250Cropped_5a9d0e97-6e5c-4da8-8860-0486b5f812aa.jpg",
+            "section_background_colour": "#f2efdc",
+            "section_text_colour": "#333333",
+            "align": "left",
+            "title": "Why Choose Eczema Clothing for Sensitive Skin?",
+            "text": "<ul><li>Our entire <a href=\"https://eczemaclothing.com/collections/cotton-comfort\" title=\"Cotton Comfort\">Cotton Comfort range </a>has been scientifically approved by qualified dermatologists on behalf of Allergy UK.</li></ul><p></p><ul><li>All our Cotton Comfort garments are made with Organic Cotton and washable at 60ºc.</li></ul><p></p><ul><li>Our range includes undyed natural options that are completely free of chemicals.</li></ul><p></p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_HYGPLj",
+        "image_with_text_FbFP64",
+        "image_with_text_n77jqG",
+        "image_with_text_3mU8aj",
+        "image_with_text_ayxTLN"
+      ],
+      "settings": {
+        "show_title": false
+      }
+    },
+    "video_dFLCJD": {
+      "type": "video",
+      "settings": {
+        "video": "https://vimeo.com/1008372533",
+        "video_title": "Jo's Story"
+      }
+    },
+    "eq_hp_review_ybBzWT": {
+      "type": "eq-hp-review",
+      "settings": {
+        "review_line": "<p>Rated <strong>4.64</strong> based on <strong>1,800+</strong> reviews</p>",
+        "heading": "What Our Customers Are Saying",
+        "text": "",
+        "button_text": "browse our range",
+        "button_link": "shopify://collections/all",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "video_dFLCJD",
+    "eq_hp_review_ybBzWT"
+  ]
+}

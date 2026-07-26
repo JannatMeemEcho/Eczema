@@ -1,0 +1,112 @@
+.eq-article{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 90px 0;
+}
+.eq-article__title{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 80px;
+}
+.eq-article__title h1{
+    font-family: var(--font-primary);
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 1;
+    letter-spacing: -0.2px;
+    text-align: center;
+    color: var(--color-dark);
+    margin-bottom: 26px;
+}
+.eq-article__title p{
+    font-family: var(--font-theme);
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.5; 
+    text-align: center;
+    vertical-align: middle;
+    color: rgba(0, 0, 0, 0.75);
+    margin: 0;
+}
+.eq-article__title figure{
+    margin: 60px 0 0;
+    position: relative;
+    padding-bottom: 52.2%;
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.eq-article__title figure img{
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.eq-article__content{
+    max-width: 961px;
+    width: 100%;
+    margin: 0 auto;
+}
+.eq-article__content img{
+    width: 100%;
+}
+.wysiwyg p{
+    font-size: 20px;
+}
+
+@media only screen and (max-width: 1500px) and (min-width: 992px) {
+    .eq-article{
+        padding: 6.000vw 0;
+    }
+    .eq-article__title{
+        margin-bottom: 5.333vw;
+    }
+    .eq-article__title h1{
+        font-size: 2.667vw;
+        letter-spacing: -0.013vw;
+        margin-bottom: 1.733vw;
+    }
+    .eq-article__title p{
+        font-size: 1.600vw;
+    }
+    .eq-article__title figure{
+        margin: 4.000vw 0 0;
+        border-radius: 0.533vw;
+    }
+    .eq-article__content{
+        max-width: 64.067vw;
+    }
+    .wysiwyg p{
+        font-size: 1.333vw;
+    }   
+}
+@media only screen and (max-width: 767px){
+    .eq-article {
+        padding: 40px 0;
+    }
+    .eq-article__title h1 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+    .eq-article__title p {
+        font-size: 20px;
+    }
+    .eq-article__title figure {
+        margin: 30px 0 0;
+        padding-bottom: 100%;
+    }
+    .eq-article__title {
+        margin-bottom: 40px;
+    }
+    .wysiwyg p {
+        font-size: 18px;
+    }
+}

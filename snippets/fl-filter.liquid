@@ -1,0 +1,194 @@
+
+ <div class="fl-filter---main">
+      <div id="filter--main-title" class="fl-header-main fl-two-row ">
+          <p class="fl-filter-title ">Filters</p>
+          <img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/t/12/assets/CaretDown%20(1).svg?v=1690804644">
+      </div>
+      <div id="filter---main-section" class="fl-panel-main fl-filter---main fl-drop-close">
+     <!-- filter one -->
+        {%- assign custom_tag_arr1 = section.settings.tag_group_1_tags | replace: ', ',',' | split: ',' -%}
+        {% assign show_tag_1 = "false" %}
+      {%- for tag in custom_tag_arr1 -%}
+        {%- if collection.all_tags contains tag -%}
+                {%- if custom_tag_arr1 contains tag -%}
+                  {% assign show_tag_1 = "true" %}
+                {% endif %}  
+        {% endif %}  
+      {% endfor %} 
+    {% if section.settings.tag_group_1_name != blank and show_tag_1 == "true" %}
+    <div class="fl-filter-one">
+        <div id="filter-one-main" class="fl-header active-desktop fl-two-row fl-24">
+            <p class="fl-filter-title ">{{ section.settings.tag_group_1_name | escape }}</p>
+            <img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/t/12/assets/CaretDown%20(1).svg?v=1690804644">
+        </div>
+        <div id="filter-one" class="fl-panel fl-filter-checkbox fl-drop-close">
+          {%- for tag in custom_tag_arr1 -%}
+            {%- unless tag contains 'meta-' -%}
+              {%- if collection.all_tags contains tag -%}
+                {%- if custom_tag_arr1 contains tag -%}
+                  {%- assign show_tags = true -%}
+                  <label for="{{ tag | handle }}" class="tag-label fl-24">
+                    <input id="{{ tag | handle }}" class="fl-check " type="checkbox" name="filter[]" value="{{ tag | handle }}" {% if current_tags contains tag %}checked{% endif %}>
+                    <span>{{ tag }}</span>
+                  </label>
+                {%- endif -%}
+              {%- endif -%}
+            {%- endunless -%}
+          {%- endfor -%}
+        </div>
+      </div>
+   {% endif %}
+  <!-- filter two  -->
+        {% assign show_tag_02 = "false" %}
+  {%- assign custom_tag_arr02 = section.settings.tag_group_02_tags | replace: ', ',',' | split: ',' -%}
+      {%- for tag in custom_tag_arr02 -%}
+        {%- if collection.all_tags contains tag -%}
+                {%- if custom_tag_arr02 contains tag -%}
+                  {% assign show_tag_02 = "true" %}
+                {% endif %}  
+        {% endif %}  
+      {% endfor %} 
+ {% if section.settings.tag_group_02_name != blank and show_tag_02 == 'true'  %}
+    <div class="fl-filter-two">
+      
+        <div id="filter-two-main" class="fl-header active-desktop fl-two-row fl-24">
+            <p class="fl-filter-title ">{{ section.settings.tag_group_02_name | escape }}</p>
+            <img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/t/12/assets/CaretDown%20(1).svg?v=1690804644">
+        </div>
+        <div id="filter-two" class="fl-panel fl-filter-checkbox fl-drop-close">
+          {%- for tag in custom_tag_arr02 -%}
+            {%- unless tag contains 'meta-' -%}
+              {%- if collection.all_tags contains tag -%}
+                {%- if custom_tag_arr02 contains tag -%}
+                  {%- assign show_tags = true -%}
+                  <label for="{{ tag | handle }}" class="tag-label fl-24">
+                    <input id="{{ tag | handle }}" class="fl-check " type="checkbox" name="filter[]" value="{{ tag | handle }}" {% if current_tags contains tag %}checked{% endif %}>
+                    <span>{{ tag }}</span>
+                  </label>
+                {%- endif -%}
+              {%- endif -%}
+            {%- endunless -%}
+          {%- endfor -%}
+        </div>
+      </div>
+   {% endif %}
+                   
+  <!-- filter three -->
+        {%- assign custom_tag_arr03 = section.settings.tag_group_03_tags | replace: ', ',',' | split: ',' -%}
+         {% assign show_tag_03 = "false" %}
+      {%- for tag in custom_tag_arr03 -%}
+        {%- if collection.all_tags contains tag -%}
+                {%- if custom_tag_arr03 contains tag -%}
+                  {% assign show_tag_03 = "true" %}
+                {% endif %}  
+        {% endif %}  
+      {% endfor %} 
+    {% if section.settings.tag_group_03_name != blank and show_tag_03 == "true" %}
+    <div class="fl-filter-three">
+      
+        <div id="filter-three-main" class="fl-header active-desktop fl-two-row fl-24 ">
+            <p class="fl-filter-title ">{{ section.settings.tag_group_03_name | escape }}</p>
+            <img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/t/12/assets/CaretDown%20(1).svg?v=1690804644">
+        </div>
+        <div id="filter-three" class="fl-panel fl-filter-checkbox fl-drop-close">
+          {%- for tag in custom_tag_arr03 -%}
+            {%- unless tag contains 'meta-' -%}
+              {%- if collection.all_tags contains tag -%}
+                {%- if custom_tag_arr03 contains tag -%}
+                  {%- assign show_tags = true -%}
+                  <label for="{{ tag | handle }}" class="tag-label fl-24">
+                    <input id="{{ tag | handle }}" class="fl-check " type="checkbox" name="filter[]" value="{{ tag | handle }}" {% if current_tags contains tag %}checked{% endif %}>
+                    <span>{{ tag }}</span>
+                  </label>
+                {%- endif -%}
+              {%- endif -%}
+            {%- endunless -%}
+          {%- endfor -%}
+        </div>
+      </div>
+   {% endif %}
+    <!-- filter Four -->
+             {%- assign custom_tag_arr04 = section.settings.tag_group_04_tags | replace: ', ',',' | split: ',' -%}
+         {% assign show_tag_04 = "false" %}
+      {%- for tag in custom_tag_arr04 -%}
+        {%- if collection.all_tags contains tag -%}
+                {%- if custom_tag_arr04 contains tag -%}
+                  {% assign show_tag_04 = "true" %}
+                {% endif %}  
+        {% endif %}  
+      {% endfor %} 
+    {% if section.settings.tag_group_04_name != blank and show_tag_04 == "true" %}
+    <div class="fl-filter-four">
+      
+        <div id="filter-four-main" class="fl-header active-desktop fl-two-row fl-24">
+            <p class="fl-filter-title ">{{ section.settings.tag_group_04_name | escape }}</p>
+            <img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/t/12/assets/CaretDown%20(1).svg?v=1690804644">
+        </div>
+        <div id="filter-four" class="fl-panel fl-filter-checkbox fl-drop-close">
+          {%- for tag in custom_tag_arr04 -%}
+            {%- unless tag contains 'meta-' -%}
+              {%- if collection.all_tags contains tag -%}
+                {%- if custom_tag_arr04 contains tag -%}
+                  {%- assign show_tags = true -%}
+                  <label for="{{ tag | handle }}" class="tag-label fl-24">
+                    <input id="{{ tag | handle }}" class="fl-check " type="checkbox" name="filter[]" value="{{ tag | handle }}" {% if current_tags contains tag %}checked{% endif %}>
+                    <span>{{ tag }}</span>
+                  </label>
+                {%- endif -%}
+              {%- endif -%}
+            {%- endunless -%}
+          {%- endfor -%}
+        </div>
+      </div>
+   {% endif %}
+  <!-- filter Five Color -->
+        {%- assign custom_tag_arr05 = section.settings.tag_group_05_tags | replace: ', ',',' | split: ',' -%}
+         {% assign show_tag_05 = "false" %}
+      {%- for tag in custom_tag_arr05 -%}
+        {%- if collection.all_tags contains tag -%}
+                {%- if custom_tag_arr05 contains tag -%}
+                  {% assign show_tag_05 = "true" %}
+                {% endif %}  
+        {% endif %}  
+      {% endfor %} 
+    {% if section.settings.tag_group_05_name != blank and show_tag_05 == "true" %}
+    <div class="fl-filter-five">
+      
+        <div id="filter-five-main" class="fl-header active-desktop fl-two-row fl-24">
+            <p class="fl-filter-title ">{{ section.settings.tag_group_05_name | escape }}</p>
+            <img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/t/12/assets/CaretDown%20(1).svg?v=1690804644">
+        </div>
+        <div id="filter-five" class="fl-panel  fl-24 fl-drop-close">
+          <div class="fl-filter-checkbox fl-filter-color ">
+          {%- for tag in custom_tag_arr05 -%}
+            {%- unless tag contains 'meta-' -%}
+              {%- if collection.all_tags contains tag -%}
+                {%- if custom_tag_arr05 contains tag -%}
+                  {%- assign show_tags = true -%}
+                  <label for="{{ tag | handle }}" class="tag-label ">
+                    <input id="{{ tag | handle }}" class="fl-check " type="checkbox" name="filter[]" value="{{ tag | handle }}" {% if current_tags contains tag %}checked{% endif %}>
+                    <span title="{{ tag }}" class="color_{{ tag }}"></span>
+                  </label>
+                {%- endif -%}
+              {%- endif -%}
+            {%- endunless -%}
+          {%- endfor -%}
+        </div>
+        </div>
+      </div>
+   {% endif %}
+   <!-- filter Six  -->
+ {% if section.settings.tag_group_06_name != blank %}
+    <div class="fl-filter-six">
+        <div id="filter-six-main" class="fl-two-row fl-24">
+            <p class="fl-filter-title ">{{ section.settings.tag_group_06_name | escape }}</p>
+               <label  class="switch">
+                <input id="{{ tag | handle }}" value="sale" class="fl-check " type="checkbox" name="filter[]">
+                <span class="slider round"></span>
+              </label>
+        </div>
+        
+      </div>
+   {% endif %}
+  </div>
+</div>   

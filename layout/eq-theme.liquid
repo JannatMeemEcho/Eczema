@@ -1,0 +1,367 @@
+<!doctype html>
+<html class="no-js supports-no-cookies" lang="{{ shop.locale }}">
+<head>
+
+  {% render 'meta-info' %}
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ED2ZQG0PEQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-ED2ZQG0PEQ');
+</script>
+
+  <meta name="google-site-verification" content="T6kbdR1ccmQTTCEpfWVWp7oS825LoWkWjgSM2rw2BW0" />
+  {% comment %}
+  <!--  Cart drawer new    -->
+    <script src="{{ 'cart-drawer-new.js' | asset_url }}" defer="defer"></script>
+    {% endcomment %}
+  {% render 'head-tag' %}
+  <!-- Boost 1.6.12 -->
+  <meta name="theme-color" content="{{ settings.primary_btn_background }}">
+
+  {% capture seo_title %}
+    {{ page_title }}
+    {% if current_tags %}
+      {%- assign meta_tags = current_tags | join: ', ' %} &ndash; {{ 'general.meta.tags' | t: tags: meta_tags -}}
+    {% endif %}
+    {% if current_page != 1 %}
+      &ndash; {{ 'general.meta.page' | t: page: current_page }}
+    {% endif %}
+    {% unless page_title contains shop.name %}
+      &ndash; {{ shop.name }}
+    {% endunless %}
+  {% endcapture %}
+  <title>{{ seo_title }}</title>
+
+  {% render 'social-meta-tags' %}
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  {% comment %} {{ 'styles.css' | asset_url | stylesheet_tag }}
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js" ></script>
+
+
+  <!-- slick Crousel -->
+ <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+  <!-- Slick Carousel JS and jQuery -->
+  {% endcomment %}
+  {{ 'eq-plugin.css' | asset_url | stylesheet_tag }}
+  {{ 'eq-global.css' | asset_url | stylesheet_tag }}
+  {{ 'eq-collection.css' | asset_url | stylesheet_tag }}
+
+  <script>
+    document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+    window.theme = window.theme || {};
+    window.slate = window.slate || {};
+    theme.moneyFormat = {{ shop.money_format | json }},
+    theme.strings = {
+      addToCart: {{ 'products.product.add_to_cart' | t | json }},
+      unavailable: {{ 'products.product.unavailable' | t | json }},
+      addressError: {{ 'map.errors.address_error' | t | json }},
+      addressNoResults: {{ 'map.errors.address_no_results' | t | json }},
+      addressQueryLimit: {{ 'map.errors.address_query_limit_html' | t | json }},
+      authError: {{ 'map.errors.auth_error' | t | json }},
+      addingToCart: {{ 'products.product.adding_to_cart' | t | json }},
+      addedToCart: {{ 'products.product.added' | t | json }},
+      addedToCartPopupTitle: {{ 'layout.cart.added_title' | t | json }},
+      addedToCartPopupItems: {{ 'layout.cart.items' | t | json }},
+      addedToCartPopupSubtotal: {{ 'layout.cart.subtotal' | t | json }},
+      addedToCartPopupGoToCart: {{ 'layout.cart.go_to_cart' | t | json }},
+      cartTermsNotChecked: {{ 'cart.terms.confirmation' | t | json }},
+      searchLoading: {{ 'layout.header.search_loading' | t | json }},
+      searchMoreResults: {{ 'layout.header.search_more_results' | t | json }},
+      searchNoResults: {{ 'layout.header.search_no_results' | t | json }},
+      priceFrom: {{ 'products.product.from_text' | t | json }},
+      quantityTooHigh: {{ 'cart.general.quantity_too_high' | t: quantity: '[[ quantity ]]' | json }},
+      onSale: {{ 'products.product.on_sale' | t | json }},
+      soldOut: {{ 'products.product.sold_out' | t | json }},
+      unitPriceSeparator: {{ 'products.product.unit_price_separator' | t | json }},
+      close: {{ 'general.accessibility_labels.close' | t | json }},
+      cart_shipping_calculator_hide_calculator: {{ 'cart.shipping_calculator.hide_calculator' | t | json }},
+      cart_shipping_calculator_title: {{ 'cart.shipping_calculator.title' | t | json }},
+      cart_general_hide_note: {{ 'cart.general.hide_note' | t | json }},
+      cart_general_show_note: {{ 'cart.general.show_note' | t | json }},
+      previous: {{'general.accessibility_labels.previous' | t | json }},
+      next: {{'general.accessibility_labels.next' | t | json }}
+    }
+    theme.routes = {
+      account_login_url: '{{ routes.account_login_url }}',
+      account_register_url: '{{ routes.account_register_url }}',
+      account_addresses_url: '{{ routes.account_addresses_url }}',
+      search_url: '{{ routes.search_url }}',
+      cart_url: '{{ routes.cart_url }}',
+      cart_add_url: '{{ routes.cart_add_url }}',
+      cart_change_url: '{{ routes.cart_change_url }}',
+      product_recommendations_url: '{{ routes.product_recommendations_url }}'
+    }
+    theme.settings = {
+      uniformProductGridImagesEnabled: {{ settings.align_product_titles | json }},
+      soldLabelEnabled: {{ settings.sold_label_enabled | json }},
+      saleLabelEnabled: {{ settings.sale_label_enabled | json }},
+      gridShowVendor: {{ settings.grid_show_vendor | json }}
+    }
+  </script>
+
+  {% if template.directory == 'customers' %}
+    <script src="{{ 'shopify_common.js' | shopify_asset_url }}" defer="defer"></script>
+  {% endif %}
+
+  {{ content_for_header }}
+
+  <script>
+    window.sweet=window.sweet||{},window.sweet.q=sweet.q||[],
+    window.sweet.init=function(e){this.cid=e;},window.sweet.track=function()
+    {this.q.push(arguments)};var a=document.createElement("script"),
+    m=document.getElementsByTagName("script")[0];a.async=1,
+    a.src="https://track.sweetanalytics.com/sweet.min.js",m.parentNode.insertBefore(a,m);
+
+    sweet.init('AT-5fe32eeebdbaa');
+    sweet.track('pageview', 1);
+    </script>
+
+  <!-- Facebook Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '782882669064339');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=782882669064339&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Facebook Pixel Code -->
+
+  <meta name="facebook-domain-verification" content="h0a292fyvr7hlr97fuk7xnnx7pwk79" />
+
+{% include 'scapp-customerinfo' %}
+
+{% render 'gsf-conversion-pixels' %}
+
+<!-- Start of LittledataLayer -->
+{% include 'LittledataLayer' %}
+<!-- End of LittledataLayer -->
+  <!-- Hotjar Tracking Code for https://eczemaclothing.com/ -->
+<script>
+    (function(h,o,t,j,a,r){
+        h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+        h._hjSettings={hjid:6437456,hjsv:6};
+        a=o.getElementsByTagName('head')[0];
+        r=o.createElement('script');r.async=1;
+        r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+        a.appendChild(r);
+    })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+</script>
+</head>
+
+<body id="{{ page_title | handle }}" class="main-auto-height template-{{ template.name | handle }} {% if template contains 'collection' %}eq-collection{% endif %}" data-money-format="{{ shop.money_format }}">
+
+  {% comment %} <a class="in-page-link visually-hidden skip-link" href="#MainContent">{{ 'general.accessibility.skip_to_content' | t }}</a> {% endcomment %}
+
+  {% section 'eq-header' %}
+
+  <main id="MainContent">
+    {% assign accent_alpha = settings.accent_color | color_extract: 'alpha' %}
+    {% if template contains 'index' and settings.color_body_background != settings.accent_color and accent_alpha > 0%}
+      <span class="accent-background"></span>
+    {% endif %}
+
+    {{ content_for_layout }}
+  </main>
+
+  {% section 'eq-footer' %}
+  {% if template != 'cart' %}
+  {% section 'eq-cart-drawer' %}
+  {% endif %}
+  <a href="#" class="focus-tint" aria-hidden="true" aria-label="{{ 'general.accessibility_labels.close' | t }}"></a>
+  {% if template contains 'product' %}{% render 'photoswipe' %}{% endif %}
+
+  <!-- <script src="{{ 'vendor.js' | asset_url }}" defer="defer"></script>
+  <script src="{{ 'theme.js' | asset_url }}" defer="defer"></script> -->
+
+{% include 'swymSnippet' %}
+
+
+{% include "reviewsio-rating-snippet-widget" %}
+{% render 'th-bundle-product' %}<script type="text/javascript" async="" src="https://bundle.enormapps.com/frontend/bundleapp/bundle.js" defer="defer"></script>
+<script>
+window.addEventListener("klaviyoForms", function(e) {
+  if (e.detail.type == 'open' || e.detail.type == 'embedOpen') {
+    ga('send', 'event', 'Klaviyo form', 'form_open', e.detail.formId);
+  }
+  if (e.detail.type == 'submit') {
+    ga('send', 'event', 'Klaviyo form', 'form_submit', e.detail.formId);
+  }
+  if (e.detail.type == 'stepSubmit') {
+    ga('send', 'event', 'Klaviyo form', 'form_step_submit', e.detail.metaData.$step_name);
+  }
+  if (e.detail.type == 'redirectedToUrl') {
+    ga('send', 'event', 'Klaviyo form', 'form_url_redirect', e.detail.formId);
+  }
+  if (e.detail.type == 'close') {
+    ga('send', 'event', 'Klaviyo form', 'form_close', e.detail.formId);
+  }
+});
+</script>
+   {% if product %}
+  <script type="text/javascript">
+var _learnq = _learnq || [];
+function addedToCart() {
+  fetch(`${window.location.origin}/cart.js`)
+  .then(res => res.clone().json().then(data => {
+    var cart = {
+      total_price: data.total_price/100,
+      $value: data.total_price/100,
+      total_discount: data.total_discount,
+      original_total_price: data.original_total_price/100,
+      items: data.items
+    }
+    if (item !== 'undefined') {
+      cart = Object.assign(cart, item)
+    }
+    _learnq.push(['track', 'Added to Cart', cart])
+  }))
+}
+(function (ns, fetch) {
+  ns.fetch = function() {
+    const response = fetch.apply(this, arguments);
+    response.then(res => {
+      if (`${window.location.origin}/cart/add.js`
+      	.includes(res.url)) {
+        	addedToCart()
+      }
+    });
+    return response
+  }
+}(window, window.fetch))
+$(document).ajaxComplete(function(event, request, settings){
+  if(settings.url == "/cart/add.js"){
+      addedToCart()
+  }
+})</script>
+  {% endif %}
+  <script src="https://a.klaviyo.com/media/js/onsite/onsite.js"></script>
+<script>
+    var klaviyo = klaviyo || [];
+    klaviyo.init({
+      account: "VzaZH3",
+      platform: "shopify"
+    });
+    klaviyo.enable("backinstock",{
+    trigger: {
+      product_page_text: "Notify Me When Available",
+      product_page_class: "btn",
+      product_page_text_align: "center",
+      product_page_margin: "0px",
+      replace_anchor: false
+    },
+    modal: {
+     headline: "{product_name}",
+     body_content: "Register to receive a notification when this item comes back in stock.",
+     email_field_label: "Email",
+     button_label: "Notify me when available",
+     subscription_success_label: "You're in! We'll let you know when it's back.",
+     footer_content: '',
+     additional_styles: "@import url('https://fonts.googleapis.com/css?family=Helvetica+Neue');",
+     drop_background_color: "#000",
+     background_color: "#fff",
+     text_color: "#222",
+     button_text_color: "#fff",
+     button_background_color: "#0B1E4C",
+     close_button_color: "#ccc",
+     error_background_color: "#fcd6d7",
+     error_text_color: "#C72E2F",
+     success_background_color: "#d3efcd",
+     success_text_color: "#1B9500"
+    }
+  });
+</script>
+ {% comment %} {% section 'cart-drawer-new' %} {% endcomment %}
+
+  <script>
+
+
+    // Create a function to handle the desired behavior
+function checkAndModifyElements() {
+    $(".boost-sd__filter-option-title").each(function() {
+        var text = $(this).text().toLowerCase();
+        if (text.indexOf("sale") !== -1) {
+            $(this).parent().parent().addClass("ar_sale_filter");
+        }
+    });
+}
+
+// Set up the mutation observer
+var observer = new MutationObserver(function(mutationsList, observer) {
+    for (var mutation of mutationsList) {
+        // If new nodes are added
+        if (mutation.type === 'childList' && mutation.addedNodes.length > 0) {
+            for (var node of mutation.addedNodes) {
+                // If our target element is among the added nodes or contains added nodes
+                if ($(node).find(".boost-sd__filter-option-title").length || $(node).hasClass("boost-sd__filter-option-title")) {
+                    checkAndModifyElements();
+                }
+            }
+        }
+    }
+});
+
+// Start observing the document with the configured parameters
+observer.observe(document.body, { childList: true, subtree: true });
+
+  </script>
+
+
+  {{  'eq-plugin.js' | asset_url | script_tag }}
+  {{  'eq-custom.js' | asset_url | script_tag }}
+  {{  'eq-dev.js' | asset_url | script_tag }}
+ <style>
+a.btn.klaviyo-bis-trigger{
+  display: none !important;
+}
+#bndlr-discount-message{
+  display: none !important;
+}
+.bndlr-bundle-description{
+  display: none;
+}
+ .ar_sale_filter .boost-sd__filter-option-itemwrapper .boost-sd__filter-option-item-label{
+    text-transform: capitalize;
+  }
+ </style>
+<script>
+   $(document).ready(function() {
+     setTimeout(function() {
+         //$('.bndlr-bundle-title').text('Buy Two or More and Get 10% Off');
+         if ($('#bundler-target-element').is(':empty')) {
+             $('.description.description--more').hide();
+         } else {
+             $('.description.description--more').show();
+         }
+     }, 5000);
+
+ });
+</script>
+{{'source.js' | asset_url | script_tag }}
+<style>
+  .shop-by-category__title p a{
+    color: #0B1E4C;
+    text-decoration: underline;
+  }
+  .our-instagram__title  p a{
+    color: #0B1E4C;
+    text-decoration: underline;
+  }
+ </style>
+
+  {% render 'lipscore-custom-scripts' %}
+
+   </body>
+
+</html>

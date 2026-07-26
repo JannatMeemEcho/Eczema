@@ -1,0 +1,65 @@
+/* our-instagram css start here */
+.our-instagram{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 80px 0 40px;
+}
+.our-instagram__title{
+    width: 100%;
+    margin-bottom: 50px;
+}
+.our-instagram__title h2{
+    font-family: var(--font-primary);
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.07;
+    text-align: center;
+    text-transform: capitalize;
+    color: var(--color-primary);
+}
+/* .our-instagram__title.our-instagram__title--pdp h2{
+    font-family: var(--font-theme);
+    font-weight: 700;
+} */
+.our-instagram__title p{
+    font-family: var(--font-theme);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.22;
+    text-align: center;
+    color: var(--color-primary);
+    margin-top: 16px;
+}
+@media only screen and (max-width: 1500px) and (min-width: 992px) {
+    .our-instagram{
+        padding: 5.333vw 0 2.667vw;
+    }
+    .our-instagram__title{
+        margin-bottom: 3.333vw;
+    }
+    .our-instagram__title h2{
+        font-size: 3.467vw;
+    }
+    .our-instagram__title p{
+        font-size: 1.200vw;
+        margin-top: 1.067vw;
+    }   
+}
+@media only screen and (max-width: 767px){
+    .our-instagram {
+        padding: 40px 0;
+    }
+    .our-instagram__title{
+        margin-bottom: 32px;
+    }
+    .our-instagram__title h2 {
+        font-size: 29px;
+    }
+    .our-instagram__title p {
+        font-size: 14px;
+        line-height: 1.5;
+        margin-top: 10px;
+    }
+}
+/* our-instagram css end here */

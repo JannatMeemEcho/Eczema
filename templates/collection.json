@@ -1,0 +1,208 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "layout": "eq-theme",
+  "sections": {
+    "eq_01_usp_wnxmiE": {
+      "type": "eq-01-usp",
+      "blocks": {
+        "image_with_text_tw66QP": {
+          "type": "image-with-text",
+          "settings": {
+            "logo": "shopify://shop_images/icon-usp1.svg",
+            "text": "28-Day Returns"
+          }
+        },
+        "image_with_text_3CVbKA": {
+          "type": "image-with-text",
+          "settings": {
+            "logo": "shopify://shop_images/icon-usp2.svg",
+            "text": "Fast shipping worldwide"
+          }
+        },
+        "image_with_text_RtKbEj": {
+          "type": "image-with-text",
+          "settings": {
+            "logo": "shopify://shop_images/icon-usp3.svg",
+            "text": "1000+ 5 STAR REVIEWS"
+          }
+        },
+        "image_with_text_zQJErQ": {
+          "type": "image-with-text",
+          "settings": {
+            "logo": "shopify://shop_images/icon-usp4.svg",
+            "text": "40+ years experience"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_tw66QP",
+        "image_with_text_3CVbKA",
+        "image_with_text_RtKbEj",
+        "image_with_text_zQJErQ"
+      ],
+      "settings": {}
+    },
+    "eq_collection_banner_Njb4NU": {
+      "type": "eq-collection-banner",
+      "settings": {
+        "review_line": "<p>Rated <strong>4.64</strong> based on <strong>2000+</strong> Reviews</p>"
+      }
+    },
+    "collection_slider": {
+      "type": "collection-slider",
+      "disabled": true,
+      "settings": {}
+    },
+    "eq_collection_template_pRqYP4": {
+      "type": "eq-collection-template",
+      "disabled": true,
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": true,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "e95eb615-23cc-468e-ae0d-5cb812537e9d": {
+      "type": "apps",
+      "blocks": {
+        "9696a66c-cf0a-4765-b5c0-647edad3475a": {
+          "type": "shopify://apps/boost-ai-search-filter/blocks/product-filter/7fc998ae-a150-4367-bab8-505d8a4503f7",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "9696a66c-cf0a-4765-b5c0-647edad3475a"
+      ],
+      "settings": {}
+    },
+    "eq_09_customer_review_GdBQ6K": {
+      "type": "eq-09-customer-review",
+      "blocks": {
+        "review_K4Vfh7": {
+          "type": "review",
+          "settings": {
+            "reviewer_image": "shopify://shop_images/our-customers-saying-img1.jpg",
+            "reviewer_heading": "PJ Bottom in Swedish Blue Trim SML",
+            "reviewer_comment": "“My daughter has atopic excema, her legs are the worst area for scratching during the night. So far the pj bottom have proven to be comfortable  for her. They wash really well at 60 to. Although a little expensive I will try anything to help with her skin.”",
+            "reviewer_name": "Clare Crabtree.",
+            "reviewer_verified_text": "Verified Customer"
+          }
+        },
+        "review_CWVUHR": {
+          "type": "review",
+          "settings": {
+            "reviewer_image": "shopify://shop_images/our-customers-saying-img2.jpg",
+            "reviewer_heading": "Long Sleeve Nightie In Forget-Me-Not Flower Print Small / Forget-Me-Not",
+            "reviewer_comment": "“I work as a palliative nurse and see many patients at home at the end of life. People are often in nightclothes that are difficult to take off and put on when being nursed in bed.  I bought 2 of these nightdresses for my 95 year old mother and they have been perfect for the Winter. They still look new. I realised today, how easy these nighties are to get on and off without stressing the patient”",
+            "reviewer_name": "Caroline",
+            "reviewer_verified_text": "Verified Customer"
+          }
+        },
+        "review_B4Qywg": {
+          "type": "review",
+          "settings": {
+            "reviewer_image": "shopify://shop_images/our-customers-saying-img3.jpg",
+            "reviewer_heading": "Cotton Arm Sleeves - 100% Organic",
+            "reviewer_comment": "“I discovered Eczema Clothing  company while browsing  the internet for clothining which would ACTUALLY help  with my  extremely eczema prone skin.  These cotton arm sleeves  have proved to be a great relief  when worn under cardigans  and coats . Will certainly be  visiting this site again👍”",
+            "reviewer_name": "Elizabeth Adamson",
+            "reviewer_verified_text": "Verified Customer"
+          }
+        },
+        "review_qwL6Ec": {
+          "type": "review",
+          "settings": {
+            "reviewer_image": "shopify://shop_images/our-customers-saying-img4.jpg",
+            "reviewer_heading": "Long Sleeve Nightie In Forget-Me-Not Flower Print Small / Forget-Me-Not",
+            "reviewer_comment": "“I work as a palliative nurse and see many patients at home at the end of life. People are often in nightclothes that are difficult to take off and put on when being nursed in bed.  I bought 2 of these nightdresses for my 95 year old mother and they have been perfect for the Winter. They still look new. I realised today, how easy these nighties are to get on and off without stressing the patient”",
+            "reviewer_name": "Caroline",
+            "reviewer_verified_text": "Verified Customer"
+          }
+        },
+        "review_VhK4Rx": {
+          "type": "review",
+          "settings": {
+            "reviewer_image": "shopify://shop_images/our-customers-saying-img1.jpg",
+            "reviewer_heading": "PJ Bottom in Swedish Blue Trim SML",
+            "reviewer_comment": "“My daughter has atopic excema, her legs are the worst area for scratching during the night. So far the pj bottom have proven to be comfortable  for her. They wash really well at 60 to. Although a little expensive I will try anything to help with her skin.”",
+            "reviewer_name": "Clare Crabtree.",
+            "reviewer_verified_text": "Verified Customer"
+          }
+        }
+      },
+      "block_order": [
+        "review_K4Vfh7",
+        "review_CWVUHR",
+        "review_B4Qywg",
+        "review_qwL6Ec",
+        "review_VhK4Rx"
+      ],
+      "disabled": true,
+      "settings": {
+        "review_line": "<p>Rated <strong>4.64</strong> based on <strong>1,800+</strong> reviews</p>",
+        "heading": "Here’s What Our Customers Are Saying",
+        "text": "<p>Read the latest reviews from our happy customers</p>",
+        "button_text": "shop now",
+        "button_link": "",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "custom_html_section_ffgBYh": {
+      "type": "custom-html-section",
+      "name": "Custom HTML",
+      "settings": {
+        "custom_html": "<style>\n/*Custom override styles*/\n#lipscore-service-review-list {\n    padding: 0 5rem 20px;\n    overflow: hidden;\n    position: relative;\n    -webkit-overflow-scrolling: touch; \n  }\n  \n  #lipscore-service-review-list .lipscore-review-list-box-container {\n    display: flex;\n    position: relative;\n    will-change: transform; \n    width: max-content;\n    cursor: grab;\n    user-select: none;\n    transition: transform 0.1s ease-out;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-list-box-container:active {\n    cursor: grabbing;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-box {\n    flex: 0 0 400px;\n    height: auto;\n    margin: 0 10px;\n    padding: 20px;\n    background-color: #f2f2f2;\n    border-radius: 8px;\n    display: flex;\n    flex-direction: column;\n    transition: transform 0.3s ease, box-shadow 0.3s ease;\n    box-shadow: -4px 4px 10px rgba(0, 0, 0, 0.1);\n    backface-visibility: hidden;\n    will-change: transform;\n  }\n  \n  /* Pause animation on hover */\n  #lipscore-service-review-list:hover .lipscore-review-list-box-container {\n    animation-play-state: paused;\n  }\n  \n  #lipscore-service-review-list:active {\n    cursor: grabbing;\n  }\n  \n  #lipscore-service-review-list::-webkit-scrollbar {\n    display: none;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-info-wrapper {\n    display: flex;\n    flex-direction: column;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-creation-info {\n    display: flex;\n    flex-direction: column;\n    align-items: flex-start;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-author {\n    font-size: 14px;\n    color: #555;\n    font-weight: normal;\n    margin-right: 5px;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-date {\n    font-size: 16px;\n    font-weight: bold;\n    color: #555;\n    margin-top: 15px;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-rating-stars-wrapper {\n    margin-top: 10px;\n  }\n  \n  #lipscore-service-review-list .lipscore-rating-star {\n    width: 16px;\n    height: 16px;\n    margin-right: 2px;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-content {\n    margin-top: 15px;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-text {\n    font-size: 16px;\n    line-height: 1.4;\n    color: #000;\n    font-weight: normal;\n  }\n  \n  #lipscore-service-review-list .lipscore-show-review-original-text-btn {\n    font-size: 12px;\n    color: #555;\n    font-weight: 300;\n    margin-top: 15px;\n    background: none;\n    border: none;\n    padding: 0;\n    cursor: pointer;\n    text-align: left;\n  }\n  \n  .lipscore-service-review-badge-small-short.lipscore-no-border,\n  .lipscore-service-review-badge-small-long.lipscore-no-border {\n    padding: 0 3rem;\n  }\n  \n  .lipscore-real-reviews-badge-container {\n      text-align: end;\n      margin: 5px 0 15px 0;\n  }\n  \n  .lipscore-real-reviews-badge-right {\n      display: inline-block;\n  }\n  \n  #lipscore-service-review-list .lipscore-text-muted.lipscore-review-info-delim,\n  #lipscore-service-review-list .lipscore-visually-hidden,\n  #lipscore-service-review-list\n    .lipscore-review-content-wrapper\n    > *:not(.lipscore-review-text),\n  #lipscore-service-review-list .lipscore-review-footer,\n  #lipscore-service-review-list .lipscore-review-media,\n  #lipscore-service-review-list .lipscore-review-reply,\n  #lipscore-service-review-list .lipscore-review-footer-wrapper,\n  #lipscore-service-review-list .lipscore-review-vote-wrapper,\n  #lipscore-service-review-list .lipscore-review-flag-wrapper,\n  #lipscore-service-review-list .lipscore-review-imported-wrapper,\n  #lipscore-service-review-list .lipscore-widget-lang,\n  #lipscore-service-review-list .lipscore-paginator {\n    display: none !important;\n  }\n  \n  @media (max-width: 768px) {\n    #lipscore-service-review-list {\n      padding: 0 15px 20px;\n      height: auto;\n      overflow-x: hidden;\n    }\n  \n    #lipscore-service-review-list .lipscore-review-list-box-container {\n      display: flex;\n      flex-wrap: nowrap;\n      transition: transform 0.3s ease;\n      width: 100%;\n    }\n  \n    #lipscore-service-review-list .lipscore-review-box {\n      flex: 0 0 calc(100% - 40px);\n      width: calc(100% - 40px);\n      margin: 0 20px;\n      padding: 15px;\n    }\n      \n      .lipscore-service-review-badge-small-short.lipscore-no-border, .lipscore-service-review-badge-small-long.lipscore-no-border {\n      padding: 0;\n          width: 100%;\n          text-align:center;\n  }\n      \n      .lipscore-real-reviews-badge-container {\n          text-align: center;\n      }\n  }\n</style>\n\n<div id=\"lipscore-service-review-list\"></div>\n\n<script>\nclass InfiniteSlider {\n  constructor(containerSelector, options = {}) {\n    this.container = document.querySelector(containerSelector);\n    if (!this.container) {\n      console.error('Container element not found.');\n      return;\n    }\n\n    this.reviews = this.container.innerHTML;\n    this.isMobile = this.checkIfMobile();\n    this.options = Object.assign(\n      {\n        speed: 50, // Pixels per second for auto-scroll\n        slideSelector: '.lipscore-review-box',\n        autoScroll: !this.isMobile, // Set initial autoScroll based on mobile status\n      },\n      options\n    );\n    this.totalWidth = 0;\n    this.slideWidth = 0;\n    this.currentPosition = 0;\n    this.isDragging = false;\n    this.isHovering = false;\n    this.isContainerVisible = true;\n    this.isPageVisible = true;\n    this.animationFrameId = null;\n    this.lastTimestamp = 0;\n\n    this.init();\n  }\n\n  // Update this method to only update isMobile and return the value\n  updateMobileStatus() {\n    this.isMobile = this.checkIfMobile();\n    return this.isMobile;\n  }\n\n  // Add this method to check if the device is mobile\n  checkIfMobile() {\n    return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(\n      navigator.userAgent\n    );\n  }\n\n  // Initialize slider\n  init() {\n    this.updateContent();\n    this.initObservers();\n    this.bindEvents();\n    this.startAnimation();\n  }\n\n  // Update content for infinite scroll\n  updateContent() {\n    this.container.innerHTML = this.reviews + this.reviews;\n\n    // Cache total width and slide width\n    this.totalWidth = this.container.scrollWidth;\n    const slide = this.container.querySelector(this.options.slideSelector);\n    if (slide) {\n      const slideStyles = window.getComputedStyle(slide);\n      this.slideWidth =\n        slide.offsetWidth +\n        parseFloat(slideStyles.marginLeft) +\n        parseFloat(slideStyles.marginRight);\n    }\n  }\n\n  // Update position for infinite scrolling\n  updatePosition() {\n    if (this.currentPosition >= this.totalWidth / 2) {\n      this.currentPosition -= this.totalWidth / 2;\n    } else if (this.currentPosition < 0) {\n      this.currentPosition += this.totalWidth / 2;\n    }\n    this.container.style.transform = `translateX(${-this.currentPosition}px)`;\n  }\n\n  // Animation step function\n  step(timestamp) {\n    const progress = timestamp - this.lastTimestamp;\n    this.lastTimestamp = timestamp;\n\n    // Only auto-scroll if it's not a mobile device and other conditions are met\n    if (\n      !this.isMobile &&\n      !this.isDragging &&\n      !this.isHovering &&\n      this.isContainerVisible &&\n      this.isPageVisible &&\n      this.options.autoScroll\n    ) {\n      this.currentPosition += (progress * this.options.speed) / 1000;\n      this.updatePosition();\n    }\n\n    this.animationFrameId = requestAnimationFrame(this.step.bind(this));\n  }\n\n  // Start the animation loop\n  startAnimation() {\n    this.lastTimestamp = performance.now();\n    this.animationFrameId = requestAnimationFrame(this.step.bind(this));\n  }\n\n  // Handle dragging\n  startDragging(e) {\n    e.preventDefault();\n    this.isDragging = true;\n    this.startX = e.type.includes('mouse') ? e.pageX : e.touches[0].pageX;\n    this.scrollLeft = this.currentPosition;\n    this.container.style.cursor = 'grabbing';\n    this.container.style.transition = 'none';\n  }\n\n  stopDragging() {\n    if (!this.isDragging) return;\n    this.isDragging = false;\n    this.container.style.cursor = 'grab';\n    this.container.style.transition = 'transform 0.3s ease-out';\n\n    const slideIndex = Math.round(this.currentPosition / this.slideWidth);\n    this.currentPosition = slideIndex * this.slideWidth;\n    this.updatePosition();\n  }\n\n  drag(e) {\n    if (!this.isDragging) return;\n    e.preventDefault();\n    const x = e.type.includes('mouse') ? e.pageX : e.touches[0].pageX;\n    const sensitivity = this.isMobile ? 2 : 1;\n    const walk = (x - this.startX) * sensitivity;\n    this.currentPosition = this.scrollLeft - walk;\n    this.updatePosition();\n  }\n\n  // Handle resize event with debounce\n  resizeHandler() {\n    clearTimeout(this.resizeTimeout);\n    this.resizeTimeout = setTimeout(() => {\n      const wasMobile = this.isMobile;\n      const isMobileNow = this.updateMobileStatus();\n      if (wasMobile !== isMobileNow) {\n        this.options.autoScroll = !isMobileNow;\n      }\n      this.updateContent();\n      this.updatePosition();\n    }, 250);\n  }\n\n  // Initialize observers for visibility and DOM mutations\n  initObservers() {\n    // Intersection Observer for container visibility\n    const observerOptions = {\n      root: null,\n      threshold: 0,\n    };\n    this.intersectionObserver = new IntersectionObserver((entries) => {\n      entries.forEach((entry) => {\n        if (entry.target === this.container) {\n          this.isContainerVisible = entry.isIntersecting;\n        }\n      });\n    }, observerOptions);\n    this.intersectionObserver.observe(this.container);\n\n    // Page visibility API\n    document.addEventListener('visibilitychange', () => {\n      this.isPageVisible = !document.hidden;\n    });\n  }\n\n  // Bind all necessary events\n  bindEvents() {\n    // Drag events\n    this.container.addEventListener('mousedown', this.startDragging.bind(this));\n    this.container.addEventListener(\n      'touchstart',\n      this.startDragging.bind(this),\n      {\n        passive: false,\n      }\n    );\n    document.addEventListener('mousemove', this.drag.bind(this));\n    document.addEventListener('touchmove', this.drag.bind(this), {\n      passive: false,\n    });\n    document.addEventListener('mouseup', this.stopDragging.bind(this));\n    document.addEventListener('touchend', this.stopDragging.bind(this));\n\n    // Hover events\n    this.container.addEventListener(\n      'mouseenter',\n      () => (this.isHovering = true)\n    );\n    this.container.addEventListener(\n      'mouseleave',\n      () => (this.isHovering = false)\n    );\n\n    // Window resize\n    window.addEventListener('resize', this.resizeHandler.bind(this));\n  }\n\n  // Cleanup event listeners and observers\n  cleanup() {\n    cancelAnimationFrame(this.animationFrameId);\n\n    this.container.removeEventListener(\n      'mousedown',\n      this.startDragging.bind(this)\n    );\n    this.container.removeEventListener(\n      'touchstart',\n      this.startDragging.bind(this),\n      {\n        passive: false,\n      }\n    );\n    document.removeEventListener('mousemove', this.drag.bind(this));\n    document.removeEventListener('touchmove', this.drag.bind(this), {\n      passive: false,\n    });\n    document.removeEventListener('mouseup', this.stopDragging.bind(this));\n    document.removeEventListener('touchend', this.stopDragging.bind(this));\n\n    window.removeEventListener('resize', this.resizeHandler.bind(this));\n\n    document.removeEventListener(\n      'visibilitychange',\n      this.visibilityChangeHandler\n    );\n\n    this.intersectionObserver.unobserve(this.container);\n  }\n}\n\ndocument.addEventListener('DOMContentLoaded', function () {\n  let currentContainer = null;\n  let slider = null; // Declare the slider variable at the correct scope\n\n  // Initialize slider function\n  function initializeSlider(container) {\n    if (slider) {\n      // Clean up the previous slider if it exists\n      slider.cleanup();\n    }\n    slider = new InfiniteSlider(container, {\n      speed: 50, // Custom speed\n    });\n  }\n\n  // MutationObserver to detect changes in the DOM\n  const observer = new MutationObserver((mutations) => {\n    const newContainer = document.querySelector(\n      '#lipscore-service-review-list .lipscore-review-list-box-container'\n    );\n    if (newContainer && newContainer !== currentContainer) {\n      if (currentContainer) {\n        if (slider) slider.cleanup(); // Clean up the previous slider before re-initializing\n      }\n      currentContainer = newContainer;\n      initializeSlider('#lipscore-service-review-list .lipscore-review-list-box-container'); // Initialize the slider\n    }\n  });\n\n  // Start observing the document body for changes\n  observer.observe(document.body, {\n    childList: true,\n    subtree: true,\n  });\n});\n</script>"
+      }
+    },
+    "eq_hp_review_NXbrjh": {
+      "type": "eq-hp-review",
+      "disabled": true,
+      "settings": {
+        "review_line": "<p>Rated <strong>4.64</strong> based on <strong>1,800+</strong> reviews</p>",
+        "heading": "Here’s What Our Customers Are Saying",
+        "text": "<p>Read the latest reviews from our happy customers</p>",
+        "button_text": "shop now",
+        "button_link": "shopify://pages/trade-in",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "eq_15_newsletter_xQdQFT": {
+      "type": "eq-15-newsletter",
+      "settings": {
+        "heading": "Get 10% off your first order <span> - Sign up here</span>",
+        "text": "You’ll also get exclusive access to top tips, advice and support, plus first dibs on offers, competitions and new products."
+      }
+    }
+  },
+  "order": [
+    "eq_01_usp_wnxmiE",
+    "eq_collection_banner_Njb4NU",
+    "collection_slider",
+    "eq_collection_template_pRqYP4",
+    "e95eb615-23cc-468e-ae0d-5cb812537e9d",
+    "eq_09_customer_review_GdBQ6K",
+    "custom_html_section_ffgBYh",
+    "eq_hp_review_NXbrjh",
+    "eq_15_newsletter_xQdQFT"
+  ],
+  "wrapper": ".boost-sd__product-filter-fallback"
+}

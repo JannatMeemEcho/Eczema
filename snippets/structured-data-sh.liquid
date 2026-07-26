@@ -1,0 +1,961 @@
+<script>
+  console.log('structured data working');
+</script>
+
+{% if template == 'page' and page.handle == 'eczema-faqs' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://eczemaclothing.com/pages/eczema-faqs", 
+  "about": {
+    "name": "Eczema Frequently Asked Questions",
+    "description": "Find answers to common eczema questions, including causes, best fabrics for eczema, washing powders & treatments. Expert tips to help you manage your eczema."
+  },
+  "sameAs": [
+    "https://www.wikidata.org/wiki/Q988594"
+  ], 
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Eczema?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Eczema (also known as dermatitis) is a highly individual condition which varies from person to person and comes in many different forms. It is not contagious so you cannot catch it from someone else. In mild cases of eczema, the skin is dry, scaly, red and itchy. In more severe cases there may be weeping, crusting and bleeding. Constant scratching causes the skin to split and bleed and also leaves it open to infection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What Causes Eczema?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Eczema is caused by a combination of genetic and environmental factors that affect the skin’s ability to retain moisture and protect against irritants. A weakened skin barrier makes it more sensitive to allergens, bacteria, and harsh chemicals, triggering inflammation. Common triggers include allergens, stress, weather changes, and irritants like soaps or detergents."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What Fabric is Best for Eczema?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Natural, breathable fabrics like cotton, bamboo, and silk are best for eczema as they reduce irritation and allow airflow. Avoid rough, synthetic, or wool fabrics that can cause friction and overheating. Loose-fitting clothing also helps minimise skin irritation and flare-ups."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What Washing Powder is Good for Eczema?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fragrance-free, hypoallergenic washing powders without harsh chemicals or dyes are best for eczema-prone skin. Look for products labelled sensitive skin or dermatologist-tested to reduce irritation. Rinsing clothes thoroughly can also help remove any residue that might trigger flare-ups. Please see our Washing & Care Guide for more information."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Manuka Honey Good for Eczema?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, Manuka honey is good for eczema as it has natural antibacterial, anti-inflammatory, and wound-healing properties. It can help soothe irritated skin, reduce infection risk, and promote healing when applied as a mask or spot treatment. However, results vary, so a patch test is recommended before regular use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Dermatitis a Type of Eczema?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, dermatitis is a broad term that includes various types of eczema, such as atopic dermatitis and contact dermatitis. Both conditions cause inflammation, itching, and redness but may have different triggers. Eczema and dermatitis are often used interchangeably in medical contexts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Psoriasis a Type of Eczema?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, psoriasis and eczema are separate skin conditions, though they share some symptoms like redness and itching. Psoriasis is an autoimmune disease that causes thick, scaly patches, whereas eczema is linked to a weakened skin barrier and inflammation. Treatment approaches also differ between the two conditions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Latex Used For?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Latex is commonly used in medical gloves, balloons, rubber bands, condoms, and certain textiles. It is valued for its elasticity, durability, and water-resistant properties. Some people develop a latex allergy, which can cause skin irritation or respiratory reactions.Our top tips for reducing the prospect of developing a latex allergy are: Buy clothing with no elastic in or if it requires it ensure it is cotton covered (e.g. waistbands). If buying stretchy clothes (e.g. active wear) check it has ‘elastane’ or ‘lycra’ in and NOT latex. Wear cotton gloves underneath washing up or medical gloves."
+      }
+    }
+  ]
+}
+</script>
+{% endif %}
+
+{% if request.path == '/collections/womens-underwear' %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://eczemaclothing.com/#website",
+      "url": "https://eczemaclothing.com/",
+      "name": "Eczema Clothing",
+      "publisher": {
+        "@id": "https://eczemaclothing.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://eczemaclothing.com/collections/womens-underwear#webpage",
+      "url": "https://eczemaclothing.com/collections/womens-underwear",
+      "inLanguage": "en",
+      "name": "Women's Underwear - Eczema Clothing",
+      "isPartOf": {
+        "@id": "https://eczemaclothing.com/#website"
+      },
+      "about": {
+        "@id": "https://eczemaclothing.com/#organization"
+      },
+      "description": "Our collection of organic cotton bras and underwear are perfect for women with eczema, psoriasis or sensitive skin. Eliminate irritation for ultimate comfort."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://eczemaclothing.com/#organization",
+      "name": "Eczema Clothing",
+      "url": "https://eczemaclothing.com/",
+      "sameAs": [
+        "https://www.linkedin.com/company/eczema-clothing/",
+        "https://www.facebook.com/EczemaClothing/",
+        "https://www.tiktok.com/@eczemaclothing"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://eczemaclothing.com/collections/womens-underwear#collectionpage",
+      "url": "https://eczemaclothing.com/collections/womens-underwear",
+      "mainEntityOfPage": {
+        "@id": "https://eczemaclothing.com/collections/womens-underwear#webpage"
+      },
+      "name": "Womens 100% Cotton Underwear - Eczema Friendly Underwear – Eczema Clothing",
+      "description": "Do you have eczema, psoriasis, allergies or sensitive skin and struggle with irritating itchy underwear? Our eczema friendly underwear for women is made for eczema sufferers or those with sensitive skin conditions and allergies. Try our 100% women’s cotton underwear range including cotton bras, briefs and base layers to be kind on itchy skin all over the body.",
+      "about": {
+        "@type": "Thing",
+        "name": "Women's Underwear",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q32682075"
+        ]
+      },
+      "hasPart": [
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/womens-daywear"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/womens-socks-tights"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/womens-nightwear"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+
+{% endif %}
+
+{% if request.path == '/collections/mens-underwear' %}
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://eczemaclothing.com/#website",
+      "url": "https://eczemaclothing.com/",
+      "name": "Eczema Clothing",
+      "publisher": {
+        "@id": "https://eczemaclothing.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://eczemaclothing.com/collections/mens-underwear#webpage",
+      "url": "https://eczemaclothing.com/collections/mens-underwear",
+      "inLanguage": "en",
+      "name": "Men's Underwear - Eczema Clothing",
+      "isPartOf": {
+        "@id": "https://eczemaclothing.com/#website"
+      },
+      "about": {
+        "@id": "https://eczemaclothing.com/#organization"
+      },
+      "description": "Designed for total relief from eczema, psoriasis and irritated skin our soft 100% cotton underwear for men soothes itchy skin for ultimate comfort."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://eczemaclothing.com/#organization",
+      "name": "Eczema Clothing",
+      "url": "https://eczemaclothing.com/",
+      "sameAs": [
+        "https://www.linkedin.com/company/eczema-clothing/",
+        "https://www.facebook.com/EczemaClothing/",
+        "https://www.tiktok.com/@eczemaclothing"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://eczemaclothing.com/collections/mens-underwear#collectionpage",
+      "url": "https://eczemaclothing.com/collections/mens-underwear",
+      "mainEntityOfPage": {
+        "@id": "https://eczemaclothing.com/collections/mens-underwear#webpage"
+      },
+      "name": "Mens Organic Cotton Underwear - Eczema Friendly Underwear – Eczema Clothing",
+      "description": "Do you have eczema, psoriasis or sensitive skin and struggle with irritating or itchy clothing? Our eczema underwear can help. Our allergy free, cotton underwear for men allows you to focus on what's important without being distracted by scratchy seams or tight elastic. Try our 100% men’s cotton underwear range including organic cotton boxers and long johns to be kind on itchy skin all over the body.",
+      "about": {
+        "@type": "Thing",
+        "name": "Men's Underwear",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q17523688"
+        ]
+      },
+      "hasPart": [
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/mens-daywear"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/mens-nightwear"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/mens-socks"
+         }
+      ]
+    }
+  ]
+}
+</script>
+
+
+{% endif %}
+
+{% if request.path == '/collections/kids-underwear' %}
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://eczemaclothing.com/#website",
+      "url": "https://eczemaclothing.com/",
+      "name": "Eczema Clothing",
+      "publisher": {
+        "@id": "https://eczemaclothing.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://eczemaclothing.com/collections/kids-underwear#webpage",
+      "url": "https://eczemaclothing.com/collections/kids-underwear",
+      "inLanguage": "en",
+      "name": "Kid's Underwear - Eczema Clothing",
+      "isPartOf": {
+        "@id": "https://eczemaclothing.com/#website"
+      },
+      "about": {
+        "@id": "https://eczemaclothing.com/#organization"
+      },
+      "description": "Our gentle, organic, 100% cotton soft kids eczema underwear relieves painful, itchy skin. Anti-scratch underwear perfect for sensitive skin and psoriasis."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://eczemaclothing.com/#organization",
+      "name": "Eczema Clothing",
+      "url": "https://eczemaclothing.com/",
+      "sameAs": [
+        "https://www.linkedin.com/company/eczema-clothing/",
+        "https://www.facebook.com/EczemaClothing/",
+        "https://www.tiktok.com/@eczemaclothing"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://eczemaclothing.com/collections/kids-underwear#collectionpage",
+      "url": "https://eczemaclothing.com/collections/kids-underwear",
+      "mainEntityOfPage": {
+        "@id": "https://eczemaclothing.com/collections/kids-underwear#webpage"
+      },
+      "name": "Kids Eczema Friendly Underwear - 100% Organic Cotton – Eczema Clothing",
+      "description": "We all want what’s best for our children, soft comfy clothing that doesn’t irritate the skin. Our eczema-friendly underwear for children lets kids be kids without being distracted by scratchy seams, itchy labels or tight elastic. Try our gentle, anti-scratch underwear to help soothe sensitive and itchy skin, eczema and psoriasis, including a range of organic, 100% cotton eczema underwear.",
+      "about": {
+        "@type": "Thing",
+        "name": "Children's Underwear",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q8360020"
+        ]
+      },
+      "hasPart": [
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/kids-socks-tights"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/kids"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/schoolwear"
+         }
+      ]
+    }
+  ]
+}
+</script>
+
+
+{% endif %}
+
+{% if request.path == '/collections/womens-socks-tights' %}
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://eczemaclothing.com/#website",
+      "url": "https://eczemaclothing.com/",
+      "name": "Eczema Clothing",
+      "publisher": {
+        "@id": "https://eczemaclothing.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://eczemaclothing.com/collections/womens-socks-tights#webpage",
+      "url": "https://eczemaclothing.com/collections/womens-socks-tights",
+      "inLanguage": "en",
+      "name": "Women's Socks & Tights - Eczema Clothing",
+      "isPartOf": {
+        "@id": "https://eczemaclothing.com/#website"
+      },
+      "about": {
+        "@id": "https://eczemaclothing.com/#organization"
+      },
+      "description": "Soothe itchy feet and ankles with our organic cotton socks and tights. Hypoallergenic with flat seams - perfect for eczema, psoriasis and sensitive skin."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://eczemaclothing.com/#organization",
+      "name": "Eczema Clothing",
+      "url": "https://eczemaclothing.com/",
+      "sameAs": [
+        "https://www.linkedin.com/company/eczema-clothing/",
+        "https://www.facebook.com/EczemaClothing/",
+        "https://www.tiktok.com/@eczemaclothing"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://eczemaclothing.com/collections/womens-socks-tights#collectionpage",
+      "url": "https://eczemaclothing.com/collections/womens-socks-tights",
+      "mainEntityOfPage": {
+        "@id": "https://eczemaclothing.com/collections/womens-socks-tights#webpage"
+      },
+      "name": "Womens Eczema Socks & Tights - Organic Cotton & No-Elastic Socks – Eczema Clothing",
+      "description": "Pure organic cotton tights and socks for women. Our range of eczema friendly hosiery includes no elastic socks and hypoallergenic cotton tights, designed to comfort sensitive feet and legs and provide relief for dyshidrotic eczema, psoriasis or sensitive skin.",
+      "about": {
+        "@type": "Thing",
+        "name": "Hosiery",
+        "sameAs": [
+          "https://en.wikipedia.org/wiki/Hosiery"
+        ]
+      },
+      "hasPart": [
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/women"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/womens-nightwear"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/womens-underwear"
+         }
+      ]
+    }
+  ]
+}
+</script>
+
+
+{% endif %}
+
+{% if request.path == '/collections/eczema-nightwear' %}
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://eczemaclothing.com/#website",
+      "url": "https://eczemaclothing.com/",
+      "name": "Eczema Clothing",
+      "publisher": {
+        "@id": "https://eczemaclothing.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://eczemaclothing.com/collections/eczema-nightwear#webpage",
+      "url": "https://eczemaclothing.com/collections/eczema-nightwear",
+      "inLanguage": "en",
+      "name": "Adult Eczema Nightwear - Eczema Clothing",
+      "isPartOf": {
+        "@id": "https://eczemaclothing.com/#website"
+      },
+      "about": {
+        "@id": "https://eczemaclothing.com/#organization"
+      },
+      "description": "Try our 100% cotton PJs to soothe itchy skin at night. No internal tags relieve eczema on the neck & Scratch Mittens reduce pain for psoriasis & sensitive skin."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://eczemaclothing.com/#organization",
+      "name": "Eczema Clothing",
+      "url": "https://eczemaclothing.com/",
+      "sameAs": [
+        "https://www.linkedin.com/company/eczema-clothing/",
+        "https://www.facebook.com/EczemaClothing/",
+        "https://www.tiktok.com/@eczemaclothing"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://eczemaclothing.com/collections/eczema-nightwear#collectionpage",
+      "url": "https://eczemaclothing.com/collections/eczema-nightwear",
+      "mainEntityOfPage": {
+        "@id": "https://eczemaclothing.com/collections/eczema-nightwear#webpage"
+      },
+      "name": "Eczema Pyjamas for Adults - Hypoallergenic & Anti-Scratch – Eczema Clothing",
+      "description": "Itch less and sleep better with our eczema pyjamas for adults and children including scratch mittens and hypoallergenic nightwear, designed to soothe itchy skin at night. Our best-selling eczema nightwear range has been helping itchy skin sufferers get a good night's sleep for generations.",
+      "about": {
+        "@type": "Thing",
+        "name": "Nightwear",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q1187616",
+          "https://en.wikipedia.org/wiki/Nightwear"
+        ]
+      },
+      "hasPart": [
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/womens-nightwear"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/mens-nightwear"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/kids-nightwear"
+         }
+      ]
+    }
+  ]
+}
+</script>
+
+
+{% endif %}
+
+{% if request.path == '/collections/kids-socks-tights' %}
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://eczemaclothing.com/#website",
+      "url": "https://eczemaclothing.com/",
+      "name": "Eczema Clothing",
+      "publisher": {
+        "@id": "https://eczemaclothing.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://eczemaclothing.com/collections/kids-socks-tights#webpage",
+      "url": "https://eczemaclothing.com/collections/kids-socks-tights",
+      "inLanguage": "en",
+      "name": "Kids Socks & Tights - Eczema Clothing",
+      "isPartOf": {
+        "@id": "https://eczemaclothing.com/#website"
+      },
+      "about": {
+        "@id": "https://eczemaclothing.com/#organization"
+      },
+      "description": "Relieve eczema on feet & ankles with our kids 100% cotton soft socks and tights. Soothe your children's eczema, psoriasis or sensitive skin with this range."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://eczemaclothing.com/#organization",
+      "name": "Eczema Clothing",
+      "url": "https://eczemaclothing.com/",
+      "sameAs": [
+        "https://www.linkedin.com/company/eczema-clothing/",
+        "https://www.facebook.com/EczemaClothing/",
+        "https://www.tiktok.com/@eczemaclothing"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://eczemaclothing.com/collections/kids-socks-tights#collectionpage",
+      "url": "https://eczemaclothing.com/collections/kids-socks-tights",
+      "mainEntityOfPage": {
+        "@id": "https://eczemaclothing.com/collections/kids-socks-tights#webpage"
+      },
+      "name": "Kids Eczema Socks & Tights - Organic Cotton for Itchy Skin – Eczema Clothing",
+      "description": "We want you and your kids to thrive, not just survive. Our range of organic cotton socks and tights for kids, toddlers and babies are designed to comfort sensitive skin, feet and legs. Offering protection agains ankle, behind the knee, foot and leg eczema.",
+      "about": {
+        "@type": "Thing",
+        "name": "Hosiery",
+        "sameAs": [
+          "https://en.wikipedia.org/wiki/Hosiery"
+        ]
+      },
+      "hasPart": [
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/kids"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/kids-nightwear"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/kids-underwear"
+         }
+      ]
+    }
+  ]
+}
+</script>
+
+
+{% endif %}
+
+{% if request.path == '/collections/schoolwear' %}
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://eczemaclothing.com/#website",
+      "url": "https://eczemaclothing.com/",
+      "name": "Eczema Clothing",
+      "publisher": {
+        "@id": "https://eczemaclothing.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://eczemaclothing.com/collections/schoolwear#webpage",
+      "url": "https://eczemaclothing.com/collections/schoolwear",
+      "inLanguage": "en",
+      "name": "Schoolwear - Eczema Clothing",
+      "isPartOf": {
+        "@id": "https://eczemaclothing.com/#website"
+      },
+      "about": {
+        "@id": "https://eczemaclothing.com/#organization"
+      },
+      "description": "100% Organic Cotton is the key to eczema friendly schoolwear. Cotton pockets in trousers, collars without tags, socks with flat toe seams all relieve itching."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://eczemaclothing.com/#organization",
+      "name": "Eczema Clothing",
+      "url": "https://eczemaclothing.com/",
+      "sameAs": [
+        "https://www.linkedin.com/company/eczema-clothing/",
+        "https://www.facebook.com/EczemaClothing/",
+        "https://www.tiktok.com/@eczemaclothing"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://eczemaclothing.com/collections/schoolwear#collectionpage",
+      "url": "https://eczemaclothing.com/collections/schoolwear",
+      "mainEntityOfPage": {
+        "@id": "https://eczemaclothing.com/collections/schoolwear#webpage"
+      },
+      "name": "Schoolwear - Cotton School Uniform - Eczema Clothing",
+      "description": "Our children spend so much time in school uniform that they deserve to be comfortable and unhindered by the nasty chemical coatings and toxins commonly found in most high street brands, especially if they suffer from allergies, eczema or sensitive skin. Eczema Clothing’s range of organic cotton school uniform is designed to comfort sensitive skin and eczema. Help your children enjoy an itch-free school year with our range of organic cotton school trousers, shirts, skirts and dresses.",
+      "about": {
+        "@type": "Thing",
+        "name": "School Uniform",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q862633",
+          "https://en.wikipedia.org/wiki/School_uniform"
+        ]
+      },
+      "hasPart": [
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/kids"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/kids-nightwear"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/kids-underwear"
+         }
+      ]
+    }
+  ]
+}
+</script>
+
+
+{% endif %}
+
+{% if request.path == '/collections/kids-nightwear' %}
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://eczemaclothing.com/#website",
+      "url": "https://eczemaclothing.com/",
+      "name": "Eczema Clothing",
+      "publisher": {
+        "@id": "https://eczemaclothing.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://eczemaclothing.com/collections/kids-nightwear#webpage",
+      "url": "https://eczemaclothing.com/collections/kids-nightwear",
+      "inLanguage": "en",
+      "name": "Kid's Nightwear - Eczema Clothing",
+      "isPartOf": {
+        "@id": "https://eczemaclothing.com/#website"
+      },
+      "about": {
+        "@id": "https://eczemaclothing.com/#organization"
+      },
+      "description": "Choose pure organic cotton eczema pjs for your child to soothe itchy, sensitive skin. No more sleepless nights - try our best selling Scratch Mittens for kids!"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://eczemaclothing.com/#organization",
+      "name": "Eczema Clothing",
+      "url": "https://eczemaclothing.com/",
+      "sameAs": [
+        "https://www.linkedin.com/company/eczema-clothing/",
+        "https://www.facebook.com/EczemaClothing/",
+        "https://www.tiktok.com/@eczemaclothing"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://eczemaclothing.com/collections/kids-nightwear#collectionpage",
+      "url": "https://eczemaclothing.com/collections/kids-nightwear",
+      "mainEntityOfPage": {
+        "@id": "https://eczemaclothing.com/collections/kids-nightwear#webpage"
+      },
+      "name": "Kids Nightwear - 100% Cotton Pyjamas for Eczema – Eczema Clothing",
+      "description": "Itch less and sleep better - by making organic cotton nightwear part of your solution. Shop organic cotton pyjamas for kids, toddlers and babies with our children’s eczema nightwear range, designed to help itchy skin at night.",
+      "about": {
+        "@type": "Thing",
+        "name": "Nightwear",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q1187616",
+          "https://en.wikipedia.org/wiki/Nightwear"
+        ]
+      },
+      "hasPart": [
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/kids"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/kids-daywear"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/kids-underwear"
+         }
+      ]
+    }
+  ]
+}
+</script>
+
+
+{% endif %}
+
+{% if request.path == '/collections/womens-nightwear' %}
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://eczemaclothing.com/#website",
+      "url": "https://eczemaclothing.com/",
+      "name": "Eczema Clothing",
+      "publisher": {
+        "@id": "https://eczemaclothing.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://eczemaclothing.com/collections/womens-nightwear#webpage",
+      "url": "https://eczemaclothing.com/collections/womens-nightwear",
+      "inLanguage": "en",
+      "name": "Womens Nightwear - Eczema Clothing",
+      "isPartOf": {
+        "@id": "https://eczemaclothing.com/#website"
+      },
+      "about": {
+        "@id": "https://eczemaclothing.com/#organization"
+      },
+      "description": "Soothe itchy skin at night with our women's organic cotton eczema-friendly nightwear. Perfect for sensitive skin and psoriasis for a better night’s sleep!"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://eczemaclothing.com/#organization",
+      "name": "Eczema Clothing",
+      "url": "https://eczemaclothing.com/",
+      "sameAs": [
+        "https://www.linkedin.com/company/eczema-clothing/",
+        "https://www.facebook.com/EczemaClothing/",
+        "https://www.tiktok.com/@eczemaclothing"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://eczemaclothing.com/collections/womens-nightwear#collectionpage",
+      "url": "https://eczemaclothing.com/collections/womens-nightwear",
+      "mainEntityOfPage": {
+        "@id": "https://eczemaclothing.com/collections/womens-nightwear#webpage"
+      },
+      "name": "Women's Eczema Pyjamas - 100% Cotton Ladies PJs – Eczema Clothing",
+      "description": "Itch less and sleep better - by making organic cotton nightwear part of your solution. Whether you have severe eczema or just sensitive skin, our women's nightwear range has been helping women get a good nights’ sleep for generations. Shop organic cotton pyjamas and our pioneering scratch mitten T's in our women's eczema nightwear range, designed to help itchy skin at night.",
+      "about": {
+        "@type": "Thing",
+        "name": "Nightwear",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q1187616",
+          "https://en.wikipedia.org/wiki/Nightwear"
+        ]
+      },
+      "hasPart": [
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/womens-daywear"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/womens-underwear"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/womens-socks-tights"
+         }
+      ]
+    }
+  ]
+}
+</script>
+
+
+{% endif %}
+
+{% if request.path == '/collections/mens-socks' %}
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://eczemaclothing.com/#website",
+      "url": "https://eczemaclothing.com/",
+      "name": "Eczema Clothing",
+      "publisher": {
+        "@id": "https://eczemaclothing.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://eczemaclothing.com/collections/mens-socks#webpage",
+      "url": "https://eczemaclothing.com/collections/mens-socks",
+      "inLanguage": "en",
+      "name": "Men's Socks - Eczema Clothing",
+      "isPartOf": {
+        "@id": "https://eczemaclothing.com/#website"
+      },
+      "about": {
+        "@id": "https://eczemaclothing.com/#organization"
+      },
+      "description": "Comfy socks that soothe itchy feet and ankles. Made from 100% organic cotton with no latex content - perfect for eczema, psoriasis and sensitive skin."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://eczemaclothing.com/#organization",
+      "name": "Eczema Clothing",
+      "url": "https://eczemaclothing.com/",
+      "sameAs": [
+        "https://www.linkedin.com/company/eczema-clothing/",
+        "https://www.facebook.com/EczemaClothing/",
+        "https://www.tiktok.com/@eczemaclothing"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://eczemaclothing.com/collections/mens-socks#collectionpage",
+      "url": "https://eczemaclothing.com/collections/mens-socks",
+      "mainEntityOfPage": {
+        "@id": "https://eczemaclothing.com/collections/mens-socks#webpage"
+      },
+      "name": "Mens Cotton Socks - No-Elastic Socks for Eczema – Eczema Clothing",
+      "description": "Step into comfort with our pure, organic, 100% cotton socks for men - designed with flat toe seams and a relaxed, no-elastic fit for blissful, irritation-free wear. Perfect for soothing sensitive feet and legs, our socks provide relief for eczema, psoriasis, or dyshidrotic eczema.",
+      "about": {
+        "@type": "Thing",
+        "name": "Socks",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q43663",
+          "https://en.wikipedia.org/wiki/Sock"
+        ]
+      },
+      "hasPart": [
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/mens-daywear"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/mens-nightwear"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/mens-underwear"
+         }
+      ]
+    }
+  ]
+}
+</script>
+
+
+{% endif %}
+
+{% if request.path == '/collections/mens-nightwear' %}
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://eczemaclothing.com/#website",
+      "url": "https://eczemaclothing.com/",
+      "name": "Eczema Clothing",
+      "publisher": {
+        "@id": "https://eczemaclothing.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://eczemaclothing.com/collections/mens-nightwear#webpage",
+      "url": "https://eczemaclothing.com/collections/mens-nightwear",
+      "inLanguage": "en",
+      "name": "Mens Nightwear - Eczema Clothing",
+      "isPartOf": {
+        "@id": "https://eczemaclothing.com/#website"
+      },
+      "about": {
+        "@id": "https://eczemaclothing.com/#organization"
+      },
+      "description": "Relieve itchy skin at night with our men's organic cotton nightwear. Designed to soothe eczema, psoriasis and sensitive skin for a better night’s sleep."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://eczemaclothing.com/#organization",
+      "name": "Eczema Clothing",
+      "url": "https://eczemaclothing.com/",
+      "sameAs": [
+        "https://www.linkedin.com/company/eczema-clothing/",
+        "https://www.facebook.com/EczemaClothing/",
+        "https://www.tiktok.com/@eczemaclothing"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://eczemaclothing.com/collections/mens-nightwear#collectionpage",
+      "url": "https://eczemaclothing.com/collections/mens-nightwear",
+      "mainEntityOfPage": {
+        "@id": "https://eczemaclothing.com/collections/mens-nightwear#webpage"
+      },
+      "name": "Mens Eczema Pyjamas - 100% Pure Cotton PJs – Eczema Clothing",
+      "description": "Itch less and sleep better - by making organic cotton nightwear part of your solution. Whether you have severe eczema or just sensitive skin, our men's nightwear range including organic cotton pyjamas has been helping men get a good nights’ sleep for generations.",
+      "about": {
+        "@type": "Thing",
+        "name": "Nightwear",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q1187616",
+          "https://en.wikipedia.org/wiki/Nightwear"
+        ]
+      },
+      "hasPart": [
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/mens-daywear"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/mens-underwear"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://eczemaclothing.com/collections/mens-socks"
+         }
+      ]
+    }
+  ]
+}
+</script>
+
+
+{% endif %}
+

@@ -1,0 +1,182 @@
+/* discover-our-story css start here */
+.discover-our-story{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 66px 0;
+    background-color: #F5E7DA;
+}
+.discover-our-story__wrap{
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+.discover-our-story__left{
+    max-width: 502px;
+    width: 100%;
+    padding: 50px 0 0;
+}
+.discover-our-story__left h2{
+    font-family: var(--font-primary);
+    /* font-family: var(--font-theme); */
+    font-size: 52px;
+    /* font-weight: 400; */
+    font-weight: 700;
+    line-height: 1;
+    text-align: left;
+    color: var(--color-primary);
+    text-transform: capitalize;
+    margin-bottom: 18px;
+}
+.discover-our-story__left > p{
+    font-family: var(--font-theme);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.5;
+    text-align: left;
+    color: var(--color-primary-100);    
+    padding-right: 40px;    
+    margin-bottom: 18px;
+}
+.discover-our-story__desc{
+    width: 100%;    
+    margin-bottom: 24px;
+}
+.discover-our-story__desc p{
+    font-family: var(--font-theme);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    text-align: left;
+    color: var(--color-primary);    
+}
+.discover-our-story__left .button-primary{
+    max-width: 393px;
+    width: 100%;
+}
+.discover-our-story__right{
+    max-width: 671px;
+    width: 100%;
+}
+.discover-our-story__right figure {
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 85.395%;
+    position: relative;
+}
+.discover-our-story__right figure .icon-play-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60px;
+    height: 60px;
+}
+.discover-our-story__right figure .icon-play-video img{
+    width: 60px;
+    height: 60px;
+}
+.discover-our-story__main-img{
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+@media only screen and (max-width: 1500px) and (min-width: 992px) {
+    .discover-our-story{
+        padding: 4.400vw 0;
+    }
+    .discover-our-story__left{
+        max-width: 33.467vw;
+        padding: 3.333vw 0 0;
+    }
+    .discover-our-story__left h2{
+        font-size: 3.467vw;
+        margin-bottom: 1.200vw;
+    }
+    .discover-our-story__left > p{
+        font-size: 1.200vw;
+        padding-right: 2.667vw;    
+        margin-bottom: 1.200vw;
+    }
+    .discover-our-story__desc{
+        margin-bottom: 1.600vw;
+    }
+    .discover-our-story__desc p{
+        font-size: 1.067vw;
+    }
+    .discover-our-story__left .button-primary{
+        max-width: 26.200vw;
+    }
+    .discover-our-story__right{
+        max-width: 44.733vw;
+    }
+    .discover-our-story__right figure {
+        border-radius: 0.533vw;
+    }
+    .discover-our-story__right figure .icon-play-video {
+        width: 4.000vw;
+        height: 4.000vw;
+    } 
+}
+@media only screen and (max-width: 991px){
+    .discover-our-story__wrap{
+        flex-direction: column-reverse;
+    }
+    .discover-our-story__left{
+        max-width: 100%;
+    }
+    .discover-our-story__left > p{
+        padding-right: 0;
+    }
+}
+@media only screen and (max-width: 767px){
+    .discover-our-story {
+        padding: 32px 0;
+    }
+    .discover-our-story__left h2 {
+        font-size: 32px;
+        text-align: center;
+        margin-bottom: 6px;
+    }
+    .discover-our-story__left > p{
+        font-size: 18px;
+        text-align: center;
+    }
+    .discover-our-story__desc p{
+        text-align: center;
+    }
+    .discover-our-story__left .button-primary {
+        max-width: 324px;
+    }
+    .discover-our-story__left{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 0;
+        margin-top: 18px;
+    }
+    .discover-our-story .cus-container{
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+    .discover-our-story__right {
+        max-width: 303px;
+        margin: 0 auto;
+    }
+    .discover-our-story__right figure .icon-play-video {
+        width: 27px;
+        height: 27px;
+    }
+    .discover-our-story__right figure{
+        border-radius: 0;
+    }
+}
+/* discover-our-story css end here */

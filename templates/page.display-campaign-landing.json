@@ -1,0 +1,413 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "default-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "eq_12_banner_v2_zkzAtY": {
+      "type": "eq-12-banner-v2",
+      "name": "EQ 12 Banner V2",
+      "settings": {
+        "list-style": "bullet-point",
+        "desk_image": "shopify://shop_images/Cotton_Comfort_Aug_2025-161-2.jpg",
+        "mob_image": "shopify://shop_images/Cotton_Comfort_Aug_2025-161-2.jpg",
+        "review_line": "<p>Rated <strong>4.58 </strong>based on <strong>2,400+</strong> reviews</p>",
+        "heading": "Relief starts with the right clothing.",
+        "subheading": "Tried-and-tested by families and individuals with eczema and sensitive skin. Discover our breathable, soft, seam-free solutions.",
+        "button_text": "See how we help",
+        "button_link": ""
+      }
+    },
+    "eq_03_featured_icon_UBAVDE": {
+      "type": "eq-03-featured-icon",
+      "blocks": {
+        "logo_mpjrDX": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/as-featured-logo2.png"
+          }
+        },
+        "logo_p4VahG": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/as-featured-logo3.png"
+          }
+        },
+        "logo_aQjMw8": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/as-featured-logo5.png"
+          }
+        },
+        "logo_9wJUNR": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/as-featured-logo4.png"
+          }
+        },
+        "logo_acjUF6": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/daily-mail-new.png"
+          }
+        }
+      },
+      "block_order": [
+        "logo_mpjrDX",
+        "logo_p4VahG",
+        "logo_aQjMw8",
+        "logo_9wJUNR",
+        "logo_acjUF6"
+      ],
+      "name": "EQ 03 Featured Icon",
+      "settings": {
+        "heading": "As Featured In:"
+      }
+    },
+    "page_sections_belmonds_template_PfMzGV": {
+      "type": "page-sections-belmonds-template",
+      "blocks": {
+        "image_with_text_6U4dpp": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/eczema-clothing-review-2.jpg",
+            "section_background_colour": "#f5e7da",
+            "section_text_colour": "#333333",
+            "align": "center",
+            "title": "Created by a mum for her child with severe eczema. Now trusted by 12,000+ customers.",
+            "text": "<p>Our entire <a href=\"https://eczemaclothing.com/collections/cotton-comfort\" title=\"Cotton Comfort\">Cotton Comfort range </a>has been scientifically approved by qualified dermatologists on behalf of Allergy UK.</p><p>All our Cotton Comfort garments are made with Organic Cotton and washable at 60ºc.</p><p>Our range includes undyed natural options that are completely free of chemicals.</p>",
+            "url_text": "Our Story",
+            "url": "shopify://pages/our-story",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_6U4dpp"
+      ],
+      "name": "Belmonds",
+      "settings": {
+        "show_title": true
+      }
+    },
+    "eq_06_video_zGpAyg": {
+      "type": "eq-06-video",
+      "disabled": true,
+      "name": "EQ 06 Video",
+      "settings": {
+        "heading": "Created by a mum for her child with severe eczema. \nNow trusted by 12,000+ customers.",
+        "subheading": "We guess you’ve been looking for solutions to itchy skin for a while",
+        "text": "",
+        "button_text": "DISCOVER OUR STORY",
+        "button_link": "",
+        "video_url": ""
+      }
+    },
+    "page_sections_belmonds_template_thrDAA": {
+      "type": "page-sections-belmonds-template",
+      "name": "Belmonds",
+      "settings": {
+        "show_title": true
+      }
+    },
+    "eq_04_shop_by_category_Pp6xK3": {
+      "type": "eq-04-shop-by-category",
+      "blocks": {
+        "category_HqUkaP": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/Copy_of_3222_-_Baby_Bundles_Template_3.png",
+            "category_name": "Starter Packs",
+            "category_link": "shopify://collections/eczema-clothing-starter-packs-for-kids"
+          }
+        },
+        "category_NLLUg6": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/striped_Albero_hoody.jpg",
+            "category_name": "Kids Daywear",
+            "category_link": "shopify://collections/kids-daywear"
+          }
+        },
+        "category_8tEYaY": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/Eczema_clothing_cotton_comfort_kids_pjs_in_multi_stripe_and_greenblue.jpg",
+            "category_name": "Kids Nightwear",
+            "category_link": "shopify://collections/kids-nightwear"
+          }
+        },
+        "category_QLicFn": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/Cotton_Comfort_Aug_2025-88-2.jpg",
+            "category_name": "All Kids",
+            "category_link": "shopify://collections/kids"
+          }
+        }
+      },
+      "block_order": [
+        "category_HqUkaP",
+        "category_NLLUg6",
+        "category_8tEYaY",
+        "category_QLicFn"
+      ],
+      "name": "EQ 04 Shop By Category",
+      "settings": {
+        "sec_heading": "Shopping For Kids?",
+        "text": "<p>Start here. Our kids starter packs offer 40% off. </p>",
+        "button_text": "Shop All Kids",
+        "button_link": "shopify://collections/kids",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "eq_04_shop_by_category_fnEgwE": {
+      "type": "eq-04-shop-by-category",
+      "blocks": {
+        "category_kMwaEV": {
+          "type": "category",
+          "settings": {
+            "category_name": "",
+            "category_link": ""
+          }
+        },
+        "category_4kkN4H": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/shop-by-category2.jpg",
+            "category_name": "Women",
+            "category_link": "shopify://collections/womens-cotton-clothing"
+          }
+        },
+        "category_Hf4YRg": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/shop-by-category1.jpg",
+            "category_name": "Men",
+            "category_link": "shopify://collections/men"
+          }
+        },
+        "category_CVTBBn": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/Cotton_Comfort_Aug_2025-360-2.jpg",
+            "category_name": "Cotton Comfort",
+            "category_link": "shopify://collections/cotton-comfort"
+          }
+        },
+        "category_RGRbUr": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/A34_Burgundy_1.jpg",
+            "category_name": "Socks & More",
+            "category_link": "https://eczemaclothing.com/collections/all?sort=best-selling&pf_t_category=Socks%20and%20Tights&pf_t_category=Accessories&pf_t_adult=Men&pf_t_adult=Women"
+          }
+        }
+      },
+      "block_order": [
+        "category_kMwaEV",
+        "category_4kkN4H",
+        "category_Hf4YRg",
+        "category_CVTBBn",
+        "category_RGRbUr"
+      ],
+      "name": "EQ 04 Shop By Category",
+      "settings": {
+        "sec_heading": "Shopping for Adults?",
+        "text": "",
+        "button_text": "Shop All Adults",
+        "button_link": "https://eczemaclothing.com/collections/all?sort=best-selling&pf_t_adult=Men&pf_t_adult=Women",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "eq_04_shop_by_category_BkXKnF": {
+      "type": "eq-04-shop-by-category",
+      "blocks": {
+        "category_J4MpKJ": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/3516_-_Christmas_2025_SQ_600x600_For_Him.jpg",
+            "category_name": "Gifts for Him",
+            "category_link": "shopify://collections/gifts-for-him"
+          }
+        },
+        "category_WEthHD": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/3516_-_Christmas_2025_SQ_600x600_For_Her.jpg",
+            "category_name": "Gifts for her",
+            "category_link": "shopify://collections/gifts-for-her"
+          }
+        },
+        "category_KgH3gi": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/3516_-_Christmas_2025_SQ_600x600_For_Kids.jpg",
+            "category_name": "Gifts for Kids",
+            "category_link": ""
+          }
+        },
+        "category_zhRyXe": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/3516_-_Christmas_2025_SQ_600x600_Main.jpg",
+            "category_name": "Gifts for everyone",
+            "category_link": ""
+          }
+        },
+        "category_R6iDkB": {
+          "type": "category",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/3516_-_Christmas_2025_SQ_600x600__25-50.jpg",
+            "category_name": "From £25-50",
+            "category_link": ""
+          }
+        },
+        "category_8HcwxD": {
+          "type": "category",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/3516_-_Christmas_2025_SQ_600x600__50.jpg",
+            "category_name": "Gifts £50+",
+            "category_link": ""
+          }
+        },
+        "category_GPxdkg": {
+          "type": "category",
+          "settings": {
+            "category_name": "",
+            "category_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_J4MpKJ",
+        "category_WEthHD",
+        "category_KgH3gi",
+        "category_zhRyXe",
+        "category_R6iDkB",
+        "category_8HcwxD",
+        "category_GPxdkg"
+      ],
+      "name": "EQ 04 Shop By Category",
+      "settings": {
+        "sec_heading": "Christmas Gift Guides",
+        "text": "<p>Shop our 2025 gift guides for children and adults with sensitive skin and eczema. </p>",
+        "button_text": "shop all gifts",
+        "button_link": "shopify://collections/all-christmas",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "rich_text_EVrEJk": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "title": "Not Ready to Shop?",
+        "text": "<p>Download our free eczema 101 guide,.</p><p>A real-life toolkit of skin-kind advice, practical tips, and lived experience to help you feel more comfortable, every day.</p>",
+        "button_label": "",
+        "button_link": "",
+        "section_url_style": "button_1",
+        "enlarge_text": false,
+        "full_width": false,
+        "color_bg": "#f5e7da",
+        "color_title": "#333333",
+        "color_text": "#333333"
+      }
+    },
+    "1761744514672e4f39": {
+      "type": "apps",
+      "blocks": {
+        "klaviyo_email_marketing_sms_form_embed_block_Qp6taA": {
+          "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/form-embed-block/2632fe16-c075-4321-a88b-50b567f42507",
+          "settings": {
+            "formId": "VvsQQa"
+          }
+        }
+      },
+      "block_order": [
+        "klaviyo_email_marketing_sms_form_embed_block_Qp6taA"
+      ],
+      "settings": {}
+    },
+    "eq_hp_review_HnwkHr": {
+      "type": "eq-hp-review",
+      "name": "EQ App Review Slider",
+      "settings": {
+        "review_line": "",
+        "heading": "",
+        "text": "",
+        "button_text": "shop now",
+        "button_link": "",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "1761748334c58a884c": {
+      "type": "apps",
+      "blocks": {
+        "reviews_io_reviewsio_card_carousel_RdKxXE": {
+          "type": "shopify://apps/reviews-io/blocks/reviewsio-card-carousel/92a082e5-b297-4e88-b428-ac96cbc505f9",
+          "settings": {
+            "star": "#000000",
+            "review_type": "product",
+            "reviews_shown": 20,
+            "header_bg_colour": "#000000",
+            "header_colour": "#ffffff",
+            "header_star_colour": "#ffffff",
+            "heading_text_colour": "#0e1311",
+            "heading_font": "sans_serif_n4",
+            "body_text_colour": "#0e1311",
+            "badge_icon_colour": "#0e1311",
+            "badge_text_colour": "#0e1311",
+            "bg_start_colour": "#ffffff",
+            "bg_end_colour": "#ffffff",
+            "item_border_width": "0px",
+            "item_border_colour": "#f2f2f2",
+            "item_border_radius": "0px",
+            "item_shadow_size": "10px",
+            "item_shadow_colour": "#f2f2f2",
+            "enable_rich_snippets": false,
+            "disable_same_customer": false,
+            "logo_colour": "var(--logo-inverted)"
+          }
+        }
+      },
+      "block_order": [
+        "reviews_io_reviewsio_card_carousel_RdKxXE"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "17617523825b066d9a": {
+      "type": "apps",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "eq_12_banner_v2_zkzAtY",
+    "eq_03_featured_icon_UBAVDE",
+    "page_sections_belmonds_template_PfMzGV",
+    "eq_06_video_zGpAyg",
+    "page_sections_belmonds_template_thrDAA",
+    "eq_04_shop_by_category_Pp6xK3",
+    "eq_04_shop_by_category_fnEgwE",
+    "eq_04_shop_by_category_BkXKnF",
+    "rich_text_EVrEJk",
+    "1761744514672e4f39",
+    "eq_hp_review_HnwkHr",
+    "1761748334c58a884c",
+    "17617523825b066d9a"
+  ]
+}

@@ -1,0 +1,229 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page-sections-trade-in-landing-template",
+      "blocks": {
+        "richtext_kejimx": {
+          "type": "richtext",
+          "settings": {
+            "title": "Trade-in Update",
+            "text": "<p>When we launched our Trade-In Scheme, our goal was simple:<br/><br/>to extend the life of specialist eczema clothing and make it easier for families to pass items on.</p><p>Over the past couple of years, we’ve carefully reviewed how the scheme has worked in practice. Unfortunately, very few garments were returned, and we haven’t been able to resell or reuse items in the way we’d hoped. At the same time, the costs of running the scheme — including technology, postage and administration — have become increasingly significant for a small independent business like ours.</p><p>After much consideration, we’ve made the difficult decision to close the Trade-In Scheme.</p><p></p><h3>Why We’ve Made This Decision</h3><p>As a mission-led business, our priority is to focus our time and resources on what helps most — designing and sourcing clothing that genuinely reduces irritation, improves sleep and supports healing skin.</p><p>Continuing the scheme would mean diverting funds away from product development, customer support and maintaining the quality standards you rely on. That didn’t feel right.</p><p>We believe in being open with our community, and this decision ensures we remain sustainable and able to serve you long-term.</p><p></p><h3>What Happened to the Items We Received?</h3><p>We want to reassure you that every garment returned to us has been handled responsibly.</p><p>All items sent back through the scheme have been donated to <a href=\"https://cottonliveson.org/\" target=\"_blank\" title=\"https://cottonliveson.org/\"><strong>Cotton Lives On</strong></a>, a UK initiative that transforms old cotton clothing into new products such as mattresses and insulation for communities in need.</p><p>By partnering with Cotton Lives On, we’ve ensured that returned garments have been recycled and repurposed — keeping textiles out of landfill and supporting wider environmental and social impact.</p><p>While the scheme hasn’t been viable for us to continue operationally, we are proud that the items we did receive have gone on to do good.</p>",
+            "richtext_background_colour": "#f2f2f2",
+            "richtext_text_colour": "#333333",
+            "align": "left"
+          }
+        },
+        "richtext_eM4hnE": {
+          "type": "richtext",
+          "settings": {
+            "title": "What To Do With Outgrown or Unneeded Items",
+            "text": "<h2></h2><p>We know many of you still want your garments to have a second life — and we absolutely support that.</p><h3>Join Our Private Facebook Community</h3><p>Our private Facebook group is a welcoming space for adults and parents managing eczema and sensitive skin. Members are welcome to:</p><ul><li>Sell or gift pre-loved eczema specialist clothing<br/></li><li>Ask for recommendations<br/></li><li>Share advice and support<br/></li><li>Connect with others who understand<br/></li></ul><p><a href=\"https://www.facebook.com/groups/eczemaclothingcommunity/\" target=\"_blank\" title=\"https://www.facebook.com/groups/eczemaclothingcommunity/\"><strong>Join our Facebook group here</strong></a></p><p>(You can also list items directly within the group once you're a member.)</p><h3></h3><h3>Use Local Textile Recycling Schemes</h3><p>There are now many local council textile recycling programmes across the UK. Organic cotton garments can usually be recycled easily through these schemes, even if they’re worn out.</p><p>We encourage you to check your local council website for textile recycling options in your area.</p>",
+            "richtext_background_colour": "#f2f2f2",
+            "richtext_text_colour": "#333333",
+            "align": "left"
+          }
+        },
+        "richtext_pFmkEw": {
+          "type": "richtext",
+          "settings": {
+            "title": "Thank You",
+            "text": "<p>We’re incredibly grateful to everyone who supported the Trade-In Scheme. Your intention to recycle and reduce waste aligns strongly with our own commitment to thoughtful, responsible business.</p><p>Our purpose remains the same:<br/><br/><strong>to significantly reduce the impact of eczema and other itchy skin conditions — enabling people to live more comfortably and confidently.</strong></p><p>Tried. Tested. Trusted since 1980.</p>",
+            "richtext_background_colour": "#f2f2f2",
+            "richtext_text_colour": "#333333",
+            "align": "left"
+          }
+        },
+        "full_width_image_4Vxf9X": {
+          "type": "full-width-image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/eczema-clothing-trade-in-header.jpg",
+            "color_overlay_background": "#ffffff",
+            "color_overlay_text": "#333333",
+            "overlay_title": "",
+            "overlay_text": "",
+            "overlay_url_text": "",
+            "overlay_url": "",
+            "overlay_url_style": "button_1",
+            "overlay_position_x": 50,
+            "overlay_position_y": 70
+          }
+        },
+        "richtext_jijrNX": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "title": "",
+            "text": "<h3>Trade in your unwanted Eczema Clothing for shopping credits and we'll make sure it goes to a good home.<br/>Nothing you send us will end up in landfill or be sent overseas. </h3>",
+            "richtext_background_colour": "#ffffff",
+            "richtext_text_colour": "#0b1e4c",
+            "align": "center"
+          }
+        },
+        "custom_html_aDWzkf": {
+          "type": "custom-html",
+          "disabled": true,
+          "settings": {
+            "custom_html": "<h3 style=\"text-align:center;\">It’s so easy… </h3>\n\n\n                    <div class=\"grid-flex\">\n\n                        <div class=\"product-block grid-flex__item one-third small-down--one-whole\">\n                            <div class=\"hover-images global-border-radius\">\n                                <a class=\"product-block__image image-one\">\n                                    <div class=\"rimage-outer-wrapper\" style=\"max-width: 1000px; max-height: 1000px\">\n                                        <div class=\"rimage-wrapper lazyload--placeholder\" style=\"padding-top:100.0%\">\n\n                                            <img class=\"rimage__image lazyload fade-in \" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'/%3E\" data-src=\"https://cdn.shopify.com/s/files/1/0376/7258/3227/files/no-bother.jpg?v=1695997237\" data-widths=\"[180, 220, 300, 360, 460, 540, 720, 900, 1080, 1296, 1512, 1728, 2048]\" data-aspectratio=\"1.0\" data-sizes=\"auto\" alt=\"No Bother\">\n\n                                            <noscript>\n\n                                                <img src=\"https://cdn.shopify.com/s/files/1/0376/7258/3227/files/no-bother.jpg?v=1695997237\" alt=\"No Bother\" class=\"rimage__image\">\n                                            </noscript>\n                                        </div>\n                                    </div>\n\n                                </a>\n                            </div>\n                           \n                        </div>\n\n                        <div class=\"product-block grid-flex__item one-third small-down--one-whole\">\n                            <div class=\"hover-images global-border-radius\">\n                                <a class=\"product-block__image image-one\">\n                                    <div class=\"rimage-outer-wrapper\" style=\"max-width: 2500px; max-height: 2500px\">\n                                        <div class=\"rimage-wrapper lazyload--placeholder\" style=\"padding-top:100.0%\">\n\n                                            <img class=\"rimage__image lazyload fade-in \" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'/%3E\" data-src=\"https://cdn.shopify.com/s/files/1/0376/7258/3227/files/no-quibble.jpg?v=1695997365\" data-widths=\"[180, 220, 300, 360, 460, 540, 720, 900, 1080, 1296, 1512, 1728, 2048]\" data-aspectratio=\"1.0\" data-sizes=\"auto\" alt=\"No Quibble\">\n\n                                            <noscript>\n\n                                                <img src=\"https://cdn.shopify.com/s/files/1/0376/7258/3227/files/no-quibble.jpg?v=1695997365\" alt=\"No Quibble\" class=\"rimage__image\">\n                                            </noscript>\n                                        </div>\n                                    </div>\n\n                                </a>\n                            </div>\n                            \n                        </div>\n\n                        <div class=\"product-block grid-flex__item one-third small-down--one-whole\">\n                            <div class=\"hover-images global-border-radius\">\n                                <a class=\"product-block__image image-one\">\n                                    <div class=\"rimage-outer-wrapper\" style=\"max-width: 1000px; max-height: 1000px\">\n                                        <div class=\"rimage-wrapper lazyload--placeholder\" style=\"padding-top:100.0%\">\n\n                                            <img class=\"rimage__image lazyload fade-in \" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'/%3E\" data-src=\"https://cdn.shopify.com/s/files/1/0376/7258/3227/files/no-charges.jpg?v=1695997365\" data-widths=\"[180, 220, 300, 360, 460, 540, 720, 900, 1080, 1296, 1512, 1728, 2048]\" data-aspectratio=\"1.0\" data-sizes=\"auto\" alt=\"No Charges\">\n\n                                            <noscript>\n\n                                                <img src=\"https://cdn.shopify.com/s/files/1/0376/7258/3227/files/no-charges.jpg?v=1695997365\" alt=\"No Charges\" class=\"rimage__image\">\n                                            </noscript>\n                                        </div>\n                                    </div>\n\n                                </a>\n                            </div>\n                            \n                        </div>\n\n                    </div>"
+          }
+        },
+        "richtext_TQPFgC": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "title": "What is it?",
+            "text": "<p>As part of our ongoing commitment to improve our sustainability credentials we are thrilled to introduce our Trade In initiative...</p><p><strong>Reduce</strong> - customers can now return outgrown, unused, unwanted Eczema Clothing items. </p><p><strong>Reuse</strong> – all clothing in usable condition will be either re-sold on our website or given to our charity partner <a href=\"https://eczemaclothing.com/pages/working-together-with-eczema-outreach-support\" target=\"_blank\" title=\"https://eczemaclothing.com/pages/working-together-with-eczema-outreach-support\">Eczema Outreach Support</a> (EOS) to donate to kids and families living with eczema.  </p><p><strong>Recycle</strong> - any unusable items will be passed onto our recycling partner Cotton Lives On, who recycle cotton and turn it into mattresses, many of which go to the homeless.  </p><p><strong>Reward</strong> - for every item you return to us, you’ll be given a credit to spend on-line and get something new!  </p>",
+            "richtext_background_colour": "#f2f2f2",
+            "richtext_text_colour": "#0b1e4c",
+            "align": "left"
+          }
+        },
+        "full_width_image_xD6RcG": {
+          "type": "full-width-image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/reuse-recycle-reduce.png",
+            "color_overlay_background": "#ffffff",
+            "color_overlay_text": "#333333",
+            "overlay_title": "",
+            "overlay_text": "",
+            "overlay_url_text": "",
+            "overlay_url": "",
+            "overlay_url_style": "button_1",
+            "overlay_position_x": 50,
+            "overlay_position_y": 70
+          }
+        },
+        "richtext_XmeJfW": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "title": "What can I Trade in? ",
+            "text": "<p>We'll accept any Eczema Clothing stock item that has a <strong>high cotton content</strong>, is clean, undamaged, and unmodified, regardless of its age.   </p><p>This covers the majority of our brands including Cotton Comfort, Living Crafts, Grodo and Albero amongst others.  The only three brands we <strong>cannot</strong> currently take back are  </p><ul><li><span style=\"text-decoration:underline\">Eco Outfitter</span> school uniform - we don’t hold this stock, it is shipped directly, so we can’t take this back.  </li><li><span style=\"text-decoration:underline\">Julie May</span> underwear – these items contain silk which we cannot recycle at the moment.  </li><li><span style=\"text-decoration:underline\">Happy Skin</span> kidswear – these are made of Tencel which again we cannot currently recycle.</li></ul><p>The scheme is only available throughout the UK. We're sorry that the carbon footprint and cost to return international items negate the benefits at the moment. </p>",
+            "richtext_background_colour": "#ffffff",
+            "richtext_text_colour": "#0b1e4c",
+            "align": "left"
+          }
+        },
+        "richtext_rExCi6": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "title": "Here's how it works",
+            "text": "",
+            "richtext_background_colour": "#ffffff",
+            "richtext_text_colour": "#0b1e4c",
+            "align": "center"
+          }
+        },
+        "image_with_text_9BiCBH": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/trade-in-step-1.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Step 1",
+            "text": "<p>No photo's necessary!</p><p>Visit our online portal and simply select or add the items you'd like to trade-in.</p><p><a href=\"/pages/trade-in-buy-back-price-list\" target=\"_blank\" title=\"Trade-In Buy Back Price List\"><strong>Trade In Prices</strong></a></p>",
+            "url_text": "Start Trading In",
+            "url": "https://pure-cotton-comfort.myshopify.com/apps/trade-in",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_DHFVqc": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/trade-in-step-2.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Step 2",
+            "text": "<p>Return items with FREE shipping!</p><p>Simply download the shipping label and securely package up your items.</p><p><a href=\"/pages/trade-in-buy-back-price-list\" target=\"_blank\" title=\"Trade-In Buy Back Price List\"><strong>Trade In Prices</strong></a></p>",
+            "url_text": "Start Trading In",
+            "url": "https://pure-cotton-comfort.myshopify.com/apps/trade-in",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_44KE9Q": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/trade-in-step-3_74edbac0-9070-4e31-872a-006ea84d336f.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Step 3",
+            "text": "<p>Credit on it's way!</p><p>For every item you return to us, you'll be given a credit to spend on-line.</p><p>Keep an eye on your inbox - it could take up to 3 weeks from receipt of your items and processing to issuing your credit.</p><p><a href=\"/pages/trade-in-buy-back-price-list\" target=\"_blank\" title=\"Trade-In Buy Back Price List\"><strong>Trade In Prices</strong></a></p>",
+            "url_text": "Start Trading In",
+            "url": "https://pure-cotton-comfort.myshopify.com/apps/trade-in",
+            "url_style": "button_1"
+          }
+        },
+        "richtext_pRbkbe": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "title": "",
+            "text": "<h2><a href=\"/pages/trade-in-buy-back-price-list\" target=\"_blank\" title=\"Trade-In Buy Back Price List\">Still have questions?</a></h2><p><br/><a href=\"/pages/trade-in-faqs\" target=\"_blank\" title=\"Trade-In - FAQs\"><strong>Click here for our FAQ page </strong></a></p>",
+            "richtext_background_colour": "#f5e7da",
+            "richtext_text_colour": "#0b1e4c",
+            "align": "center"
+          }
+        },
+        "image_with_text_kVtbFw": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/Untitled_design_0fcd956b-1367-4dd8-a678-3519bd4ee858.png",
+            "section_background_colour": "#f2efdc",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Why are we doing this?",
+            "text": "<p>Find out why we are so passionate about doing our bit for the planet, helping others and reducing clothing waste over on our Blog.</p>",
+            "url_text": "Blog",
+            "url": "shopify://blogs/itchy-skin-matters/reuse-and-recycle-how-can-we-make-a-difference",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_kejimx",
+        "richtext_eM4hnE",
+        "richtext_pFmkEw",
+        "full_width_image_4Vxf9X",
+        "richtext_jijrNX",
+        "custom_html_aDWzkf",
+        "richtext_TQPFgC",
+        "full_width_image_xD6RcG",
+        "richtext_XmeJfW",
+        "richtext_rExCi6",
+        "image_with_text_9BiCBH",
+        "image_with_text_DHFVqc",
+        "image_with_text_44KE9Q",
+        "richtext_pRbkbe",
+        "image_with_text_kVtbFw"
+      ],
+      "settings": {
+        "show_title": false
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

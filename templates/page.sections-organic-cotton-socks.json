@@ -1,0 +1,348 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page-sections-organic-cotton-socks-template",
+      "blocks": {
+        "collection_VgbdHP": {
+          "type": "collection",
+          "settings": {
+            "title": "",
+            "link_text": "",
+            "collection": "organic-cotton-socks",
+            "show_vendor": false,
+            "enable_carousel": false,
+            "grid": 4,
+            "row_count": 1
+          }
+        },
+        "richtext_wYKWFb": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "title": "Why are our socks great for itchy skin?",
+            "text": "",
+            "richtext_background_colour": "#ffffff",
+            "richtext_text_colour": "#0b1e4c",
+            "align": "center"
+          }
+        },
+        "image_with_text_kiyWhb": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/organic-cotton.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Fabric - 100% Organic Cotton",
+            "text": "<p>The right fabric for itchy skin needs to be chemical-free, latex free and just the right thickness and weight to comfort but not overheat sensitive feet and legs.  <br/>Organic Cotton fits the bill perfectly. </p><p>This breathable sustainable fabric is light enough to float over burning skin yet strong enough to protect it.  It looks good and lasts well.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_VfpDeR": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/toe-seams.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Design - Attention to detail",
+            "text": "<p>The right design for itchy skin needs to protect your skin, fit well and have no raised seams.    </p><p>Our pioneering range of eczema clothing has been thoughtfully chosen by people who understand skin conditions.  Our socks and tights are made of fine rib with flat hand-linked toe seams and no tight exposed elastic around the ankle and no itchy wool or nylon in sight. </p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "custom_html_79rAem": {
+          "type": "custom-html",
+          "disabled": true,
+          "settings": {
+            "custom_html": "<div id=\"shopify-section-1653665307c6d9fd45\" class=\"shopify-section section-collection-list\">\n            <section class=\"relative large-row container\" data-section-id=\"1653665307c6d9fd45\" data-section-type=\"collection-list\">\n                <div class=\"page-width\">\n\n                    <div class=\"grid-flex\">\n\n                        <div class=\"product-block grid-flex__item one-third small-down--one-half\">\n                            <div class=\"hover-images global-border-radius\">\n                                <a class=\"product-block__image image-one\" href=\"/collections/womens-socks-tights\">\n                                    <div class=\"rimage-outer-wrapper\" style=\"max-width: 1000px; max-height: 1000px\">\n                                        <div class=\"rimage-wrapper lazyload--placeholder\" style=\"padding-top:100.0%\">\n\n                                            <img class=\"rimage__image lazyload fade-in \" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'/%3E\" data-src=\"//cdn.shopify.com/s/files/1/0376/7258/3227/collections/women-socks-tights_{width}x.jpg?v=1611675461\" data-widths=\"[180, 220, 300, 360, 460, 540, 720, 900, 1080, 1296, 1512, 1728, 2048]\" data-aspectratio=\"1.0\" data-sizes=\"auto\" alt=\"Organic Cotton Socks and Tights for Women\">\n\n                                            <noscript>\n\n                                                <img src=\"//cdn.shopify.com/s/files/1/0376/7258/3227/collections/women-socks-tights_1024x1024.jpg?v=1611675461\" alt=\"Organic Cotton Socks and Tights for Women\" class=\"rimage__image\">\n                                            </noscript>\n                                        </div>\n                                    </div>\n\n                                </a>\n                            </div>\n                            <div class=\"product-block__title\">\n                                <a href=\"/collections/womens-socks-tights\">womens socks &amp; tights</a>\n                            </div>\n                        </div>\n\n                        <div class=\"product-block grid-flex__item one-third small-down--one-half\">\n                            <div class=\"hover-images global-border-radius\">\n                                <a class=\"product-block__image image-one\" href=\"/collections/mens-socks\">\n                                    <div class=\"rimage-outer-wrapper\" style=\"max-width: 1000px; max-height: 1000px\">\n                                        <div class=\"rimage-wrapper lazyload--placeholder\" style=\"padding-top:100.0%\">\n\n                                            <img class=\"rimage__image lazyload fade-in \" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'/%3E\" data-src=\"//cdn.shopify.com/s/files/1/0376/7258/3227/collections/mens-socks-tights_{width}x.jpg?v=1611680410\" data-widths=\"[180, 220, 300, 360, 460, 540, 720, 900, 1080, 1296, 1512, 1728, 2048]\" data-aspectratio=\"1.0\" data-sizes=\"auto\" alt=\"Pure Cotton Socks and Tights for Men\">\n\n                                            <noscript>\n\n                                                <img src=\"//cdn.shopify.com/s/files/1/0376/7258/3227/collections/mens-socks-tights_1024x1024.jpg?v=1611680410\" alt=\"Pure Cotton Socks and Tights for Men\" class=\"rimage__image\">\n                                            </noscript>\n                                        </div>\n                                    </div>\n\n                                </a>\n                            </div>\n                            <div class=\"product-block__title\">\n                                <a href=\"/collections/mens-socks\">mens socks</a>\n                            </div>\n                        </div>\n\n                        <div class=\"product-block grid-flex__item one-third small-down--one-half\">\n                            <div class=\"hover-images global-border-radius\">\n                                <a class=\"product-block__image image-one\" href=\"/collections/kids-socks-tights\">\n                                    <div class=\"rimage-outer-wrapper\" style=\"max-width: 1000px; max-height: 1000px\">\n                                        <div class=\"rimage-wrapper lazyload--placeholder\" style=\"padding-top:100.0%\">\n\n                                            <img class=\"rimage__image lazyload fade-in \" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'/%3E\" data-src=\"//cdn.shopify.com/s/files/1/0376/7258/3227/collections/kids-socks-tights_{width}x.jpg?v=1611684510\" data-widths=\"[180, 220, 300, 360, 460, 540, 720, 900, 1080, 1296, 1512, 1728, 2048]\" data-aspectratio=\"1.0\" data-sizes=\"auto\" alt=\"Organic Cotton Socks and Tights for Kids\">\n\n                                            <noscript>\n\n                                                <img src=\"//cdn.shopify.com/s/files/1/0376/7258/3227/collections/kids-socks-tights_1024x1024.jpg?v=1611684510\" alt=\"Organic Cotton Socks and Tights for Kids\" class=\"rimage__image\">\n                                            </noscript>\n                                        </div>\n                                    </div>\n\n                                </a>\n                            </div>\n                            <div class=\"product-block__title\">\n                                <a href=\"/collections/kids-socks-tights\">kids socks &amp; tights</a>\n                            </div>\n                        </div>\n\n                    </div>\n                </div>\n            </section>\n\n        </div>"
+          }
+        },
+        "image_with_text_4MmAaA": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/national-feet-week.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#71a6ae",
+            "align": "center",
+            "title": "itchy skin matters",
+            "text": "<p>We’re a hub of support and information for people with sensitive skin. Through our blog ’Itchy Skin Matters’ we aim to raise the voices of those who are often overlooked within the eczema community. You’ll also find our personal insights, top tips and expert advice on our website. <br/></p>",
+            "url_text": "Top Tips for Itchy Ankles and Itchy Feet",
+            "url": "shopify://blogs/itchy-skin-matters/itchy-feet",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "collection_VgbdHP",
+        "richtext_wYKWFb",
+        "image_with_text_kiyWhb",
+        "image_with_text_VfpDeR",
+        "custom_html_79rAem",
+        "image_with_text_4MmAaA"
+      ],
+      "disabled": true,
+      "settings": {
+        "show_title": false
+      }
+    },
+    "full_width_image_section_t7kqLd": {
+      "type": "full-width-image-section",
+      "custom_css": [
+        "@media (max-width: 767px) {{display: none !important; }}"
+      ],
+      "name": "Full width image",
+      "settings": {
+        "image": "shopify://shop_images/Relief_for_Hands_That_Need_a_Break_1900_x_800_px_4.png",
+        "image_link": "https://eczemaclothing.com/collections/all?sort=best-selling&pf_t_adult=Men&pf_t_adult=Women&pf_t_category=Socks%20and%20Tights",
+        "color_overlay_background": "#ffffff",
+        "color_overlay_text": "#333333",
+        "overlay_title": "",
+        "overlay_text": "",
+        "overlay_url_text_1": "",
+        "overlay_url_1": "",
+        "overlay_url_text_2": "",
+        "overlay_url_2": "",
+        "overlay_url_style": "button_1",
+        "overlay_position_x": 50,
+        "overlay_position_y": 70,
+        "color_label_background": "#ffffff",
+        "color_label_text": "#333333",
+        "show_chevron": true,
+        "product_id_1": "",
+        "chevron_position_1": "right",
+        "label_position_x_1": 20,
+        "label_position_y_1": 30,
+        "product_id_2": "",
+        "chevron_position_2": "right",
+        "label_position_x_2": 80,
+        "label_position_y_2": 50
+      }
+    },
+    "full_width_image_section_nTWMQG": {
+      "type": "full-width-image-section",
+      "custom_css": [
+        "@media screen and (min-width: 750px) {{display: none; }}"
+      ],
+      "name": "Full width image",
+      "settings": {
+        "image": "shopify://shop_images/Relief_for_Hands_That_Need_a_Break_685_x_685_px_1.png",
+        "image_link": "https://eczemaclothing.com/collections/all?sort=best-selling&pf_t_adult=Men&pf_t_adult=Women&pf_t_category=Socks%20and%20Tights",
+        "color_overlay_background": "#ffffff",
+        "color_overlay_text": "#333333",
+        "overlay_title": "",
+        "overlay_text": "",
+        "overlay_url_text_1": "",
+        "overlay_url_1": "",
+        "overlay_url_text_2": "",
+        "overlay_url_2": "",
+        "overlay_url_style": "button_1",
+        "overlay_position_x": 50,
+        "overlay_position_y": 70,
+        "color_label_background": "#ffffff",
+        "color_label_text": "#333333",
+        "show_chevron": true,
+        "product_id_1": "",
+        "chevron_position_1": "right",
+        "label_position_x_1": 20,
+        "label_position_y_1": 30,
+        "product_id_2": "",
+        "chevron_position_2": "right",
+        "label_position_x_2": 80,
+        "label_position_y_2": 50
+      }
+    },
+    "page_story_template_jWgczQ": {
+      "type": "page-story-template",
+      "blocks": {
+        "collection_yXkzTF": {
+          "type": "collection",
+          "settings": {
+            "title": "Women's Socks and Tights",
+            "link_text": "Shop now",
+            "collection": "womens-socks-tights",
+            "show_vendor": false,
+            "enable_carousel": true,
+            "grid": 4,
+            "row_count": 1
+          }
+        }
+      },
+      "block_order": [
+        "collection_yXkzTF"
+      ],
+      "name": "Story Page",
+      "settings": {
+        "show_title": false
+      }
+    },
+    "featured_collection_jrVcen": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "title": "Men's Socks",
+        "link_text": "Shop now",
+        "collection": "mens-socks",
+        "show_vendor": false,
+        "enable_carousel": true,
+        "grid": 4,
+        "row_count": 1
+      }
+    },
+    "featured_collection_fqn8gP": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "title": "Kids Socks & Tights",
+        "link_text": "Shop now",
+        "collection": "kids-socks-tights",
+        "show_vendor": false,
+        "enable_carousel": true,
+        "grid": 4,
+        "row_count": 1
+      }
+    },
+    "featured_product_CTUJaP": {
+      "type": "featured-product",
+      "name": "Featured product",
+      "settings": {
+        "product": "no-elastic-socks-100-organic-cotton",
+        "description": "<p><strong>Customer Favourite<br/></strong>These breathable cotton socks protect and soothe sensitive skin, making them ideal for those with eczema, circulation issues, or itchy feet. Designed with flat hand-linked toe seams for all-day comfort.</p>",
+        "show_vendor": false,
+        "url_style": "button_1",
+        "section_background_colour": "#f5e7da",
+        "section_text_colour": "#333333",
+        "enable_video_looping": false,
+        "layout": "image_before"
+      }
+    },
+    "eq_collection_banner_YDWc7x": {
+      "type": "eq-collection-banner",
+      "name": "EQ Collection Banner",
+      "settings": {
+        "review_line": "<p>\"Best socks my Mum has ever worn. Very comfortable and do not irritate her skin. She loved the first three pairs she brought so much she brought three more!! ” (Verified Purchase - No Elastic Socks)</p>"
+      }
+    },
+    "new_txt_img_YdEP4q": {
+      "type": "new-txt-img",
+      "blocks": {
+        "logos_ArFQk8": {
+          "type": "logos",
+          "settings": {}
+        },
+        "logos_JGthWH": {
+          "type": "logos",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "logos_ArFQk8",
+        "logos_JGthWH"
+      ],
+      "disabled": true,
+      "name": "New Text Image",
+      "settings": {
+        "left_column_heading": "Why Buy Organic Cotton Socks from Eczema Clothing?",
+        "paragraph_1": "<ul><li>Organic Cotton</li></ul>",
+        "paragraph_2": "<ul><li>Designed for Sensitive Skin & Eczema</li></ul>",
+        "paragraph_3": "",
+        "paragraph_4": "<p>Default paragraph text</p>",
+        "right_column_image": "shopify://shop_images/striped-socks.jpg",
+        "final_section_heading": "Get Yours Today!"
+      }
+    },
+    "eq_07_our_clothes_fWiRFE": {
+      "type": "eq-07-our-clothes",
+      "blocks": {
+        "features_PjWJNa": {
+          "type": "features",
+          "settings": {
+            "image": "shopify://shop_images/cotton-buds.jpg",
+            "heading": "Organic Cotton",
+            "text": "<p>The right fabric for itchy skin needs to be chemical-free, latex free and just the right thickness and weight to comfort but not overheat sensitive feet and legs.  <br/>Organic Cotton fits the bill perfectly. </p><p>This breathable sustainable fabric is light enough to float over burning skin yet strong enough to protect it.  It looks good and lasts well.</p><p></p>"
+          }
+        },
+        "features_hiLmLA": {
+          "type": "features",
+          "settings": {
+            "image": "shopify://shop_images/toe-seams.jpg",
+            "heading": "Design",
+            "text": "<p>The right design for itchy skin needs to protect your skin, fit well and have no raised seams. </p><p>Our range of eczema clothing has been thoughtfully chosen by people who understand skin conditions.  Our socks and tights are made of fine rib with flat hand-linked toe seams and no tight exposed elastic around the ankle and no itchy wool or nylon in sight. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "features_PjWJNa",
+        "features_hiLmLA"
+      ],
+      "name": "EQ 07 Our Clothes",
+      "settings": {
+        "heading": "Why Are Our Socks Great For Eczema & Sensitive Skin?",
+        "text": "",
+        "enable_bottom_sec": false,
+        "button_text": "shop now",
+        "button_link": "",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "image_with_text_AM7UNz": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image": "shopify://shop_images/Copy_of_Laundry_Socials.png",
+        "image_link": "",
+        "image_size": "0",
+        "image_position": "left",
+        "title": "Itchy Feet?",
+        "text": "<p>Whoever knew we had a National Feet Week?! This is a time when we are asked to prioritise our foot health <em>(</em><a href=\"https://nationalfeetweek.org/\" title=\"https://nationalfeetweek.org/\"><em>https://nationalfeetweek.org/</em></a><em>)</em>.  To support this initiative and celebrate the wonders at the end of our legs, Amy Rennison explains how she looks after hers. Having Itchy feet is not an uncommon problem - according to the British Medical Journal, up to 30% of us might be suffering from this – some more seriously than others. </p>",
+        "button_label": "Read More >",
+        "button_link": "shopify://blogs/severe-skin-conditions-and-treatments/itchy-feet",
+        "url_style": "button_1",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#333333"
+      }
+    },
+    "eq_04_shop_by_category_HC963g": {
+      "type": "eq-04-shop-by-category",
+      "disabled": true,
+      "name": "EQ 04 Shop By Category",
+      "settings": {
+        "sec_heading": "Shop By Category",
+        "text": "",
+        "button_text": "shop now",
+        "button_link": "",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "full_width_image_section_t7kqLd",
+    "full_width_image_section_nTWMQG",
+    "page_story_template_jWgczQ",
+    "featured_collection_jrVcen",
+    "featured_collection_fqn8gP",
+    "featured_product_CTUJaP",
+    "eq_collection_banner_YDWc7x",
+    "new_txt_img_YdEP4q",
+    "eq_07_our_clothes_fWiRFE",
+    "image_with_text_AM7UNz",
+    "eq_04_shop_by_category_HC963g"
+  ]
+}

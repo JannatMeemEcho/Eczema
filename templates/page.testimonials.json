@@ -1,0 +1,282 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page-testimonials-template",
+      "blocks": {
+        "image_with_text_JpGiBB": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/xa509.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "this shirt is perfection!!!",
+            "text": "<p>Get ready to become obsessed with this shirt! I wish I had it years ago. Not only do the sleeves have mittens, but I really like that they're not the fold-over type because that makes it even harder for me to get out of them. I haven't scratched myself once with these! Problem solved :-) This shirt is also AMAZINGLY soft and the rainbow thread on the seams is so fun! Couldn't possibly love it more.</p><p><em>The A</em></p><p><strong>Customer bought:</strong><br/><strong>Eczema Scratch MittenT Eco-Organic Adult</strong></p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_tg6B6r": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/x532-4.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "great product",
+            "text": "<p>Fabulous. Well made. Washes well.Perfect for my granddaughter who suffers from pretty severe atopic dermatitis.She wears her \"<em>eczema leggings</em>\" with dresses or under pants. They have been a great help in keeping her skin as healthy as possible.</p><p><em>Anonymous</em></p><p><strong>Customer bought:</strong><br/><strong>Eczema Ankle Protect PJ Bottoms Eco-Organic</strong></p>",
+            "url_text": "Buy Now",
+            "url": "shopify://products/eczema-ankle-protect-pj-bottoms-eco-organic",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_arWxyB": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/x621_0f59549b-7b88-4aa3-a645-80f631f71821.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "",
+            "text": "<p>“I just wanted to say thank you. Your company is such a blessing to my family, and especially to my little girl! Thank you for the much needed products that aren't widely available for those who suffer with eczema and TSS (Toxic Shock Syndrome).</p><p>Your customer service is also terrific. It's a pleasure doing business with you!”</p><p><strong>Customer bought</strong> - <em>Colour grown eczema nightwear</em></p>",
+            "url_text": "Buy Now",
+            "url": "https://eczemaclothing.com/products/eczema-scratch-mitten-body-with-hood",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_mxbzJQ": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/X507-2.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "perfect for stopping night hair pulling",
+            "text": "<p>The jammies are very high quality and soft. I was nervous about my 2 year old feeling confined, but she loves them. I have washed several times and they are still perfect. Love the design because she can’t take them off in the night and they keep her hands from pulling hair to soothe herself back to sleep during the night. Love this product and very thankful it is working well for us.</p><p><em>Anonymous</em></p><p><strong>Customer bought:</strong><br/><strong>Eczema Scratch MittenPJ Eco-Organic</strong></p>",
+            "url_text": "Buy Now",
+            "url": "shopify://products/eczema-scratch-mitten-pj",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_mzmcJV": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/X507-3.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "we all finally sleep",
+            "text": "<p>My 6 year old has been dealing with some kind of eczema for 3 or so years. Multiple doctors and specialists later, we still have no answers. We decided to give these a try and they are the only pyjamas she wants to wear to bed. Although she isn't completely healed of scratching, she actually sleeps better. Which means we do too!! These pyjamas are worth the money! Mama needs her sleep. ;)</p><p><em>Anonymous</em></p><p><strong>Customer bought:</strong><br/><strong>Eczema Scratch MittenPJ Eco-Organic</strong></p>",
+            "url_text": "Buy Now",
+            "url": "shopify://products/eczema-scratch-mitten-pj",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_czkipB": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/X101-4.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "",
+            "text": "<p>“My son suffers really badly with eczema on his hands, he is only three and recently has caught an infection in his hands, where he bites his fingers, when I'm not looking, because they are sore and itch, even though I use many different creams to help. Yesterday, when they were in a bad way, I came across your website and ordered some of the cotton gloves and I just wanted to send an email to thank you for such a speedy service as we received them this morning and he has kept them on all day and already, I see an improvement!!</p><p>They are brilliant.  Thank you so much.”</p><p><strong>Customer bought</strong> - <em>Eczema gloves - X101</em></p>",
+            "url_text": "Buy Now",
+            "url": "shopify://products/eczema-gloves-child-2-pairs",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_cTQDNr": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/x509-form.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "amazing shirt, even for adults",
+            "text": "<p>I'm 24 and have had eczema since I was a child. I have tried a number of approaches to cure my eczema (elimination diets, stronger topical medicated creams, antibiotics) but nothing has ever worked long-term. This is the first item that truly soothes my eczema. I've been wearing nightly for the last 3 weeks and already see a HUGE improvement in the my skin. I ordered the child's XL, which fits me perfectly (5'4'', 120 lbs)<br/>Anonymous </p><p><strong>Customer bought:<br/>Eczema Scratch MittenT Eco-Organic Pack of 2</strong></p>",
+            "url_text": "Buy Now",
+            "url": "shopify://products/eczema-scratch-mitten-t-eco-organic-pack-of-2",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_yHgK3K": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/X507-8.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "",
+            "text": "<p>\"Hello - I live in Quebec, Canada and am the proud mother of a beautiful 15-month-old daughter. I am writing, first and foremost, to thank you so much for creating the cotton comfort line of clothing, specifically your pyjamas. My daughter has severe eczema and before discovering your website, we had to swaddle her to sleep (naps and night time). She was swaddled until the age of 9 months - rather than only when she was a newborn.</p><p>When I discovered your website, one evening, while desperately looking for a solution, we immediately ordered 3 pyjamas. We are happy to say that she has since been sleeping free!!! So thank you once again.</p><p>I have to admit that I was very disappointed in the lack of knowledge from the professionals we met. The only piece of advice that the dermatologist had for us was to put mitts on Jasmine's hands. She was unable to offer any recommendations when I told her that at the age of 5 months Jasmine was able to take the mitts off in minutes. When I told her of the pyjamas, as well as the line of clothing from Cotton Comfort, she had never heard of these wonderful products.</p><p>Thank you for your time and for your creations that, I am certain, have helped many children and families deal with eczema.\"</p><p><strong>Customer bought</strong> - <em>X507</em></p>",
+            "url_text": "Buy Now",
+            "url": "shopify://products/eczema-scratch-mitten-pj",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_VWxpbU": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/x08a-multicolour-cats-model.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "",
+            "text": "<p>“Just to say, I have really struggled to find any decent eczema nightwear for my 8 year old daughter but this poplin sleep suit has been ideal.</p><p>She says: \"it is really comfy and I can't get out of it to itch. It has also helped me sleep better, as before itching stopped me sleeping sometimes. THANK YOU!\"</p><p>I've now just ordered another one for my 2 year old nephew.\"</p><p><strong>Customer bought</strong> - <em>Poplin Sleep suits – X08</em></p>",
+            "url_text": "Buy Now",
+            "url": "https://eczemaclothing.com/products/poplin-sleepsuit",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_K3nbcW": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/xa509-front.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "definitely recommend!",
+            "text": "<p>I am so happy with this product. I have experienced a severe flare up of my eczema, scratching day & night, and this sleep shirt has made such a difference. It allows me to get a much better sleep at night. I had tried wearing gloves to prevent itching, but I would end up just taking those off. Since the mitts are attached to this shirt, my scratching is limited so much. Thank you!!</p><p><em>Anonymous</em></p><p><strong>Customer bought:</strong><br/><strong>Eczema Scratch MittenT Eco-Organic Adult</strong></p>",
+            "url_text": "Buy Now",
+            "url": "shopify://products/adult-eczema-scratch-mitten-t-new-design",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_RxeRBq": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/x509-3.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "",
+            "text": "<p>\"I just wanted to say, thank you for designing a wonderful product. We live in Australia and have recently purchased some of your 'Comfy Mitt T' and 'Cosy Toes PJ' bottoms, from the Allergy Shop, for my 3 year old, who has had severe eczema since he was 10 weeks old. I wish it didn't take me so long to find them. I have also found the top great, for him to wear during the day as he is a lot more comfortable in it rather than having his hands in bandages all day to stop the scratching.</p><p>Thank you so much.\"</p><p><strong>Customer bought</strong> - <em>X509 & X532</em><br/><br/></p>",
+            "url_text": "Buy Now",
+            "url": "shopify://products/eczema-scratch-mitten-t-eco-organic-pack-of-2",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_XmHkJ8": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/X101-4.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "",
+            "text": "<p>\"I just wanted to say that the gloves arrived in brilliant time & we are really pleased with the quality, our 5 yr old son has decided he prefers your gloves to the others he has so we will be in touch for more soon & sorry for the delay in thanking you. x\"</p><p><strong>Customer bought</strong> - <em>Eczema gloves X101</em> </p>",
+            "url_text": "Buy Now",
+            "url": "shopify://products/eczema-gloves-child-2-pairs",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_iWCPMJ": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/loose.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "",
+            "text": "<p>“Hi I just want to say thank you so much. I ordered some of your pyjamas for my 4 year old and she wore them last night for the first time. </p><p>Today was the first morning in about 3 years she hasn’t woken covered in blood. She’s so happy she can’t scratch herself and we are hoping if we can clear up all the scratches it might make managing her eczema a bit easier as her creams won’t sting as much. </p><p>So thank you again”</p><p><strong>Customer bought</strong> - X707</p>",
+            "url_text": "Buy Now",
+            "url": "shopify://products/eczema-scratch-mitten-pj",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_KUFALL": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/x622-testimonial.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "",
+            "text": "<p>“I couldn't cope so easily with my sons eczema without these wonderful mitten pyjamas. Thank you for designing and selling them. They are invaluable”</p><p>“Now, as well, my daughter sleeps with great relief from scratching, not to mention me. What a great invention”</p><p><strong>Customer bought </strong>- X622</p>",
+            "url_text": "Buy Now",
+            "url": "shopify://products/eczema-scratch-mitten-body-plus",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_jpyip6": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/x532-1.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "lifesaver",
+            "text": "<p>These helped us tremendously when my daughter had eczema. It was so hard to get any sleep because I was always worried she was scratching. These kept her safe and the side, organic material didn’t bother her skin. Highly recommend.</p><p><em>Shawna U.</em></p><p><strong>Customer bought:</strong><br/><strong>Eczema Ankle Protect PJ Bottoms Eco-Organic</strong></p>",
+            "url_text": "Buy Now",
+            "url": "shopify://products/eczema-ankle-protect-pj-bottoms-eco-organic",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_iPtLbQ": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/x509-9.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "great option for my kids with autism",
+            "text": "<p>My kids both have autism and, in colder months, their hands become red, dry, cracked, itchy and painful. With their autism comes sensory challenges and they have a difficult time leaving any skin treatments on their hands overnight. These pyjama tops have been wonderful for them! They can't wipe off product on their skin during the night, and they can't continue to itch or pick at their skin either. Both of my kids LOVE their mitten shirts because they are so soft - yet light enough for any season. These are a great option for kids like mine! I received these products complimentary, but the opinions above are entirely my own.</p><p><em>Kristin N.</em></p><p><strong>Customer bought:<br/>Eczema Scratch MittenT Eco-Organic Pack of 2</strong></p>",
+            "url_text": "Buy Now",
+            "url": "shopify://products/eczema-scratch-mitten-t-eco-organic-pack-of-2",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_JpGiBB",
+        "image_with_text_tg6B6r",
+        "image_with_text_arWxyB",
+        "image_with_text_mxbzJQ",
+        "image_with_text_mzmcJV",
+        "image_with_text_czkipB",
+        "image_with_text_cTQDNr",
+        "image_with_text_yHgK3K",
+        "image_with_text_VWxpbU",
+        "image_with_text_K3nbcW",
+        "image_with_text_RxeRBq",
+        "image_with_text_XmHkJ8",
+        "image_with_text_iWCPMJ",
+        "image_with_text_KUFALL",
+        "image_with_text_jpyip6",
+        "image_with_text_iPtLbQ"
+      ],
+      "settings": {
+        "show_title": true
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

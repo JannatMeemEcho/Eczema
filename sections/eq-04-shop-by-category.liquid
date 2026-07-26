@@ -1,0 +1,129 @@
+{{ 'eq-shop-by-category.css' | asset_url | stylesheet_tag }}
+<section class="shop-by-category">
+    <div class="cus-container-sm">
+        <div class="shop-by-category__title">
+            <h2>{{ section.settings.sec_heading }}</h2>
+            {{ section.settings.text }}
+        </div>
+        <div class="shop-by-category__content">
+            {% for block in section.blocks %}
+            {% if block.type == 'category' %}
+            {% if block.settings.image != blank %}
+            <div class="shop-by-category__box">
+                <a href="{{ block.settings.category_link }}" class="shop-by-category__main-image">
+                    {% if block.settings.image != blank %}
+                    <img data-src="{{ block.settings.image | img_url: 'master' }}" class="lazyload" alt="Shop By Category" />
+                    {% endif %}
+                    {% if block.settings.category_name != '' %}
+                    <span class="shop-by-category__badge">{{ block.settings.category_name }}</span>
+                    {% endif %}
+                </a>
+            </div>
+            {% endif %}
+            {% endif %}
+            {% endfor %}
+        </div>
+        <div class="shop-by-category__bottom">
+            {% if section.settings.button_text != '' %}
+            <a href="{{ section.settings.button_link }}" class="button-primary">{{ section.settings.button_text }} <img src="{{ 'icon-button-arrow.svg' | file_url }}" alt="Icon Button Arrow" /></a>
+            {% endif %}
+            {% if section.settings.guaranteed_text != '' %}
+            <div class="guaranteed-secure-checkout">
+                <img src="{{ 'icon-lock.svg' | file_url }}" alt="Icon Lock" />
+                <p>{{ section.settings.guaranteed_text }}</p>
+            </div>
+            {% endif %}
+            <ul class="shop-by-category__payment-wrap">
+              {% if settings.visa_icon != blank %}
+              <li><img src="{{ settings.visa_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+              {% endif %}
+              {% if settings.shop_pay_icon != blank %}
+              <li><img src="{{ settings.shop_pay_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+              {% endif %}
+              {% if settings.paypal_icon != blank %}
+              <li><img src="{{ settings.paypal_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+              {% endif %}
+              {% if settings.mastercard_icon != blank %}
+              <li><img src="{{ settings.mastercard_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+              {% endif %}
+              {% if settings.discover_icon != blank %}
+              <li><img src="{{ settings.discover_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+              {% endif %}
+              {% if settings.diners_club_icon != blank %}
+              <li><img src="{{ settings.diners_club_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+              {% endif %}
+              {% if settings.apple_pay_icon != blank %}
+              <li><img src="{{ settings.apple_pay_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+              {% endif %}
+            </ul>
+            
+        </div>
+    </div>
+</section>
+
+{% schema %}
+{
+   "name":"EQ 04 Category",
+   "settings":[
+      {
+        "type": "textarea",
+        "id": "sec_heading",
+        "label": "Heading",
+        "default": "Shop By Category"
+      },
+      {
+        "type": "richtext",
+        "id": "text",
+        "label": "Text"
+      },
+      {
+        "type": "textarea",
+        "id": "button_text",
+        "label": "Button Text",
+        "default": "shop now"
+      },
+      {
+        "type": "url",
+        "id": "button_link",
+        "label": "Button Link"
+      },
+      {
+        "type": "textarea",
+        "id": "guaranteed_text",
+        "label": "Guaranteed Text",
+        "default": "Guaranteed Secure Checkout"
+      }
+   ],
+   "blocks":[
+      {
+         "type":"category",
+         "name":"Category",
+         "settings":[
+            {
+               "type":"image_picker",
+               "id":"image",
+               "label":"Image"
+            },
+            {
+                "type": "textarea",
+                "id": "category_name",
+                "label": "Category Name"
+            },
+           {
+             "type": "url",
+             "id": "category_link",
+             "label": "URL"
+           }
+         ]
+      }
+   ],
+   "presets":[
+      {
+         "name":"EQ 04 Shop By Category",
+         "settings":{
+            
+         }
+      }
+   ]
+}
+{% endschema %}

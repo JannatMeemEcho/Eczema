@@ -1,0 +1,195 @@
+{%- assign current_variant = meta_product.selected_or_first_available_variant -%}
+{% assign product_card_id = meta_product.id %}
+<script type="text/javascript" src="{{ 'price_formating.js' | asset_url }}" defer></script>
+<div class="product-card">
+  <div class="product-img">
+    <a href="{{ meta_product.url }}"> <img src="{{ meta_product.featured_image | img_url: "200x" }}" alt="product image" loading="lazy"></a>
+  </div>
+  <div class="product-form">
+    {% capture form_class %}product-form product-form-styling {% if settings.on_add_to_cart == 'ajax' %}ajax-product-form{% endif %} {% unless current_variant.available %}variant--unavailable{% endunless %}{% endcapture %}
+    {% form 'product', meta_product, class: form_class %}
+      <input id="variant-id-{{product_card_id}}" type="hidden" name="id" value="{{ current_variant.id }}">
+      <div class="product-fields">
+        <a href="{{ meta_product.url }}" class="p-title">{{ meta_product.title }}</a>
+        <div class="price-row" data-price-wrapper>
+            <span id="current-price-{{product_card_id}}" class="money price">{{ current_variant.price | money }}</span>
+            <span id="compare-price-{{product_card_id}}" class="money compare_at_price">{{ current_variant.compare_at_price | money }}</span>
+
+        </div>
+        {% comment %} start of options code {% endcomment %}
+        {% unless meta_product.has_only_default_variant %}
+          {% for option in meta_product.options_with_values %}
+            <div class="options-wrapper options-wrapper-{{product_card_id}}">
+              <label class="label-styling" for="SingleOptionSelector-wiw-{{ forloop.index0 }}">
+                {{ option.name }}
+                {% if option.name == 'Colour' %}
+                  {% capture variant_option_title %}option{{ forloop.index }}{% endcapture %}
+                  <span class="variant-option-title-wiw-{{product_card_id}}">- {{ current_variant[variant_option_title] }}</span>
+                {% endif %}
+              </label>
+              {% if option.name == 'Colour' %}
+              <div class="color-swatches-row">
+                {% for value in option.values %}
+                  <input
+                    {% if option.selected_value == value %}
+                      checked
+                    {% endif %}
+                    class="single-option-radio-{{product_card_id}}"
+                    type="radio"
+                    name="{{ option.name}}"
+                    value="{{ value }}"
+                    id="{{ option.name | handle }}-{{ value | handle }}-{{ product_card_id }}"
+                  >
+                  <label class="color-label color-label-{{product_card_id}} color-label-{{ value | handle }}" for="{{ option.name | handle }}-{{ value |handle }}-{{ product_card_id }}"></label>
+                  
+                  {% comment %} <label for="{{ option.name | handle }}-{{ value |handle }}">{{ value }}</label> {% endcomment %}
+                {% endfor %}
+                </div>
+              {% else %}
+                <select id="Option-{{ section.id }}-{{ forloop.index0 }}-{{ product_card_id }}" class="single-option-select-{{product_card_id}} dropdown-styline">
+                  {% for value in option.values %}
+                    <option
+                      
+                      value="{{ value | escape }}"
+                      {% if option.selected_value == value %}
+                        selected="selected"
+                      {% endif %}
+                    >
+                      {{- value -}}
+                    </option>
+                  {% endfor %}
+                </select>
+              {% endif %}
+            </div>
+          {% endfor %}
+        {% endunless %}
+        {% comment %} end of options code {% endcomment %}
+      </div>
+      <div class="product-atc"><button class="atc-btn-style" id="atc_btn-{{product_card_id}}" type="submit">ADD TO BAG</button></div>
+    {% endform %}
+  </div>
+</div>
+{% if settings.swatch_enabled and settings.swatch_method == 'images' %}
+<style>
+{%- for option in meta_product.options -%}
+  {%- if option == settings.swatch_option_name -%}
+    {%- capture value_key -%}option{{ forloop.index }}{%- endcapture -%}
+    {%- capture colours -%},{%- endcapture -%}
+    {%- for variant in meta_product.variants -%}
+      {%- capture colour_compare -%},{{ variant[value_key] }},{%- endcapture -%}
+      {%- unless colours contains colour_compare -%}
+        {%- capture colours -%}{{ colours }}{{ variant[value_key] }},{%- endcapture -%}
+      {%- endunless -%}
+    {%- endfor -%}
+
+    {%- assign colours = colours | split: ',' -%}
+    {%- assign non_blank_colours = 0 -%}
+    {%- for colour in colours -%}
+      {%- unless colour == blank -%}
+         {% comment %} .color-swatches-row label::after {
+          background-image: url({{ colour | handle | append: '.png' | file_img_url: '40x40', crop: 'center' }});
+        } {% endcomment %}
+        .color-swatches-row .color-label-{{ colour | handle }} {
+            height: 24px;
+            width: 24px;
+            display: inline-block;
+            border-radius: 50%;
+            background-image: url({{ colour | handle | append: '.png' | file_img_url: '40x40', crop: 'center' }});
+        } 
+
+      {%- endunless -%}
+    {%- endfor -%}
+  {%- endif -%}
+{%- endfor -%}
+</style>
+{% endif %}
+<style>
+    .color-swatches-row input[type="radio"] {
+        display: none;
+    }
+    .color-swatches-row{
+        display: flex;
+        flex-direction: row;
+        gap: 16px;
+    }
+    .color-swatches-row input[type="radio"]:checked+label{
+        border: 2px solid white;
+        outline: 2px solid black;
+    }
+</style>
+<script>
+    let atc_btn_{{product_card_id}}=document.getElementById("atc_btn-{{product_card_id}}")
+  // Inside the loop:
+  productObjects_{{product_card_id}} = {{ meta_product | json }};
+      let selected_options_{{product_card_id}}=[];
+      // Listen to change events on radio buttons
+ let slect_{{product_card_id}}=document.querySelectorAll('.single-option-select-{{product_card_id}}')
+ let slect_{{product_card_id}}2=document.querySelectorAll('.single-option-radio-{{product_card_id}}')
+      document.querySelectorAll('.single-option-radio-{{product_card_id}}').forEach(radio =>{
+          //console.log("radio button targeted");
+          radio.addEventListener('change',updateOptions) 
+      });
+      document.querySelectorAll('.single-option-select-{{product_card_id}}').forEach(select => {
+        //console.log("select button targeted");
+        select.addEventListener('change', updateOptions)
+    });
+
+      // Listen to change events on select dropdowns
+   
+
+      function updateOptions() {
+          selected_options_{{product_card_id}}=[];
+
+          document.querySelectorAll('.options-wrapper-{{product_card_id}} select').forEach(item => {
+            selected_options_{{product_card_id}}.push(item.value);
+        });
+
+          document.querySelectorAll('.options-wrapper-{{product_card_id}} input[type="radio"]:checked').forEach(item=>{
+              selected_options_{{product_card_id}}.push(item.value);
+              let color_{{product_card_id}}=document.querySelector('.variant-option-title-wiw-{{product_card_id}}');
+              color_{{product_card_id}}.textContent="- "+item.value;
+          });
+
+          //finding the selected variant from the product object by using find array method
+          let selected_variant_{{product_card_id}}=productObjects_{{product_card_id}}.variants.find(variant=>{
+              let pass=true;
+              for(let i=0;i<selected_options_{{product_card_id}}.length;i++){
+                  if(!variant.options.includes(selected_options_{{product_card_id}}[i])){
+                      pass=false;
+                      break;
+                  }
+              }
+              return pass;
+          });
+        const master_input_{{product_card_id}}=document.querySelector('#variant-id-{{product_card_id}}');
+          //price update
+          let current_price_{{product_card_id}}=document.querySelector('#current-price-{{product_card_id}}');
+          let compare_price_{{product_card_id}}=document.querySelector('#compare-price-{{product_card_id}}');
+          if(selected_variant_{{product_card_id}}.compare_at_price>selected_variant_{{product_card_id}}.price){
+            current_price_{{product_card_id}}.textContent=Shopify.formatMoney(selected_variant_{{product_card_id}}.price, "{{ shop.money_format }}");
+            compare_price_{{product_card_id}}.textContent=Shopify.formatMoney(selected_variant_{{product_card_id}}.compare_at_price, "{{ shop.money_format }}");
+          }
+          else{
+            current_price_{{product_card_id}}.textContent=Shopify.formatMoney(selected_variant_{{product_card_id}}.price, "{{ shop.money_format }}");
+            compare_price_{{product_card_id}}.textContent="";
+          }
+          //atc button update 
+         if(selected_variant_{{product_card_id}}.available){
+            if (selected_variant_{{product_card_id}}) {
+                atc_btn_{{product_card_id}}.disabled=false;
+                atc_btn_{{product_card_id}}.textContent="ADD TO BAG"
+                  master_input_{{product_card_id}}.value=selected_variant_{{product_card_id}}.id;
+              }
+              else{
+                atc_btn_{{product_card_id}}.disabled=true;
+                atc_btn_{{product_card_id}}.textContent="Unavailable"
+              }
+         }
+         else{
+            atc_btn_{{product_card_id}}.disabled=true;
+            atc_btn_{{product_card_id}}.textContent="Unavailable"
+         }
+          
+      }
+</script>
+

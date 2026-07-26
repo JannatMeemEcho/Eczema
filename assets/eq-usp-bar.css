@@ -1,0 +1,77 @@
+/* USP bar css start here */
+.usp-bar{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 12px 0;
+    background-color: var(--color-primary-100);
+}
+.usp-bar__wrap{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.usp-bar__box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.usp-bar__box img{
+    max-width: 30px;
+    width: 100%;
+}
+.usp-bar__box p{
+    font-family: var(--font-theme);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: left;
+    color: var(--color-light);
+    margin-left: 12px;
+    /* text-transform: uppercase; */
+    margin-top: 0;
+    margin-bottom: 0;
+}
+@media only screen and (max-width: 1500px) and (min-width: 992px) {
+    .usp-bar{
+        padding: 0.800vw 0;
+    }
+    .usp-bar__box img{
+        max-width: 2.000vw;
+    }
+    .usp-bar__box p{
+        font-size: 1.067vw;
+        margin-left: 0.800vw;
+    }
+}
+@media only screen and (max-width: 991px){
+    .usp-bar__box {
+        flex-direction: column;
+    }
+    .usp-bar__box p {
+        text-align: center;
+        margin-left: 0;
+        margin-top: 5px;
+    }
+}
+@media only screen and (max-width: 767px){
+    .usp-bar{
+        padding: 16px 0;
+    }
+    .usp-bar__box img {
+        max-width: 27px;
+    }   
+    .usp-bar__box p {
+        font-size: 12px;
+        letter-spacing: -0.04em;
+    }
+    .usp-bar__box{
+        max-width: 80px;
+        width: 100%;
+    }
+    .usp-bar .cus-container{
+        padding: 0 6px;
+    }
+}
+/* USP bar css end here */

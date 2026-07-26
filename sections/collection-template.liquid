@@ -1,0 +1,1271 @@
+{% paginate collection.products by section.settings.pagination_limit %}
+  {%- if section.settings.enable_feature_header and current_page == 1 and collection.products.size > 0 -%}
+    {%- assign show_feature_header = true -%}
+  {%- else -%}
+    {%- assign show_feature_header = false -%}
+  {%- endif -%}
+
+  {%- if show_feature_header -%}
+    {%- for block in section.blocks -%}
+      {%- if block.settings.collection == collection.handle and block.settings.product != blank -%}
+        {%- assign featured_product = all_products[block.settings.product] -%}
+        {%- assign overlay_background = block.settings.color_overlay_background -%}
+        {%- assign overlay_text = block.settings.color_overlay_text -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
+
+  <div data-section-id="{{ section.id }}" data-section-type="collection-template" class=" container--no-mobile-padding">
+    <div class="fl-sidebar-main">
+      <div class="fl-left-side">
+        {% render 'fl-filter' %}
+      </div>
+      <div class="fl-right-side">
+        {% if show_feature_header %}
+          {% style %}
+            {% for block in section.blocks %}
+              {% if block.settings.collection == collection.handle %}
+                .collection-header {
+                  {% assign brightness_number = block.settings.collection_colour | color_brightness %}
+                  {% if brightness_number < 135 %}{% assign text_color = '#ffffff' %}{% else %}{% assign text_color = '#000000' %}{% endif %}
+
+                  background-color: {{ block.settings.collection_colour  }};
+                  color: {{ text_color }};
+                }
+              {% endif %}
+            {% endfor %}
+          {% endstyle %}
+        {% endif %}
+
+        {% assign header_image = collection.image %}
+
+        <header
+          class="page-width collection-header global-border-radius {% if show_feature_header %}standout-collection-bg {% if header_image != blank or featured_product != blank %} collection-header--split{% endif %}{% endif %} {% if featured_product != blank %}collection-header--with-product{% endif %}"
+          role="banner"
+        >
+          {% if show_feature_header %}
+            {% if featured_product != blank %}
+              <div class="collection-header__container {% if header_image != blank %} collection-header__image-container{% else %} collection-header__container--align-center{% endif %} relative">
+                {% if header_image != blank %}
+                  <div
+                    class="rimage-background fade-in lazyload desktop-only"
+                    data-bgset="{% render 'bgset', image: header_image %}"
+                    data-sizes="auto"
+                    data-parent-fit="cover"
+                  >
+                    <noscript>
+                      <img
+                        src="{{ header_image | img_url: '1024x1024' }}"
+                        alt="{{ header_image.alt | escape }}"
+                        class="rimage-background__image"
+                      >
+                    </noscript>
+                  </div>
+
+                  <div class="mobile-only">
+                    {% render 'responsive-image', image: header_image, nomax: true %}
+                  </div>
+                {% endif %}
+
+                {% capture collection_description %}
+          <div class="rte">
+            {{ collection.description }}
+          </div>
+          {% endcapture %}
+
+                {% if header_image != blank %}
+                  {% render 'image-overlay',
+                    background_color: overlay_background,
+                    text_color: overlay_text,
+                    title: collection.title,
+                    text: collection_description,
+                    position: 'low-wide'
+                  %}
+                {% else %}
+                  <div class="collection-header__content-container center">
+                    <h1 class="large-title">{{ collection.title }}</h1>
+                    {% if collection.description != blank %}
+                      <div class="collection-header__description rte {% if header_image == blank and featured_product == blank %}reading-width{% endif %}">
+                        {{ collection.description }}
+                      </div>
+                    {% endif %}
+                  </div>
+                {% endif %}
+              </div>
+
+              <div class="collection-header__container collection-header__product-container">
+                {% assign quickbuy_toggle = settings.quickbuy_buttons_toggle %}
+                {% render 'product-block', product: featured_product, grid_class: ' ', quickbuy: quickbuy_toggle %}
+              </div>
+
+            {% else %}
+              {%- if header_image != blank -%}
+                <div class="collection-header__container collection-header__image-container">
+                  {% render 'responsive-image', image: header_image, nomax: true %}
+                </div>
+              {%- endif -%}
+
+              <div class="collection-header__container collection-header__content-container {% if header_image == blank %}collection-header__container--padding-bottom{% endif %} center">
+                <h1 class="large-title">{{ collection.title }}</h1>
+                {% if collection.description != blank %}
+                  <div class="collection-header__description rte {% if header_image == blank and featured_product == blank %}reading-width{% endif %}">
+                    {{ collection.description }}
+                  </div>
+                {% endif %}
+              </div>
+            {% endif %}
+
+          {% else %}
+            <div class="reading-width large-row center">
+              <h1 class="large-title row">{{ collection.title }}</h1>
+              <div class="rte {% if header_image == blank and featured_product == blank %}reading-width{% endif %}">
+                {{ collection.description }}
+              </div>
+            </div>
+          {% endif %}
+        </header>
+        {% render 'collection-slider', fl-collection: section.settings['fl-collection'] %}
+
+        {%- if collection.products.size > 0 -%}
+          {%- assign show_tags = false -%}
+          {%- if section.settings.show_tag_group_1 -%}
+            {%- assign custom_tag_arr1 = section.settings.tag_group_1_tags | replace: ', ', ',' | split: ',' -%}
+            {%- capture filter1_html -%}
+        <div class="grid__item one-quarter large-down--one-third">
+          <div class="filter styled-dropdown styled-dropdown--label-inside">
+            <label for="tag_group_1">{{ section.settings.tag_group_1_name | escape }}</label>
+            <select id="tag_group_1" name="tag_group_1" data-filter-root="/collections/{{ collection.handle }}/" {% if settings.swatch_enabled and section.settings.tag_group_1_name == settings.swatch_option_name %}data-colour-swatch="true"{% endif %}>
+              <option value="">{{ 'collections.filtering.all' | t }}</option>
+              {%- for tag in custom_tag_arr1 -%}
+                {%- unless tag contains 'meta-' -%}
+                  {%- if collection.all_tags contains tag -%}
+                    {%- if custom_tag_arr1 contains tag -%}
+                      {%- assign show_tags = true -%}
+                      <option value="{{ tag | handle }}" data-tag {% if current_tags contains tag %}selected{% endif %}>{{ tag }}</option>
+                    {%- endif -%}
+                  {%- endif -%}
+                {%- endunless -%}
+              {%- endfor -%}
+            </select>
+          </div>
+        </div>
+
+        {%- if settings.swatch_enabled and settings.swatch_method == 'images' and section.settings.tag_group_1_name == settings.swatch_option_name -%}
+        {% style %}
+          {%- for colour in custom_tag_arr1 -%}
+            .bg-{{ colour | handle }} {
+              background-image: url({{ colour | handle | append: '.png' | file_img_url: '40x40', crop: 'center' }});
+              background-clip: padding-box;
+            }
+          {%- endfor -%}
+        {% endstyle %}
+        {%- endif -%}
+      {%- endcapture -%}
+          {%- endif -%}
+
+          {%- if section.settings.show_tag_group_2 -%}
+            {%- assign custom_tag_arr2 = section.settings.tag_group_2_tags | replace: ', ', ',' | split: ',' -%}
+            {%- capture filter2_html -%}
+        <div class="grid__item one-quarter large-down--one-third">
+          <div class="filter styled-dropdown styled-dropdown--label-inside">
+            <label for="tag_group_2">{{ section.settings.tag_group_2_name | escape }}</label>
+            <select id="tag_group_2" name="tag_group_2" data-filter-root="/collections/{{ collection.handle }}/" {% if settings.swatch_enabled and section.settings.tag_group_2_name == settings.swatch_option_name %}data-colour-swatch="true"{% endif %}>
+              <option value="">{{ 'collections.filtering.all' | t }}</option>
+              {%- for tag in custom_tag_arr2 -%}
+                {%- unless tag contains 'meta-' -%}
+                  {%- if collection.all_tags contains tag -%}
+                    {%- if custom_tag_arr2 contains tag -%}
+                      {%- assign show_tags = true -%}
+                      <option value="{{ tag | handle }}" data-tag {% if current_tags contains tag %}selected{% endif %}>{{ tag }}</option>
+                    {%- endif -%}
+                  {%- endif -%}
+                {%- endunless -%}
+              {%- endfor -%}
+            </select>
+          </div>
+        </div>
+        {%- if settings.swatch_enabled and settings.swatch_method == 'images' and section.settings.tag_group_2_name == settings.swatch_option_name -%}
+        <style>
+          {%- for colour in custom_tag_arr2 -%}
+            .bg-{{ colour | handle }} {
+              background-image: url({{ colour | handle | append: '.png' | file_img_url: '40x40', crop: 'center' }});
+              background-clip: padding-box;
+            }
+          {%- endfor -%}
+        </style>
+        {%- endif -%}
+      {%- endcapture -%}
+          {%- endif -%}
+
+          {% if section.settings.show_ungrouped_tags and collection.handle and collection.all_tags.size > 0 %}
+            {% capture filter_html %}
+        <div class="grid__item one-quarter large-down--one-third">
+          <div class="filter styled-dropdown styled-dropdown--label-inside">
+            <label for="ungrouped_tags">{{ 'collections.filtering.filter' | t }}</label>
+            <select id="ungrouped_tags" name="ungrouped_tags" data-filter-root="/collections/{{ collection.handle }}/">
+              <option value="">{{ 'collections.filtering.all' | t }}</option>
+              {%- for tag in collection.all_tags -%}
+                {%- unless tag contains 'meta-' or custom_tag_arr1 contains tag or custom_tag_arr2 contains tag -%}
+                  {%- assign show_tags = true -%}
+                  <option value="{{ tag | handle }}" data-tag {% if current_tags contains tag %}selected{% endif %}>{{ tag }}</option>
+                {%- endunless -%}
+              {%- endfor -%}
+            </select>
+          </div>
+        </div>
+      {% endcapture %}
+          {% endif %}
+
+          {% if show_tags or section.settings.show_sort_by %}
+            <div class="page-width collection-filters-row">
+              <div class="collection-filter-control {% if section.settings.show_sort_by and show_tags %}collection-filter-control--two-buttons{% endif %}">
+                {% if section.settings.show_sort_by %}
+                  <button class="btn--plain" data-collection-filter-reveal="sort">
+                    {{ 'collections.sorting.title' | t }}
+                  </button>
+                {% endif %}
+                {% if show_tags %}
+                  <button class="btn--plain" data-collection-filter-reveal="filters">
+                    {{ 'collections.filtering.filter' | t }}
+                  </button>
+                {% endif %}
+              </div>
+
+              {%- unless collection.url contains '/vendors' -%}
+                <div class="collection-filters-container fl-cf-container global-border-radius {% if show_feature_header and section.settings.feature_header_filter_overlap %}collection-filters-container--overlap{% endif %}">
+                  <div class="grid">
+                    {% if show_tags %}
+                      <div class="collection-filters grid__item four-fifths large-down--three-quarters">
+                        <div class="grid">
+                          {% if filter_html contains 'data-tag' %}
+                            {{ filter_html }}
+                          {% endif %}
+
+                          {% if filter1_html contains 'data-tag' %}
+                            {{ filter1_html }}
+                          {% endif %}
+
+                          {% if filter2_html contains 'data-tag' %}
+                            {{ filter2_html }}
+                          {% endif %}
+                        </div>
+                      </div>
+                    {% endif %}
+
+               {% if section.settings.show_sort_by %}
+                      <div class="collection-sort grid__item fl-four {% comment %}one-fifth{% endcomment %} large-down--one-quarter">
+                        <div class="styled-dropdown styled-dropdown--label-inside">
+                          {% comment %}} <label class="dropdown-label" for="sort_by">{{ 'collections.sorting.title' | t }}</label> {% endcomment %}
+                          {% assign current_sort_by = collection.sort_by | default: collection.default_sort_by %}
+                          <select name="sort_by" id="sort_by">
+                            {% if section.settings.show_featured %}
+                              <option
+                                value="manual"
+                                {% if current_sort_by == 'manual' %}
+                                  selected
+                                {% endif %}
+                              >
+                                {{ 'collections.sorting.featured' | t }}
+                              </option>
+                            {% endif %}
+                            <option value="" selected>Sort By</option>
+                            <option
+                              value="best-selling"
+                              {% if current_sort_by == 'best-selling' %}
+                                selected
+                              {% endif %}
+                            >
+                              {{ 'collections.sorting.best_selling' | t }}
+                            </option>
+                             <option
+                              value="title-ascending"
+                              {% if current_sort_by == 'title-ascending' %}
+                                selected
+                              {% endif %}
+                            >
+                              {{ 'collections.sorting.az' | t }}
+                            </option> 
+                            <option
+                              value="title-descending"
+                              {% if current_sort_by == 'title-descending' %}
+                                selected
+                              {% endif %}
+                            >
+                              {{ 'collections.sorting.za' | t }}
+                            </option>
+                            <option
+                              value="price-ascending"
+                              {% if current_sort_by == 'price-ascending' %}
+                                selected
+                              {% endif %}
+                            >
+                              {{ 'collections.sorting.price_ascending' | t }}
+                            </option>
+                            <option
+                              value="price-descending"
+                              {% if current_sort_by == 'price-descending' %}
+                                selected
+                              {% endif %}
+                            >
+                              {{ 'collections.sorting.price_descending' | t }}
+                            </option>
+                            <option
+                              value="created-descending"
+                              {% if current_sort_by == 'created-descending' %}
+                                selected
+                              {% endif %}
+                            >
+                              {{ 'collections.sorting.date_descending' | t }}
+                            </option>
+                            <option
+                              value="created-ascending"
+                              {% if current_sort_by == 'created-ascending' %}
+                                selected
+                              {% endif %}
+                            >
+                              {{ 'collections.sorting.date_ascending' | t }}
+                            </option>
+                          </select>
+                        </div>
+                      </div>
+                    {% endif %}
+                  </div> 
+
+                  <button
+                    class="btn--plain icon feather-icon collection-filters-container__close"
+                    aria-label="{{ 'general.accessibility_labels.close' | t | escape }}"
+                  >
+                    {% render 'feather-x' %}
+                  </button>
+                </div>
+              {% endunless %}
+            </div>
+          {% endif %}
+        {% endif %}
+
+        <div
+          class="page-width fl-cp-list collection-product-list"
+          data-ajax-products="{% if section.settings.ajax_products and current_page == 1 %}true{% else %}false{% endif %}"
+        >
+          <div class="grid-flex large-row">
+            {%- assign grid_class = 'one-quarter' -%}
+            {%- if section.settings.grid == 2 -%}
+              {%- assign grid_class = 'one-half' -%}
+            {%- elsif section.settings.grid == 3 -%}
+              {%- assign grid_class = 'one-third' -%}
+            {%- elsif section.settings.grid == 5 -%}
+              {%- assign grid_class = 'one-fifth' -%}
+            {%- endif -%}
+
+            {%- assign grid_mobile_class = 'one-half' -%}
+            {%- if section.settings.grid_mobile == '1' -%}
+              {%- assign grid_mobile_class = 'one-whole' -%}
+            {%- endif -%}
+
+            {% capture grid_class_list %}{{ grid_class }} small-down--{{ grid_mobile_class }} grid-flex__item {% endcapture %}
+
+            {% for product in collection.products %}
+              {% assign quickbuy_toggle = settings.quickbuy_buttons_toggle %}
+              {% render 'product-block', quickbuy: quickbuy_toggle, product: product, grid_class: grid_class_list %}
+
+            {% else %}
+              {% if collection.handle == 'all'
+                and collection.all_vendors.size == 0
+                and collection.all_types.size == 0
+              %}
+                {% for i in (1..8) %}
+                  <div class="{{ grid_class_list }}">
+                    <a href="#">
+                      {% capture current %}{% cycle 1, 2, 3, 4, 5, 6 %}{% endcapture %}
+                      {{ 'product-' | append: current | placeholder_svg_tag: 'placeholder-svg placeholder-svg--small' }}
+                    </a>
+
+                    <p>
+                      <a href="#">{{ 'homepage.onboarding.product_title' | t }}</a>
+                    </p>
+
+                    <p>
+                      <span class="theme-money">{{ 1999 | money }}</span>
+                    </p>
+                  </div>
+                {% endfor %}
+              {% else %}
+                <div class="grid__item one-whole center">
+                  <p>{{ 'collections.general.no_matches' | t }}</p>
+                </div>
+              {% endif %}
+            {% endfor %}
+          </div>
+
+          {% if paginate.pages > 1 %}
+            {% render 'pagination', paginate: paginate %}
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+{% endpaginate %}
+
+{% schema %}
+{
+  "name": "Collection pages",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Feature header"
+    },
+    {
+      "type": "paragraph",
+      "content": "Use the 'Add Collection' content setting to assign featured products and a unique background colour per collection. You will need to navigate to the selected collection to see the changes. [Learn more](https://cleancanvas.co.uk/support/boost-settings-collection-blocks)"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_feature_header",
+      "label": "Enable Feature header",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "feature_header_filter_overlap",
+      "label": "Enable filter row overlap",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Collection Slider"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_collection",
+      "label": "Enable Collection Slider",
+      "default": true
+    },
+    {
+      "type": "collection_list",
+      "id": "fl-collection",
+      "label": "Select Collection"
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "range",
+      "id": "grid",
+      "label": "Products per row desktop",
+      "min": 2,
+      "max": 5,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "type": "select",
+      "id": "grid_mobile",
+      "label": "Products per row mobile",
+      "options": [
+        { "value": "1", "label": "1" },
+        { "value": "2", "label": "2" }
+      ],
+      "default": "2"
+    },
+    {
+      "type": "range",
+      "id": "pagination_limit",
+      "min": 8,
+      "max": 50,
+      "step": 1,
+      "label": "Products per page",
+      "default": 12
+    },
+    {
+      "type": "checkbox",
+      "id": "ajax_products",
+      "label": "Filter and sort collections without loading a new page",
+      "default": true,
+      "info": "Some apps require this to be disabled"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_vendor",
+      "label": "Show product vendor",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Filters"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_sort_by",
+      "label": "Show 'sort by' drop down",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_ungrouped_tags",
+      "label": "Show ungrouped tags",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_featured",
+      "label": "Show 'Featured' sort option",
+      "default": false,
+      "info": "Add your manually sorted order to the sort options"
+    },
+    {
+      "type": "header",
+      "content": "Tag group 1"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_tag_group_1",
+      "label": "Show",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "tag_group_1_name",
+      "label": "Name"
+    },
+    {
+      "type": "text",
+      "id": "tag_group_1_tags",
+      "label": "Tags to include",
+      "info": "Case-sensitive. Separate with commas."
+    },
+    {
+      "type": "header",
+      "content": "Tag group 2"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_tag_group_02",
+      "label": "Show",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "tag_group_02_name",
+      "label": "Name"
+    },
+    {
+      "type": "text",
+      "id": "tag_group_02_tags",
+      "label": "Tags to include",
+      "info": "Case-sensitive. Separate with commas."
+    },
+    {
+      "type": "header",
+      "content": "Tag group 3"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_tag_group_03",
+      "label": "Show",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "tag_group_03_name",
+      "label": "Name"
+    },
+    {
+      "type": "text",
+      "id": "tag_group_03_tags",
+      "label": "Tags to include",
+      "info": "Case-sensitive. Separate with commas."
+    },
+     {
+      "type": "header",
+      "content": "Tag group 4"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_tag_group_04",
+      "label": "Show",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "tag_group_04_name",
+      "label": "Name"
+    },
+    {
+      "type": "text",
+      "id": "tag_group_04_tags",
+      "label": "Tags to include",
+      "info": "Case-sensitive. Separate with commas."
+    },
+    {
+      "type": "header",
+      "content": "Tag group 5"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_tag_group_05",
+      "label": "Show",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "tag_group_05_name",
+      "label": "Name"
+    },
+    {
+      "type": "text",
+      "id": "tag_group_05_tags",
+      "label": "Tags to include",
+      "info": "Case-sensitive. Separate with commas."
+    },
+       {
+      "type": "header",
+      "content": "Tag group 6"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_tag_group_06",
+      "label": "Show",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "tag_group_06_name",
+      "label": "Name"
+    },
+
+    {
+      "type": "header",
+      "content": "Tag group dropdown"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_tag_group_2",
+      "label": "Show",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "tag_group_2_name",
+      "label": "Name"
+    },
+    {
+      "type": "text",
+      "id": "tag_group_2_tags",
+      "label": "Tags to include",
+      "info": "Case-sensitive. Separate with commas."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "collection",
+      "name": "Collection",
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "Selecting a collection will show its collection image on the left, and the featured product on the right."
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Collection"
+        },
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Featured product"
+        },
+        {
+          "type": "color",
+          "id": "collection_colour",
+          "label": "Background color",
+          "default": "#43467F"
+        },
+        {
+          "type": "header",
+          "content": "Overlay",
+          "info": "Shown over the collection featured image when a featured product is selected."
+        },
+        {
+          "type": "color",
+          "id": "color_overlay_background",
+          "label": "Background color",
+          "default": "#ffffff"
+        },
+        {
+          "type": "color",
+          "id": "color_overlay_text",
+          "label": "Text color",
+          "default": "#333333"
+        }
+      ]
+    },
+    {
+      "type": "collection-slider",
+      "name": "Collection Slider",
+      "settings": [
+        {
+          "type": "collection",
+          "id": "fl-collection",
+          "label": "Collection"
+        },
+        {
+          "type": "image_picker",
+          "id": "fl-collection-logo",
+          "label": "Select Logo ( 36X36 )"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+
+<style>
+      .collection-header {
+        display: none;
+    }
+      main {
+        padding-bottom: 0px;
+    }
+      .product-block__title {
+        text-align: left;
+        color: #2E2E2E;
+        font-family: Quicksand;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+        margin-bottom: 9px;
+        margin-top: 12px;
+    }
+    .product-price.fl-price {
+        color: #2E2E2E;
+        font-family: Quicksand;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 600;
+      text-align: left;
+      line-height: normal;
+    }
+      .fl-product-type {
+        text-align: left;
+        color: rgba(0, 0, 0, 0.60);
+        font-family: Quicksand;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: normal;
+        margin-bottom: 9px;
+    }
+      span.page {
+        color: #0B1E4D;
+        text-align: center;
+        font-family: Quicksand;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        padding-left: 15px;
+        padding-right: 15px;
+        padding-top: 9px;
+        padding-bottom: 9px;
+        border: 1px solid rgba(46, 46, 46, 0.30);
+        background: #FFF;
+    }
+      .pagination .current {
+        border: 1px solid #0B1E4D;
+    }
+      span.next {
+         padding-left: 15px;
+        padding-right: 15px;
+        padding-top: 9px;
+        padding-bottom: 9px;
+        border: 1px solid rgba(46, 46, 46, 0.30);
+        background: #FFF;
+    }
+      .fl-pagination span.next{
+          /* position: relative; */
+    }
+       .fl-pagination span.next a{
+          /* color: transparent; */
+    }
+    .fl-pagination span.next:before {
+        /* content: '';
+        position: absolute;
+        top: 10px;
+        left: 24px;
+        width: 4px;
+        height: 18px;
+        background-image: url(https://cdn.shopify.com/s/files/1/0376/7258/3227/t/12/assets/Vector.svg?v=1690796331);
+        background-size: cover; */
+    }
+     span.prev{
+       padding-left: 15px;
+        padding-right: 15px;
+        padding-top: 9px;
+        padding-bottom: 9px;
+        border: 1px solid rgba(46, 46, 46, 0.30);
+        background: #FFF;
+     }
+      .fl-collection-slider-item {
+        width: 15%;
+        text-align: center;
+    }
+    .fl-collection-title p {
+        margin: 0;
+    }
+    .slick-slide img.fl-img {
+        margin: auto;
+    }
+      .fl-collection-slider {
+        border-bottom: 1px solid rgba(46, 46, 46, 0.10);
+        padding-top: 12px;
+        /* padding-bottom: 12px; */
+    }
+        .fl-collection-slider-item {
+        padding-bottom: 12px;
+    }
+      .fl-collection-slider-item.item-active {
+        border-bottom: 2px solid #0B1E4D;
+    }
+      .fl-collection-title {
+        margin-top: 8px;
+    }
+      button.slick-arrow:hover {
+        box-shadow: none;
+    }
+      a.fl-collection-url {
+        text-decoration: none;
+    }
+      .fl-four {
+        float: right;
+        width: 15%;
+    }
+    .fl-cp-list .large-row {
+        margin-top: 0px;
+    }
+      span#select2-sort_by-container {
+        color: #2E2E2E;
+        font-family: Quicksand;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        text-decoration-line: underline;
+    }
+      span.select2-results {
+        width: 190px;
+    }
+      .breadcrumbs__inner {
+        display: none;
+    }
+    .fl-pagination span.next a {
+        color: transparent;
+        text-indent: -99999px;
+        width: 10px;
+        display: inline-block;
+        position: relative;
+    }
+      .fl-pagination span.prev a {
+        color: transparent;
+        text-indent: -99999px;
+        width: 10px;
+        display: inline-block;
+        position: relative;
+    }
+      .fl-pagination span.next a:after {
+        position: absolute;
+        content: '';
+        border-width: 2px 2px 0 0;
+        border-style: solid;
+        border-color: #2E2E2E;
+        padding: 5px;
+        z-index: 2;
+        top: 45%;
+        left: 23%;
+        transform: translate(-50%,-50%) rotate(45deg);
+        opacity: 0.7;
+    }
+    .fl-pagination span.prev a:after {
+        position: absolute;
+        content: '';
+        border-width: 2px 2px 0 0;
+        border-style: solid;
+        border-color: #2E2E2E;
+        padding: 5px;
+        z-index: 2;
+            top: 51%;
+        left: 65%;
+        transform: translate(-50%,-50%) rotate(228deg);
+        opacity: 0.7;
+    }
+
+
+      /* sidebar css */
+      .fl-sidebar-main {
+        display: flex;
+        justify-content: space-between;
+    }
+    .fl-right-side {
+        width: 81%;
+        padding: 40px 20px;
+      background:#fafafa;
+    }
+      .fl-left-side {
+        width: 19%;
+        padding: 40px;
+    }
+      .fl-filter-title {
+        color: #2E2E2E;
+        font-family: Quicksand;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+        margin: 0;
+    }
+    .fl-filter-checkbox input {
+        width: 20px;
+        height: 20px;
+        border-radius: 2px;
+        border: 1px solid rgba(46, 46, 46, 0.30);
+    }
+
+    .fl-24 {
+        margin-bottom: 24px;
+    }
+    .fl-two-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      cursor: pointer;
+    }
+    .fl-filter-checkbox {
+        display: flex;
+        flex-direction: column;
+    }
+    label.tag-label span {
+        color: #2E2E2E;
+        font-family: Quicksand;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+    }
+    label.tag-label {
+        display: flex;
+        align-items: center;
+    }
+      .fl-filter-color input {
+        display: none;
+    }
+      .fl-filter-color label.tag-label span{
+        color: transparent !important;
+        width: 24px;
+        height: 24px;
+        border-radius: 999px;
+      }
+     span.color_Black {
+        background: #0B1E4D;
+    }
+    span.color_yellow {
+        background: #f5d854;
+    }
+    span.color_Red {
+        background: rgb(232, 58, 58);
+    }
+    span.color_White {
+        background: #F3F3F5;
+    }
+    span.color_Natural {
+        background: #ECE8DC;
+    }
+    span.color_Brown {
+        background: #574844;
+    }
+    span.color_Green {
+        background: #ABC9C3;
+    }
+    span.color_Blue {
+        background: #7190C3;
+    }
+    span.color_Grey {
+        background: #AAAEB4;
+    }
+    span.color_pink {
+        background: #DAC0D0;
+    }
+  span.color_Floral {
+        background: url("//eczemaclothing.com/cdn/shop/products/A02_FMN__jpg.jpg?v=1665408693") bottom;
+        background-size: 140px;
+    }
+      .fl-filter-color label input:checked + span {
+        outline: 1px solid #000;
+        outline-offset: 3px;
+    }
+      .fl-filter-checkbox.fl-filter-color {
+        flex-direction: row;
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+
+      .switch {
+      position: relative;
+      display: inline-block;
+      width: 60px;
+      /* height: 34px; */
+    }
+
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .slider {
+        position: absolute;
+        cursor: pointer;
+        top: 4px;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: #F3F4F6;
+        -webkit-transition: .4s;
+        transition: .4s;
+        width: 43px;
+        height: 19px;
+        padding: 2px 21px 2px 2px;
+    }
+
+
+    .slider:before {
+        position: absolute;
+        content: "";
+        height: 15px;
+        width: 15px;
+        left: 1px;
+        top: 2px;
+        bottom: 4px;
+        background-color: white;
+        -webkit-transition: .4s;
+        transition: .4s;
+    }
+
+    input:checked + .slider {
+      background-color: #0B1E4D;
+    }
+
+    input:focus + .slider {
+      box-shadow: 0 0 1px #0B1E4D;
+    }
+
+    input:checked + .slider:before {
+      -webkit-transform: translateX(26px);
+      -ms-transform: translateX(26px);
+      transform: translateX(26px);
+    }
+
+    /* Rounded sliders */
+    .slider.round {
+      border-radius: 34px;
+    }
+
+    .slider.round:before {
+      border-radius: 50%;
+    }
+      select#sort_by {
+        border: none;
+        text-decoration: underline;
+    }
+      .slick-carousel{
+        display:none;
+      }
+      .slick-carousel.slick-initialized{
+        display:block;
+      }
+      @media(max-width:550px){
+        .fl-cf-container {
+        display: none;
+    }
+        .fl-collection-slider {
+          padding-top: 24px;
+    }
+      }
+
+    @media(max-width:769px){
+      .fl-sidebar-main {
+        flex-direction: column;
+    }
+
+      .slick-list{padding:0 22% 0 0 !important;}
+      .fl-drop-close{
+      display:none;
+    }
+         .fl-collection-slider {
+        margin-bottom: 24px;
+    }
+      .fl-right-side {
+        width: 100%;
+         padding: 24px 12px;
+    }
+      .fl-left-side {
+        width: 100%;
+        padding: 24px 12px;
+    }
+      .fl-filter-checkbox {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+      label.tag-label span {
+        font-size: 14px;
+    }
+      label.tag-label {
+        width: 33.33%;
+        display: grid;
+        align-items: center;
+        grid-template-columns: 20px 1fr;
+        gap: 10px;
+    }
+      .fl-filter-color label {
+        width: auto !important;
+    }
+    }
+      @media (max-width: 321px){
+    label.tag-label span {
+        /* font-size: 12px; */
+    }
+      }
+
+      @media(min-width:992px){
+        .product-block__title {
+        margin-top: 25px;
+    }
+
+      }
+    @media(min-width:769px){
+      .fl-header.active-desktop img{
+          transform:scaleY(-1);
+        }
+      #filter--main-title {
+        display: none;
+    }
+    }
+    @media(max-width:769px){
+       .fl-header.active-mobile img{
+          transform:scaleY(-1);
+        }
+    }
+    .fl-header-main.active-main img{
+      transform:scaleY(-1);
+    }
+
+
+      .styled-dropdown > select, .styled-dropdown > input {
+        padding-top: 0px !important;
+    }
+</style>
+
+<script>
+  $(document).ready(function() {
+    // Initialize Slick Carousel
+    $('.slick-carousel').slick({
+      slidesToShow: 8,
+      slidesToScroll: 1,
+      prevArrow: '<button style="z-index: 9;" type="button" class="slick-prev"><img style="transform: scaleX(-1);" src="https://cdn.shopify.com/s/files/1/0376/7258/3227/t/12/assets/Vector.svg?v=1690796331"></button>',
+      nextArrow: '<button type="button" class="slick-next"><img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/t/12/assets/Vector.svg?v=1690796331"></button>',
+      responsive: [
+       {
+        breakpoint: 1025, // Adjust this value as needed
+        settings: {
+          slidesToShow: 6,
+        }
+      },
+        {
+        breakpoint: 769, // Adjust this value as needed
+        settings: {
+          slidesToShow: 4,
+        }
+      },
+      {
+        breakpoint: 576, // Adjust this value as needed
+        settings: {
+          slidesToShow: 2,
+        }
+      }
+    ]
+    });
+  });
+</script>
+
+<script>
+  // Main filter open
+   $(document).ready(function(){
+     $("#filter--main-title").click(function(){
+       var heading = $(this)
+          if(heading.hasClass('active-main')){
+            heading.next('#filter---main-section').slideUp();
+            heading.removeClass('active-main');
+            heading.removeClass('fl-24');
+          }else{
+            heading.next('#filter---main-section').slideDown();
+            heading.addClass('active-main');
+            heading.addClass('fl-24');
+          }
+     })
+   })
+
+      // Filter
+     if (screen.width < 767) {
+       // mobile filter
+      $(document).ready(function(){
+        $(".fl-header").click(function(){
+          var heading = $(this)
+          if(heading.hasClass('active-mobile')){
+            heading.next('.fl-panel').slideUp();
+            heading.removeClass('active-mobile')
+          }else{
+            heading.next('.fl-panel').slideDown();
+            heading.addClass('active-mobile')
+          }
+        });
+          });
+       }
+  else {
+    // desktop filter
+    $(document).ready(function(){
+    $(".fl-header").click(function(){
+      var heading = $(this)
+      if(heading.hasClass('active-desktop')){
+        heading.next('.fl-panel').slideUp();
+        heading.removeClass('active-desktop')
+      }else{
+        heading.next('.fl-panel').slideDown();
+        heading.addClass('active-desktop')
+      }
+    });
+      });
+
+  }
+  $(document).ready(function(){
+
+    var collection_url = "{{ collection.url }}"
+    var filters = ''
+    $('body').on('click','input[name="filter[]"]',function(){
+      filters=''
+      $('input[name="filter[]"]:checked').each(function() {
+         filters += $(this).val() + '+'
+      });
+      filters = filters.slice(0,-1)
+      var ajaxUrl = collection_url +'/' + filters
+      console.log(filters)
+      $.ajax({
+        url: ajaxUrl,
+        cache: false,
+        success: function(response){
+          $('.collection-product-list').html($(response).find('.collection-product-list').html())
+        }
+      });
+    })
+
+  });
+</script>

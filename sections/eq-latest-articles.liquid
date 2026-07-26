@@ -1,0 +1,298 @@
+{{ 'eq-latest-articles.css' | asset_url | stylesheet_tag }}
+
+
+<section class="eq-latest-articles">
+    <div class="cus-container">
+        <div class="eq-latest-articles__wrap">
+        {% if section.settings.blog_image != blank %}
+            <div class="eq-latest-articles__img-content">
+              <a href="{% if section.settings.select_article != blank %}{{ section.settings.select_article.url }}{% else %}javascript:;{% endif %}" 123>
+                <figure>
+                    <img src="{{ section.settings.blog_image | img_url: '2x' }}" width="600" height="314" alt="" />
+                </figure>
+              </a>
+                <div class="blog-desc">
+                    <a href="{% if section.settings.select_article != blank %}{{ section.settings.select_article.url }}{% else %}javascript:;{% endif %}">
+                      <h3>{{ section.settings.blog_title }}</h3>
+                    </a>
+                    <span>{{ section.settings.blog_description }}</span>
+                    <label>{{ section.settings.blog_date }}</label>
+                </div>
+            </div>
+        {% endif %}
+            <div class="eq-latest-articles__list-wrap">
+                <div class="eq-latest-articles__list-title">
+                    <h2>{{ section.settings.heading }}</h2>
+                </div>
+                <ul class="eq-latest-articles__list">
+                 {% if template.name == 'blog' %}
+                   {% for article in blog.articles limit: 4 %}
+                    <li>
+                        <div class="article-box">
+                            <a href="{{ article.url }}" class="article-box__img">
+                                <img src="{{ article.image | img_url: '2x' }}" width="150" height="83" alt="" />
+                            </a>
+                            <div class="article-box__desc">
+                                <a href="{{ article.url }}" class="article-box__title">{{ article.title }}</a>
+                                <p>{{ article.published_at | date: "%B %d, %Y" }}</p>
+                            </div>
+                        </div>
+                    </li>
+                   {% endfor %}
+                  {% else %}
+
+                  {% comment %} {% for article in blogs[section.settings.sec_blog].articles limit: 4 %}
+                    <li>
+                        <div class="article-box">
+                            <a href="{{ article.url }}" class="article-box__img">
+                                <img src="{{ article.image | img_url: '2x' }}" width="150" height="83" alt="" />
+                            </a>
+                            <div class="article-box__desc">
+                                <a href="{{ article.url }}" class="article-box__title">{{ article.title }}</a>
+                                <p>{{ article.published_at | date: "%B %d, %Y" }}</p>
+                            </div>
+                        </div>
+                    </li>
+                   {% endfor %} {% endcomment %}
+
+                   {% assign blog_handles = section.settings.blog_list | split: "," %}
+                   {% assign article_strings = "" %}
+                  
+                  {% for handle in blog_handles %}
+                    {% assign blog = blogs[handle] %}
+                    {% assign article = blog.articles.first %}
+                    {% if article %}
+                      {% capture line %}
+                        {{ article.published_at | date: "%s" }}###{{ article.title }}###{{ article.url }}###{{ article.image | img_url: 'medium' }}###{{ article.published_at | date: "%B %d, %Y" }}
+                      {% endcapture %}
+                      {% assign article_strings = article_strings | append: line | append: "||" %}
+                    {% endif %}
+                  {% endfor %}
+                  
+                  {% assign article_array = article_strings | split: "||" | sort | reverse %}
+                  {% for item in article_array %}
+                  {% unless item == "" %}
+                    {% assign parts = item | split: "###" %}
+                    {% assign article_title = parts[1] %}
+                    {% assign article_url = parts[2] %}
+                    {% assign article_image = parts[3] %}
+                    {% assign article_date = parts[4] %}
+              
+                    <li>
+                      <div class="article-box">
+                        <a href="{{ article_url }}" class="article-box__img">
+                          {% if article_image %}
+                            <img src="{{ article_image }}" width="150" height="83" alt="{{ article_title | escape }}" />
+                          {% endif %}
+                        </a>
+                        <div class="article-box__desc">
+                          <a href="{{ article_url }}" class="article-box__title">{{ article_title }}</a>
+                          <p>{{ article_date }}</p>
+                        </div>
+                      </div>
+                    </li>
+                  {% endunless %}
+                {% endfor %}
+                   {% endif %}
+
+                </ul>
+                {% if template.name == 'blog' %}
+
+              
+                {% if section.settings.button_text != '' %}
+                <div class="all-latest-blogs__btn-wrap">
+                    <a href="javascript:;" data-blog-url="{{shop.url}}/blogs/{{ section.settings.sec_blog }}?view=skin-conditions-and-treat" class="all-latest-blogs__btn {% if template.name == 'blog' %}js_show--articles{% else %}js_page--articles{% endif %}">{{ section.settings.button_text }} ></a>
+                </div>
+                {% endif %}
+              {% else %}
+                <div class="all-latest-blogs__btn-wrap">
+                    <a href="javascript:;" data-blog-url="{{shop.url}}/blogs/{{ section.settings.sec_blog }}?view=skin-conditions-and-treat" class="all-latest-blogs__btn js_blog-landing-article--list">{{ section.settings.button_text }} ></a>
+                </div>
+                {% endif %}  
+            </div>
+        </div>
+    </div>
+</section>
+
+
+{% if template.name == 'blog' %}
+{% else %}  
+{{ 'blog-tag-category.css' | asset_url | stylesheet_tag }}
+
+{% comment %} {% assign blog_handles = 'clothing-for-eczema,allergies-eczema-triggers,eczema-mental-health,lifestyle-solutions-for-eczema,eczema-in-kids-babies' | split: ',' %} {% endcomment %}
+{% assign article_strings = '' %}
+
+{% for handle in blog_handles %}
+  {% assign blog = blogs[handle] %}
+
+  {% for article in blog.articles %}
+    {% capture line %}
+      {{ article.published_at | date: "%s" }}###{{ article.title }}###{{ article.url }}###{{ article.image | img_url: 'master' }}###{{ article.published_at | date: "%B %d, %Y" }}
+    {% endcapture %}
+    {% assign article_strings = article_strings | append: line | append: '||' %}
+  {% endfor %}
+{% endfor %}
+
+ 
+<section class="blog-tag-category-article--list " style="display:none">
+  <div class="cus-container">
+    <div class="blog-tag-category__wrap">
+      <div class="blog-tag-category__title blog-tag-landing__header">
+        <h2>Latest Articles</h2>
+      </div>
+      <div class="blog-tag-category__content">
+        {% assign article_array = article_strings | split: '||' | sort | reverse %}
+
+        {% for item in article_array %}
+          {% unless item == '' %}
+            {% assign parts = item | split: '###' %}
+            {% assign article_title = parts[1] %}
+            {% assign article_url = parts[2] %}
+            {% assign article_image = parts[3] %}
+            {% assign article_date = parts[4] %}
+            {% if blog.articles.size > 0 %} {% endif %}
+
+            <div class="blog-tag-category__box blog--content">
+              <a href="{{ article_url }}" class="blog-tag-category__box-img">
+                {% if article_image %}
+                  <img
+                    src="{{ article_image }}"
+                    width="414"
+                    height="341"
+                    
+                    alt="{{ article_title | escape }}"
+                  >
+                {% endif %}
+              </a>
+              <div class="blog-tag-category__box-desc">
+                <a href="{{ article_url }}" class="article-title">{{ article_title }}</a>
+                <span>{{ article_date }}</span>
+              </div>
+            </div>
+          {% endunless %}
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="load-more-button-wrap">
+      <a href="javascript:;" id="loadMore" class="load-more-button">Load More</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .blog--content {
+    display: none;
+  }
+  .load-more-button-wrap {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+  }
+  .load-more-button {
+    display: inline-block;
+    background-color: #002855; /* Navy blue */
+    color: #fff;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+  }
+
+  .load-more-button:hover,
+  .load-more-button:focus {
+    color: #fff;
+  }
+
+  /* Wrapper to center the button */
+  .load-more-wrapper {
+    text-align: center;
+    margin-top: 40px;
+  }
+</style>
+{% endif %}
+
+{% schema %}
+{
+  "name":"EQ Latest Articles",
+  "settings":[
+
+      {
+        "type": "header",
+        "content": "Blog Section"
+      },
+      {
+        "type": "image_picker",
+        "id": "blog_image",
+        "label": "Blog Image"
+      },
+      {
+        "type": "textarea",
+        "id": "blog_title",
+        "label": "Blog Title",
+        "default": "Featured: Blog Post (most popular)"
+      },
+      {
+        "type": "textarea",
+        "id": "blog_description",
+        "label": "Blog Description"
+      },
+      {
+        "type": "text",
+        "id": "blog_date",
+        "label": "Blog Date"
+      },
+      {
+        "type": "article",
+        "id": "select_article",
+        "label": "Select Blog Post"
+      },
+      {
+        "type": "header",
+        "content": "Latest Articles"
+      },
+      {
+        "type": "textarea",
+        "id": "heading",
+        "label": "Heading",
+        "default": "Latest Articles"
+      },
+      {
+        "type": "textarea",
+        "id": "blog_list",
+        "label": "Blog Category",
+        "info": "Enter blog category handles separated by commas. This setting only applies to the blog landing page. On individual blog category pages, articles are automatically retrieved based on the category being viewed."
+      },
+      {
+        "type": "text",
+        "id": "button_text",
+        "label": "Button Text",
+        "default": "all latest blogs"
+      },
+      {
+        "type": "url",
+        "id": "button_url",
+        "label": "Button URL"
+      }
+   ],
+  "presets":[
+    {
+      "name":"EQ Latest Articles"
+    }
+  ]
+}
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

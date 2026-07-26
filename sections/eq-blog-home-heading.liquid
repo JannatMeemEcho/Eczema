@@ -1,0 +1,69 @@
+{{ 'eq-blog-home-heading.css' | asset_url | stylesheet_tag }}
+
+<section class="eq-blog-home-heading">
+    <div class="cus-container">
+        <div class="eq-blog-home-heading__wrap">
+            <h1>{{ section.settings.heading }}</h1>
+            <div class="title-desc">
+                {{ section.settings.text }}
+            </div>
+            <div class="eq-blog-home-heading__button-wrap">
+                {% for block in section.blocks %}
+                {% if block.settings.blog_title != '' %}
+                    <a href="{{ block.settings.blog_url }}" class="blog-btn">{{ block.settings.blog_title }}</a>
+                {% endif %}    
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</section>
+<style>
+   .breadcrumbs{
+      display: none;
+   }
+</style>
+
+{% schema %}
+{
+   "name":"Blog Categories Section",
+   "settings":[
+      {
+        "type": "textarea",
+        "id": "heading",
+        "label": "Heading",
+        "default": "The  Eczema Clothing Blog"
+      },
+      {
+        "type": "richtext",
+        "id": "text",
+        "label": "Text"
+      }
+   ],
+   "blocks":[
+      {
+         "type":"blog",
+         "name":"Blog",
+         "settings":[
+            {
+               "type":"textarea",
+               "id":"blog_title",
+               "label":"Blog Title"
+            },
+            {
+                "type": "url",
+                "id": "blog_url",
+                "label": "Blog URL"
+            }
+         ]
+      }
+   ],
+   "presets":[
+      {
+         "name":"EQ Blog Categories",
+         "settings":{
+            
+         }
+      }
+   ]
+}
+{% endschema %}

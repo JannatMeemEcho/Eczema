@@ -1,0 +1,65 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page-sections-sustainability-template",
+      "blocks": {
+        "richtext_8DWqcV": {
+          "type": "richtext",
+          "settings": {
+            "title": "Sustainability",
+            "text": "<p>Sustainability is inextricably linked to our core mission to support people with eczema and itchy skin conditions: providing long lasting durable clothes made from natural quality materials that wash well and last.   </p><p>As we are a marketplace, we see our key role as influencing and persuading our stakeholders, such as our clothing brands and customers, to take sustainable actions alongside us.</p>",
+            "richtext_background_colour": "#ffffff",
+            "richtext_text_colour": "#0b1e4c",
+            "align": "left"
+          }
+        },
+        "richtext_jrbRdD": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "title": "Trade In",
+            "text": "<p>As part of our ongoing commitment to recycling, reuse and ultimately reducing consumption and production of garments we are thrilled to introduce our Trade In initiative ...</p><p><br/><strong>Reduce</strong> - customers can now return outgrown, unused, unwanted Eczema Clothing items. <br/><strong>Reuse</strong> – all clothing in usable condition will be either re-sold on our website or given to our charity partner EOS to donate to kids and families living with eczema.  <br/><strong>Recycle</strong> - any unusable items will be passed onto our recycling partner Cotton Lives On, who recycle cotton and turn it into mattresses, many of which go to the homeless.  <br/>Reward - for every item you return to us, you’ll be given a credit to spend on-line and get something new!  <br/><br/>You can start your own Trade in and find out more <a href=\"/pages/trade-in\" title=\"Trade in\">here</a>.</p>",
+            "richtext_background_colour": "#ffffff",
+            "richtext_text_colour": "#333333",
+            "align": "left"
+          }
+        },
+        "image_with_text_KHdbid": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/cotton-bud_768e2df9-ee03-465b-b550-cadbc8380c82.png",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "We have made good headway in our sustainability journey and have now achieved the following:",
+            "text": "<p>- Our warehouse and delivery partner have a clear sustainability plan</p><p>- We only sell clothes that are long lasting and of high quality</p><p> - We encourage our customers to wash carefully, recycle and re-use their clothes - see our private FB group for reselling opportunities</p><p>- We now use recyclable paper / card packaging for all our customer shipments from our warehouse</p><p><strong>With these elements still in progress: </strong></p><p>- Auditing all our brands to ensure they have an international certification that covers the manufacture of their items including their materials and provenance, as well as the health & safety and employment conditions of their factories.   </p><p>- All our brands using recyclable packaging</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_8DWqcV",
+        "richtext_jrbRdD",
+        "image_with_text_KHdbid"
+      ],
+      "settings": {
+        "show_title": false
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

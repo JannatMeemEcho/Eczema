@@ -1,0 +1,42 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "blog-template",
+      "blocks": {
+        "blog_tRj8tQ": {
+          "type": "blog",
+          "settings": {
+            "block_blog": "itchy-skin-matters",
+            "blog_image": "shopify://shop_images/skin.jpg",
+            "description": "A world of inspiration for sufferers of eczema, psoriasis or just sensitive skin.",
+            "color_overlay_background": "#eaeff2",
+            "color_overlay_text": "#71a6ae"
+          }
+        }
+      },
+      "block_order": [
+        "blog_tRj8tQ"
+      ],
+      "settings": {
+        "blog_show_tags": true,
+        "blog_show_rss": true,
+        "blog_show_author": false,
+        "blog_show_date": true,
+        "article_show_tags": true,
+        "show_featured_products": false
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

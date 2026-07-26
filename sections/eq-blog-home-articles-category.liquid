@@ -1,0 +1,89 @@
+{{ 'eq-blog-home-articles-category.css' | asset_url | stylesheet_tag }}
+
+<section class="eq-blog-home-articles-category">
+  <div class="cus-container">
+    <div class="eq-blog-home-articles-category__main">
+     
+          {% for block in section.blocks %}
+        <div class="eq-blog-home-articles-category__wrap">
+          <div class="eq-blog-home-articles-category__title-wrap">
+            <div class="eq-blog-home-articles-category__title">
+              <h2>{{ block.settings.title }}</h2>
+            </div>
+            <a href="{{ block.settings.button_url }}" class="btn-text-link">{{ block.settings.button_text }} ></a>
+          </div>
+          <div class="article-design-wrap-category">
+           {% for article in blogs[block.settings.sec_blog].articles limit: 4 %}
+              <div class="article-design-wrap-category__box">
+                <a href="{{ article.url }}" class="article-design-wrap-category__img">
+                  <img src="{{ article.image | img_url: 'master' }}" width="150" height="83" alt="">
+                </a>
+                <div class="article-design-wrap-category__desc">
+                  <a href="{{ article.url }}" class="article-design-wrap-category__title">
+                    {{- article.title -}}
+                  </a>
+                  <p>{{ article.published_at | date: '%B %d, %Y' }}</p>
+                </div>
+              </div>
+            {% endfor %}
+
+          </div>
+          {% if block.settings.button_text != '' %}
+            <div class="eq-blog-home-articles-category__btn-wrap">
+              <a href="{{ block.settings.button_url }}" class="eq-blog-home-articles-category__btn">
+                {{- block.settings.button_text -}}&nbsp;>
+              </a>
+            </div>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "EQ Blog Articles Category",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "article",
+      "name": "Article",
+      "limit": 2,
+      "settings": [
+        {
+          "type": "textarea",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Button Text"
+        },
+        {
+          "type": "url",
+          "id": "button_url",
+          "label": "Button URL"
+        },
+        {
+          "type": "blog",
+          "id": "sec_blog",
+          "label": "Blog"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "EQ Blog Articles Category"
+    }
+  ]
+}
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

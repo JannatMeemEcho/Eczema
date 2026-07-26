@@ -1,0 +1,198 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "default-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "eq_12_banner_v2_fAmEyR": {
+      "type": "eq-12-banner-v2",
+      "name": "EQ 12 Banner V2",
+      "settings": {
+        "list-style": "bullet-point",
+        "desk_image": "shopify://shop_images/Cotton_Comfort_Aug_2025-360-2.jpg",
+        "review_line": "<p>Rated <strong>4.58</strong> based on <strong>2,400+</strong> reviews</p>",
+        "heading": "Itch Less, Sleep Better -\nWith Our Exclusive PJ + Skincare Bundle",
+        "subheading": "Choose your size and colour of our bestselling eczema nightwear and pair it with our limited edition Eczema Discovery Box.",
+        "button_text": "Shop Now",
+        "button_link": "https://eczemaclothing.com/a/bundles/pj-&-discovery-box-bundle--f41z"
+      }
+    },
+    "17618255938ad97cd7": {
+      "type": "apps",
+      "blocks": {
+        "reviews_io_reviewsio_nuggets_Meb6VR": {
+          "type": "shopify://apps/reviews-io/blocks/reviewsio-nuggets/92a082e5-b297-4e88-b428-ac96cbc505f9",
+          "settings": {
+            "widget_id": "",
+            "is_product_specific": true,
+            "tags": "",
+            "branch": ""
+          }
+        }
+      },
+      "block_order": [
+        "reviews_io_reviewsio_nuggets_Meb6VR"
+      ],
+      "settings": {}
+    },
+    "rich_text_KPtg78": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "title": "If you suffer from eczema or sensitive skin, you know how important every layer is, especially at night.",
+        "text": "<p></p><p>This exclusive bundle is designed to help break the itch-scratch cycle and support restful, healing sleep.</p><h3>What's included:</h3><ul><li><strong>Your choice of PJ top and bottoms </strong>in our super-soft, breathable, 100% organic cotton – featuring flat seams, no labels, and skin-kind design.<br/></li><li><strong>The Eczema Discovery Box</strong> – a handpicked selection of natural skincare samples and soothing extras to help you find what works for your skin without buying full-size.</li></ul>",
+        "button_label": "",
+        "button_link": "",
+        "section_url_style": "button_1",
+        "enlarge_text": false,
+        "full_width": false,
+        "color_bg": "#fafafa",
+        "color_title": "#333333",
+        "color_text": "#333333"
+      }
+    },
+    "1761825095a1415e19": {
+      "type": "apps",
+      "blocks": {
+        "bundler_custom_bundle_j99Rrq": {
+          "type": "shopify://apps/bundler/blocks/custom-bundle/7a6ae1b8-3b16-449b-8429-8bb89a62c664",
+          "settings": {
+            "shortcode": "f41z"
+          }
+        }
+      },
+      "block_order": [
+        "bundler_custom_bundle_j99Rrq"
+      ],
+      "settings": {}
+    },
+    "full_width_image_section_TGRKGF": {
+      "type": "full-width-image-section",
+      "custom_css": [
+        "@media screen and (min-width: 750px) {{display: none; }}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/2_1d773f2c-6f89-401a-a650-e0592cc886fd.png",
+        "image_link": "shopify://collections",
+        "color_overlay_background": "#ffffff",
+        "color_overlay_text": "#333333",
+        "overlay_title": "",
+        "overlay_text": "",
+        "overlay_url_text_1": "",
+        "overlay_url_1": "https://eczemaclothing.com/collections/all?sort=best-selling&pf_t_adult=Men&pf_t_adult=Women",
+        "overlay_url_text_2": "",
+        "overlay_url_2": "https://eczemaclothing.com/collections/all?sort=best-selling&pf_t_kids=0-18%20months&pf_t_kids=2-4%20yrs&pf_t_kids=5-10%20yrs&pf_t_kids=11-14%20yrs",
+        "overlay_url_style": "button_1",
+        "overlay_position_x": 50,
+        "overlay_position_y": 70,
+        "color_label_background": "#ffffff",
+        "color_label_text": "#333333",
+        "show_chevron": true,
+        "product_id_1": "",
+        "chevron_position_1": "right",
+        "label_position_x_1": 20,
+        "label_position_y_1": 30,
+        "product_id_2": "",
+        "chevron_position_2": "right",
+        "label_position_x_2": 80,
+        "label_position_y_2": 50
+      }
+    },
+    "eq_hp_review_THF8pf": {
+      "type": "eq-hp-review",
+      "settings": {
+        "review_line": "<p>Rated <strong>4.58</strong> based on <strong>2,400+</strong> reviews</p>",
+        "heading": "What Our Customers Are Saying",
+        "text": "",
+        "button_text": "shop now",
+        "button_link": "shopify://collections/all",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "eq_13_our_blog_xjjknX": {
+      "type": "eq-13-our-blog",
+      "blocks": {
+        "article_zhWCnk": {
+          "type": "article",
+          "settings": {
+            "blog_image": "shopify://shop_images/Untitled_400_x_200_px_600_x_300_px.png",
+            "article": "eczema-mental-health/mental-health-and-eczema-how-your-skin-can-affect-your-mind"
+          }
+        },
+        "article_HeJmQA": {
+          "type": "article",
+          "disabled": true,
+          "settings": {
+            "blog_image": "shopify://shop_images/3048_-_Generic_Email_Banners_NEW_1.png",
+            "article": "allergies-eczema-triggers/is-itchy-skin-a-lingering-symptom-of-long-covid"
+          }
+        }
+      },
+      "block_order": [
+        "article_zhWCnk",
+        "article_HeJmQA"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "The Lastest From Our Blog",
+        "text": ""
+      }
+    },
+    "standout_collection_Jqj9Tc": {
+      "type": "standout-collection",
+      "disabled": true,
+      "settings": {
+        "collection": "skincare",
+        "collection_background": "#ffffff",
+        "alternative_image": "shopify://shop_images/codex.jpg",
+        "layout": "left",
+        "show_vendor": false,
+        "color_overlay_background": "#ffffff",
+        "color_overlay_text": "#333333",
+        "overlay_url_text": "Shop now",
+        "color_label_background": "#ffffff",
+        "color_label_text": "#333333",
+        "product_id": "",
+        "show_chevron": true,
+        "chevron_position": "right",
+        "label_position_x": 10,
+        "label_position_y": 30
+      }
+    },
+    "featured_collection_cCFYez": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "Save 30% on Eczema Clothing Starter Packs",
+        "link_text": "Shop now",
+        "collection": "eczema-clothing-starter-packs",
+        "show_vendor": false,
+        "enable_carousel": true,
+        "grid": 4,
+        "row_count": 1
+      }
+    }
+  },
+  "order": [
+    "main",
+    "eq_12_banner_v2_fAmEyR",
+    "17618255938ad97cd7",
+    "rich_text_KPtg78",
+    "1761825095a1415e19",
+    "full_width_image_section_TGRKGF",
+    "eq_hp_review_THF8pf",
+    "eq_13_our_blog_xjjknX",
+    "standout_collection_Jqj9Tc",
+    "featured_collection_cCFYez"
+  ]
+}

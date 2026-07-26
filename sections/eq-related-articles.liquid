@@ -1,0 +1,62 @@
+{{ 'eq-related-articles.css' | asset_url | stylesheet_tag }}
+
+<section class="eq-related-articles">
+  <div class="cus-container">
+    <div class="eq-related-articles__title">
+      <h2>{{ section.settings.title }}</h2>
+    </div>
+    <div class="eq-related-articles__content js-eq-related-articles-slider">
+      {% assign article_found = false %}
+      {% for related_article in blog.articles limit: 5 %}
+        {% assign skip_article = false %}
+        {% if article_found == false and forloop.last %}
+          {% assign skip_article = true %}
+        {% endif %}
+        {% if article.id == related_article.id %}
+          {% assign article_found = true %}
+          {% assign skip_article = true %}
+        {% endif %}
+        {% unless skip_article %}
+          <div class="slide">
+            <div class="eq-related-articles__box">
+              <a href="{{ related_article.url }}" class="eq-related-articles__img">
+                <img src="{{ related_article.image | img_url: '2x' }}" width="158" height="109" alt="">
+              </a>
+              <div class="eq-related-articles__desc">
+                <a href="{{ related_article.url }}" class="eq-related-articles__title-inner">
+                  {{- related_article.title -}}
+                </a>
+                <p>{{ related_article.published_at | date: '%B %d, %Y' }}</p>
+              </div>
+            </div>
+          </div>
+        {% endunless %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "EQ Related Articles",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "title",
+      "label": "Title",
+      "default": "Related articles"
+    }
+  ],
+  "presets": [
+    {
+      "name": "EQ Related Articles"
+    }
+  ]
+}
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

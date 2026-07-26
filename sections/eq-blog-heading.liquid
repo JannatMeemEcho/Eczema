@@ -1,0 +1,61 @@
+{{ 'eq-blog-heading.css' | asset_url | stylesheet_tag }}
+
+<section class="eq-blog-heading">
+  <div class="cus-container">
+    <div class="eq-blog-heading__wrap">
+      <h1>{{ section.settings.heading }}</h1>
+      <div class="title-desc">
+        {{ section.settings.text }}
+      </div>
+      <div class="eq-blog-heading__button-wrap">
+        {% for block in section.blocks %}
+          {% if block.settings.tag != '' %}
+            <a href="{% if current_tags.size > 0 %}{%else%}{{blog.handle}}/tagged/{% endif %}{{block.settings.tag_name | handle}}" class="blog-btn">{{ block.settings.tag }}</a>
+          {% endif %}
+        {% endfor %} 
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "EQ Blog",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Clothing for Eczema"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "tag",
+      "name": "Tag",
+      "settings": [
+        {
+          "type": "text",
+          "id": "tag",
+          "label": "Button Title"
+        },
+        {
+          "type": "text",
+          "id": "tag_name",
+          "label": "Tag Name"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "EQ Blog"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,81 @@
+
+<div class="accordion fl">
+  <span>Why It's Great</span>
+  {% render 'icon-dropdown' %}
+</div>
+<div class="panel">
+  <p>{{ great | metafield_tag }}</p>
+</div>
+<div class="accordion">
+  <span>Product Information</span>
+ {% render 'icon-dropdown' %}
+</div>
+<div class="panel">
+  <p>{{ description }}</p>
+</div>
+
+<div class="accordion">
+  <span>Shipping & Returns</span>
+  {% render 'icon-dropdown' %}
+</div>
+<div class="panel">
+  
+   {% if product.vendor == "EcoOutfitters" %}
+  {{ section.settings.fl-shipping-info-outfitter }}
+     {% elsif product.tags contains 'uk-delivery' %}
+     {{ section.settings.fl-shipping-uk-delivery }}
+     {% else %}
+     {{ section.settings.fl-shipping-info }}
+     {% endif %}
+  {% comment %}<p>{{ shipping | metafield_tag }}</p>{% endcomment %}
+</div>
+<style>
+    .accordion {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        cursor: pointer;
+        padding: 18px 2px;
+        width: 100%;
+        border: none;
+        border-bottom: 1px solid rgba(46, 46, 46, 0.20);
+        text-align: left;
+        outline: none;
+        font-size: 15px;
+        transition: 0.4s;
+        color: #2E2E2E;
+        font-family: Quicksand;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+      }
+       
+      .active, .accordion:hover {
+        background-color: #FAFAFA;
+      }
+      
+      .panel {
+        padding: 5px 2px;
+        background-color: white;
+        display: none;
+        overflow: hidden;
+        font-family: Quicksand;
+      }
+</style>
+<script>
+    var acc = document.getElementsByClassName("accordion");
+    var i;
+    
+    for (i = 0; i < acc.length; i++) {
+      acc[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        var panel = this.nextElementSibling;
+        if (panel.style.display === "block") {
+          panel.style.display = "none";
+        } else {
+          panel.style.display = "block";
+        }
+      });
+    }
+</script>

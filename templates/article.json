@@ -1,0 +1,108 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "eq-article-template",
+      "settings": {}
+    },
+    "eq_you_may_also_fk4yhi": {
+      "type": "eq-you-may-also",
+      "name": "EQ You May Also",
+      "settings": {
+        "blog_title": "If you found this useful, you may also like..",
+        "product": [
+          "adult-eczema-scratch-mitten-t-new-design",
+          "adult-eczema-scratch-mitten-t-opening-hand",
+          "alum-slub-jersey-t-shirt-100-organic-cotton",
+          "ankle-socks-100-organic-cotton"
+        ]
+      }
+    },
+    "eq_related_articles_ik9bG3": {
+      "type": "eq-related-articles",
+      "name": "EQ Related Articles",
+      "settings": {
+        "title": "Related articles"
+      }
+    },
+    "eq_related_specific_blog_F8ihDA": {
+      "type": "eq-related-specific-blog",
+      "blocks": {
+        "image_with_text_t9HQnE": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/4_fcc52d50-fbaa-42b0-b25e-33449a8853d2.png",
+            "heading": "Allergies & Triggers",
+            "url": "shopify://blogs/allergies-eczema-triggers"
+          }
+        },
+        "image_with_text_jjnmAP": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/1_c44446b9-ad0a-45ef-8c2b-5f136408ec9a.png",
+            "heading": "Clothing for Eczema",
+            "url": "shopify://blogs/clothing-for-eczema"
+          }
+        },
+        "image_with_text_GnTtFR": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/5_e543e7cd-caa5-42f3-9463-c427383d2e8f.png",
+            "heading": "Eczema & Mental Health",
+            "url": "https://eczemaclothing.com/blogs/itchy-skin-matters"
+          }
+        },
+        "image_with_text_V3gw6J": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/6_a9f7f140-06cb-4c50-931b-2a6af811f58e.png",
+            "heading": "Eczema in Kids & Babies",
+            "url": "https://eczemaclothing.com/blogs/eczema-in-kids-babies-eczema-clothing-blog"
+          }
+        },
+        "image_with_text_dPFkz9": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/3_f493503e-029d-4889-838f-8d945bd8d942.png",
+            "heading": "Lifestyle Solutions for Eczema",
+            "url": "shopify://blogs/lifestyle-solutions-for-eczema"
+          }
+        },
+        "image_with_text_hPtJzb": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/2_e9933577-0864-457e-91f3-6fef915cdf08.png",
+            "heading": "Skin Conditions & Treatments",
+            "url": "shopify://blogs/severe-skin-conditions-and-treatments"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_t9HQnE",
+        "image_with_text_jjnmAP",
+        "image_with_text_GnTtFR",
+        "image_with_text_V3gw6J",
+        "image_with_text_dPFkz9",
+        "image_with_text_hPtJzb"
+      ],
+      "name": "EQ Related Specific Blog",
+      "settings": {
+        "heading": "More from the Comfort Hub"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "eq_you_may_also_fk4yhi",
+    "eq_related_articles_ik9bG3",
+    "eq_related_specific_blog_F8ihDA"
+  ]
+}

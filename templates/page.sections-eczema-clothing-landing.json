@@ -1,0 +1,171 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page-sections-eczema-clothing-landing-template",
+      "blocks": {
+        "full_width_image_jXfDc8": {
+          "type": "full-width-image",
+          "settings": {
+            "image": "shopify://shop_images/1860_-_EC_Landing_Page_Update_Banner_d2788a87-e285-477e-a8ce-92717a92fce8.jpg",
+            "color_overlay_background": "#ffffff",
+            "color_overlay_text": "#333333",
+            "overlay_title": "",
+            "overlay_text": "",
+            "overlay_url_text": "",
+            "overlay_url": "",
+            "overlay_url_style": "button_1",
+            "overlay_position_x": 50,
+            "overlay_position_y": 70
+          }
+        },
+        "richtext_RNPiJM": {
+          "type": "richtext",
+          "settings": {
+            "title": "Living with Eczema? Did you know clothing could be part of your solution?",
+            "text": "<p>You are probably already using specialist creams to help manage eczema and itchy skin. But did you know that the right clothing can also help?</p><p>Eczema Clothing is run by people who live with eczema and we know that broken skin and broken nights go hand in hand. It’s exhausting, on every level, we've been there!</p><p>Over the last 40 years we’ve made it our mission to help adults and kids with itchy skin manage the prickly business of skin that just won’t quit. </p><p>The right clothing makes all the difference to itchy skin. <strong>98%</strong> of <a href=\"/blogs/itchy-skin-matters/the-results-are-in-a-whopping-98-of-you-say-clothing-helps-manage-eczema\" target=\"_blank\" title=\"THE RESULTS ARE IN - A MASSIVE 98% OF YOU SAY CLOTHING HELPS MANAGE ECZEMA!\">people we surveyed</a> said the right clothing helps manage their eczema.</p><p></p><p></p><p></p>",
+            "richtext_background_colour": "#ffffff",
+            "richtext_text_colour": "#0b1e4c",
+            "align": "left"
+          }
+        },
+        "custom_html_Ccx6qG": {
+          "type": "custom-html",
+          "settings": {
+            "custom_html": "<div class=\"reading-width text-center\">                        <div class=\"rich-text-section__btn-row\">                            <a class=\"btn btn--large btn--primary\" href=\"/collections/all\">Get Your Discount Code &gt; </a>                        </div>\n                   </div>"
+          }
+        },
+        "image_with_text_mmrG8t": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/itch-less-sleep-better.png",
+            "section_background_colour": "#f5f5f5",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Why our Cotton Comfort range is so good?",
+            "text": "<p>A great product doesn’t happen by accident, it happens by design. And by saying no.</p><p>No to scratchy labels, no to irritating  seams, no to tight collars and cuffs, no to ties, Velcro, poppers or zips, no to chemicals and unethical production.</p><p>But a resounding YES! to certified organic cotton. Light enough to float over irritated skin yet strong enough to protect it, our clothing feels and looks good, even through those deep-clean hot washes.</p><p>Cotton. Simple, organic comfort. To help you look good, sleep better and, well, yes – feel human again.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "collection_VYGLQk": {
+          "type": "collection",
+          "settings": {
+            "title": "Itch Less Sleep Better - Adults",
+            "link_text": "",
+            "collection": "itch-less-sleep-better-adults",
+            "show_vendor": false,
+            "enable_carousel": false,
+            "grid": 4,
+            "row_count": 1
+          }
+        },
+        "collection_3nnBqE": {
+          "type": "collection",
+          "settings": {
+            "title": "Itch Less Sleep Better - Kids",
+            "link_text": "",
+            "collection": "itch-less-sleep-better-kids",
+            "show_vendor": false,
+            "enable_carousel": false,
+            "grid": 4,
+            "row_count": 1
+          }
+        },
+        "custom_html_f4TLAL": {
+          "type": "custom-html",
+          "settings": {
+            "custom_html": "<div id=\"shopify-section-1653665307c6d9fd45\" class=\"shopify-section section-collection-list\">\n            <section class=\"relative large-row container\" data-section-id=\"1653665307c6d9fd45\" data-section-type=\"collection-list\">\n                <div class=\"page-width\">\n\n                    <div class=\"grid-flex\">\n\n                        <div class=\"product-block grid-flex__item one-half small-down--one-whole\">\n                            <div class=\"hover-images global-border-radius\">\n                                <a class=\"product-block__image image-one\">\n                                    <div class=\"rimage-outer-wrapper\" style=\"max-width: 1000px; max-height: 1000px\">\n                                        <div class=\"rimage-wrapper lazyload--placeholder\" style=\"padding-top:100.0%\">\n\n                                            <img class=\"rimage__image lazyload fade-in \" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'/%3E\" data-src=\"https://cdn.shopify.com/s/files/1/0376/7258/3227/files/closed-hand-infographic.jpg?v=1693558609\" data-widths=\"[180, 220, 300, 360, 460, 540, 720, 900, 1080, 1296, 1512, 1728, 2048]\" data-aspectratio=\"1.0\" data-sizes=\"auto\" alt=\"Closed hand Eczema Clothing features\">\n\n                                            <noscript>\n\n                                                <img src=\"https://cdn.shopify.com/s/files/1/0376/7258/3227/files/closed-hand-infographic.jpg?v=1693558609\" alt=\"Closed hand Eczema Clothing features\" class=\"rimage__image\">\n                                            </noscript>\n                                        </div>\n                                    </div>\n\n                                </a>\n                            </div>\n                           \n                        </div>\n\n                        <div class=\"product-block grid-flex__item one-half small-down--one-whole\">\n                            <div class=\"hover-images global-border-radius\">\n                                <a class=\"product-block__image image-one\">\n                                    <div class=\"rimage-outer-wrapper\" style=\"max-width: 2500px; max-height: 2500px\">\n                                        <div class=\"rimage-wrapper lazyload--placeholder\" style=\"padding-top:100.0%\">\n\n                                            <img class=\"rimage__image lazyload fade-in \" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'/%3E\" data-src=\"https://cdn.shopify.com/s/files/1/0376/7258/3227/files/full-length-infographic.jpg?v=1693558609\" data-widths=\"[180, 220, 300, 360, 460, 540, 720, 900, 1080, 1296, 1512, 1728, 2048]\" data-aspectratio=\"1.0\" data-sizes=\"auto\" alt=\"Eczema Clothing features\">\n\n                                            <noscript>\n\n                                                <img src=\"https://cdn.shopify.com/s/files/1/0376/7258/3227/files/full-length-infographic.jpg?v=1693558609\" alt=\"Eczema Clothing features\" class=\"rimage__image\">\n                                            </noscript>\n                                        </div>\n                                    </div>\n\n                                </a>\n                            </div>\n                            \n                        </div>\n\n                        \n                            \n                        </div>\n\n                    </div>\n                </section>\n</div>"
+          }
+        },
+        "image_with_text_d7WRTU": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/best-fabric-icons_7c15deed-603a-416a-bb4b-35c14dfab7e5.jpg",
+            "section_background_colour": "#f5f5f5",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Best Fabric – 100% Organic Cotton",
+            "text": "<p>Fabric for itchy skin needs to be natural - with no manmade synthetics like elastane or polyester. It needs to be free of irritating chemicals and washable at 60 degrees to properly remove creams, dead skin and allergens like dust mites. Organic Cotton fits the bill perfectly! This breathable sustainable fabric is light enough to float over burning skin yet strong enough to protect it. It looks good and lasts well.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_hw9e9n": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/great-design-icons_862fefb1-0ff0-4194-ba9d-da9c2aad7c82.jpg",
+            "section_background_colour": "#f5f5f5",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Great Design",
+            "text": "<p>Clothes for itchy skin need to fit well, reduce irritation and protect from scratching and allergens. Our pioneering range of eczema clothing has been thoughtfully designed by people who have personal experience of eczema.<br/>So that means flat seams, integral mittens, labels on the outside, cotton covered elastic and close fitting cuffs.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "custom_html_VVwMBN": {
+          "type": "custom-html",
+          "settings": {
+            "custom_html": "<h3 style=\"text-align:center;\">Join 98% of people who say the right clothing<br>helps manage their eczema.</h3>\n <div id=\"shopify-section-1653665307c6d9fd45\" class=\"shopify-section section-collection-list\">\n            <section class=\"relative large-row container\" data-section-id=\"1653665307c6d9fd45\" data-section-type=\"collection-list\">\n                <div class=\"page-width\">\n\n                    <div class=\"grid-flex\">\n\n                        <div class=\"product-block grid-flex__item one-third small-down--one-whole\">\n                            <div class=\"hover-images global-border-radius\">\n                                <a class=\"product-block__image image-one\">\n                                    <div class=\"rimage-outer-wrapper\" style=\"max-width: 1000px; max-height: 1000px\">\n                                        <div class=\"rimage-wrapper lazyload--placeholder\" style=\"padding-top:100.0%\">\n\n                                            <img class=\"rimage__image lazyload fade-in \" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'/%3E\" data-src=\"https://cdn.shopify.com/s/files/1/0376/7258/3227/files/eczema-clothing-review-1.jpg?v=1693482628\" data-widths=\"[180, 220, 300, 360, 460, 540, 720, 900, 1080, 1296, 1512, 1728, 2048]\" data-aspectratio=\"1.0\" data-sizes=\"auto\" alt=\"Eczema Clothing Review\">\n\n                                            <noscript>\n\n                                                <img src=\"https://cdn.shopify.com/s/files/1/0376/7258/3227/files/eczema-clothing-review-1.jpg?v=1693482628\" alt=\"Eczema Clothing Review\" class=\"rimage__image\">\n                                            </noscript>\n                                        </div>\n                                    </div>\n\n                                </a>\n                            </div>\n                           \n                        </div>\n\n                        <div class=\"product-block grid-flex__item one-third small-down--one-whole\">\n                            <div class=\"hover-images global-border-radius\">\n                                <a class=\"product-block__image image-one\">\n                                    <div class=\"rimage-outer-wrapper\" style=\"max-width: 2500px; max-height: 2500px\">\n                                        <div class=\"rimage-wrapper lazyload--placeholder\" style=\"padding-top:100.0%\">\n\n                                            <img class=\"rimage__image lazyload fade-in \" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'/%3E\" data-src=\"https://cdn.shopify.com/s/files/1/0376/7258/3227/files/eczema-clothing-review-2.jpg?v=1693482628\" data-widths=\"[180, 220, 300, 360, 460, 540, 720, 900, 1080, 1296, 1512, 1728, 2048]\" data-aspectratio=\"1.0\" data-sizes=\"auto\" alt=\"Eczema Clothing review\">\n\n                                            <noscript>\n\n                                                <img src=\"https://cdn.shopify.com/s/files/1/0376/7258/3227/files/eczema-clothing-review-2.jpg?v=1693482628\" alt=\"Eczema Clothing review\" class=\"rimage__image\">\n                                            </noscript>\n                                        </div>\n                                    </div>\n\n                                </a>\n                            </div>\n                            \n                        </div>\n\n                        <div class=\"product-block grid-flex__item one-third small-down--one-whole\">\n                            <div class=\"hover-images global-border-radius\">\n                                <a class=\"product-block__image image-one\">\n                                    <div class=\"rimage-outer-wrapper\" style=\"max-width: 1000px; max-height: 1000px\">\n                                        <div class=\"rimage-wrapper lazyload--placeholder\" style=\"padding-top:100.0%\">\n\n                                            <img class=\"rimage__image lazyload fade-in \" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'/%3E\" data-src=\"https://cdn.shopify.com/s/files/1/0376/7258/3227/files/eczema-clothing-review-3.jpg?v=1693482628\" data-widths=\"[180, 220, 300, 360, 460, 540, 720, 900, 1080, 1296, 1512, 1728, 2048]\" data-aspectratio=\"1.0\" data-sizes=\"auto\" alt=\"Eczema Clothing review\">\n\n                                            <noscript>\n\n                                                <img src=\"https://cdn.shopify.com/s/files/1/0376/7258/3227/files/eczema-clothing-review-3.jpg?v=1693482628\" alt=\"Eczema Clothing review\" class=\"rimage__image\">\n                                            </noscript>\n                                        </div>\n                                    </div>\n\n                                </a>\n                            </div>\n                            \n                        </div>\n\n                    </div>\n                </div>\n            </section>\n\n        </div>"
+          }
+        },
+        "custom_html_npa3Yh": {
+          "type": "custom-html",
+          "settings": {
+            "custom_html": "<div class=\"reading-width text-center\">                        <div class=\"rich-text-section__btn-row\">                            <a class=\"btn btn--small btn--primary\" href=\"/collections/all\">Shop Cotton Comfort</a>                        </div>\n                   </div>"
+          }
+        },
+        "image_with_text_ikYQjH": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/Copy_of_Copy_of_Laundry_Socials_2.png",
+            "section_background_colour": "#f5f5f5",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Itchy Skin Matters",
+            "text": "<p>We’re a hub of support and information for people with sensitive skin. Through our blog ’Itchy Skin Matters’ we aim to raise the voices of those who are often overlooked within the eczema community. You’ll also find our personal insights, top tips and expert advice on our website.  </p>",
+            "url_text": "Blog",
+            "url": "shopify://blogs/itchy-skin-matters/could-your-laundry-habits-make-your-eczema-worse",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "full_width_image_jXfDc8",
+        "richtext_RNPiJM",
+        "custom_html_Ccx6qG",
+        "image_with_text_mmrG8t",
+        "collection_VYGLQk",
+        "collection_3nnBqE",
+        "custom_html_f4TLAL",
+        "image_with_text_d7WRTU",
+        "image_with_text_hw9e9n",
+        "custom_html_VVwMBN",
+        "custom_html_npa3Yh",
+        "image_with_text_ikYQjH"
+      ],
+      "settings": {
+        "show_title": false
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

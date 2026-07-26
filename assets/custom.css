@@ -1,0 +1,17 @@
+.ListContainerWrapper li{
+    list-style: disc;
+}
+
+.wysiwyg ul li{
+    list-style: disc;
+}
+
+.eq-article .wysiwyg a{
+    text-decoration: underline;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.eq-article .wysiwyg a:hover{
+    border-bottom: none;
+    opacity: 0.5;
+}

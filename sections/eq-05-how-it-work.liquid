@@ -1,0 +1,113 @@
+{{ 'eq-how-it-works.css' | asset_url | stylesheet_tag }}
+<style>
+    .logo-shape {
+        width: 200px;
+        height: 164px;
+        background-image: url("");
+    }
+</style>
+<section class="how-it-works">
+    {% if section.settings.top_shape_image != blank %}
+    <div class="how-it-works__top-shape">
+        <img src="{{ section.settings.top_shape_image | img_url: 'master' }}" alt="Top Shaap" />
+    </div>
+    {% endif %}
+    {% if section.settings.bottom_shape_image != blank %}
+    <div class="how-it-works__bottom-shape">
+        <img src="{{ section.settings.bottom_shape_image | img_url: 'master' }}" alt="Bottom Shaap" />
+    </div>
+    {% endif %}
+    <div class="cus-container">
+        <div class="how-it-works__title {% if template contains 'product' %}how-it-works__title--pdp{% endif %}">
+            <h3>{{ section.settings.preheading }}</h3>
+            <h2>{{ section.settings.sec_heading }}</h2>
+        </div>
+        <div class="how-it-works__content">
+            {% for block in section.blocks %}
+            {% if block.settings.image != blank %}
+            <div class="how-it-works__box">
+                <div class="how-it-works__box-image">
+                    {% if block.settings.image != blank %}
+                    <figure>
+                       <img src="{{ block.settings.image | img_url: 'master' }}" alt="{{ block.settings.heading | handle }}" />
+                    </figure>
+                    {% endif %}
+                    <span class="number-count"></span>
+                </div>
+                <div class="how-it-works__box-content">
+                    <h4>{{ block.settings.heading }}</h4>
+                    {{ block.settings.text }}
+                </div>                
+            </div>
+            {% endif %}
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% if template != 'index' %}
+<style>
+    .how-it-works{
+        background-color: #f5e7da;
+    }
+</style>
+{% endif %}
+{% schema %}
+{
+   "name":"EQ 05 How It Work",
+   "settings":[
+      {
+        "type": "textarea",
+        "id": "sec_heading",
+        "label": "Heading",
+        "default": "Here’s How It Works In 3 Simple Steps"
+      },
+      {
+        "type": "textarea",
+        "id": "preheading",
+        "label": "Preheading",
+        "default": "How it works"
+      },
+      {
+        "type": "image_picker",
+        "id": "top_shape_image",
+        "label": "Top Shape Image"
+      },
+      {
+        "type": "image_picker",
+        "id": "bottom_shape_image",
+        "label": "Bottom Shape Image"
+      }
+   ],
+   "blocks":[
+      {
+         "type":"step",
+         "name":"Step",
+         "settings":[
+            {
+               "type":"image_picker",
+               "id":"image",
+               "label":"Image"
+            },
+            {
+                "type":"textarea",
+                "id":"heading",
+                "label":"Heading"
+             },
+             {
+                "type":"richtext",
+                "id":"text",
+                "label":"Text"
+             }
+         ]
+      }
+   ],
+   "presets":[
+      {
+         "name":"EQ 05 How It Work",
+         "settings":{
+            
+         }
+      }
+   ]
+}
+{% endschema %}

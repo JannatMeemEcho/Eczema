@@ -1,0 +1,670 @@
+<div class="f-cart-drawer ">
+  <div class="f-cart-drawer-box">
+    {% comment %} Header section {% endcomment %}
+    <header class="f-cart-drawer-header">
+      <h2>Your Cart</h2>
+
+      <div class="f-cart-drawer-header-right">
+        <!-- <span class="f-cart-drawer-header-right-items">{{ cart.item_count }} items</span> -->
+
+        <button id="close--icon" class="f-cart-drawer-header-right-close" type="button">
+          {% render 'icon-close' %}
+        </button>
+      </div>
+    </header>
+    <div class="cart-drawer---main">
+    {% assign fl-collection = blank %}
+      {% form 'cart', cart, class: 'cart-drawer-form' %}
+        {% if cart.item_count == 0 %}
+          <p class="f-cart-drawer-empty">Your cart is empty</p>
+        {% else %}
+          <div class="f-cart-drawer-items">
+            {% assign collectedCollectionNames = "" %}
+            {% for item in cart.items %}
+              <div class="f-cart-drawer-item" data-line-item-key="{{ item.key }}">
+                <div class="f-cart-drawer-item-image">
+                  <img src="{{ item.image | img_url: '200x' }}" alt="{{ item.title }}" loading="lazy">
+                </div>
+                <div class="f-cart-drawer-item-main">
+                  <div class="f-cart-drawer-item-main-flex">
+                    <div class="f-cart-drawer-item-main-flex-left">
+                      <h3>
+                        <a href="{{ item.url }}">{{ item.product.title }}</a>
+                      </h3>
+                      <span>{{ item.variant.title }}</span>
+                      <div class="f-cart-drawer-quantity-selector">
+                        <button class="f-cart-drawer-quantity-selector-minus" type="button">
+                          {% render 'icon-mins' %}
+                        </button>
+                        <input type="text" readonly value="{{ item.quantity }}">
+                        <button class="f-cart-drawer-quantity-selector-plus" type="button">
+                          {% render 'icon-plus' %}
+                        </button>
+                      </div>
+                    </div>
+                    <div class="f-cart-drawer-item-main-flex-right">
+                      <button class="f-remove-item">Remove</button>
+                      <span>
+                        {{ item.quantity }} X {{ item.price | money }}
+                        {% comment %}{{ item.final_line_price | money }}{% endcomment %}
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            
+             
+          {% for collection in item.product.collections %}
+                {% assign collectedCollectionNames = collectedCollectionNames | append: collection.handle | append: ',' %}
+              {% endfor %}
+            {% endfor %}
+          </div>
+
+          <footer class="f-cart-drawer-footer">
+            {% if cart.total_discounts > 0 %}
+              <div class="f-cart-drawer-footer-row">
+                <h3>Discounts</h3>
+                <span>{{ cart.total_discounts | money }}</span>
+              </div>
+            {% endif %}
+            {% if cart.item_count > 0 %}
+              <div class="f-cart-drawer-footer-row">
+                <h3>Items</h3>
+                <span class="f-cart-drawer-header-right-items">{{ cart.item_count }} </span>
+              </div>
+            {% endif %}
+            <div class="f-cart-drawer-footer-row">
+              <h3>Subtotal</h3>
+              <span>{{ cart.total_price | money }}</span>
+            </div>
+            <button type="submit" name="checkout" class="f-cart-drawer-button">Checkout</button>
+          </footer>
+        {% endif %}
+      {% endform %}
+      <!-- Upsale Collection -->
+       
+      <div class="f-upsale-row">
+        <p class="up-title">{{ settings['upsale-title'] }}</p>
+        {% assign limt = settings.noofproduct %}
+        {% assign cartItemId = cart.items | map: 'product_id' | uniq | join: ', ' %}
+        {% if collectedCollectionNames contains "women" %}
+              {% for product in settings['upsale_collection_women'] limit:limt %}
+                {% unless cartItemId contains product.id %}
+                  <div class="f-upsale-main">
+                    <div class="f-upsale-image">
+                      <a href="{{ product.url }}"><img src="{{ product.featured_image | img_url: '200x' }}" alt="{{ product.title }}" loading="lazy"></a>
+                    </div>
+                    <div class="f-upsale-title">
+                      <a href="{{ product.url }}">{{ product.title | truncate: 30 }}</a>
+                      <div class="price-section">
+                        {% if product.compare_at_price != blank -%}
+                          <span class="discount-price">{{ product.compare_at_price | money }}</span>
+                        {%- endif %}
+                        <span class="actual-price">{{ product.price | money }}</span>
+                      </div>
+                    </div>
+                    <div class="f-upsale-btn">
+                      <button
+                        class="add f-upsale-add"
+                        type="submit"
+                        name="add"
+                        data-variant-id="{{ product.first_available_variant.id }}"
+                      >
+                        ADD
+                      </button>
+                    </div>
+                  </div>
+                {% endunless %}
+              {% endfor %}
+            {% elsif collectedCollectionNames contains "men" %}
+              {% for product in settings['upsale_collection_men'] limit:limt %}
+                {% unless cartItemId contains product.id %}
+                  <div class="f-upsale-main">
+                    <div class="f-upsale-image">
+                      <a href="{{ product.url }}"><img src="{{ product.featured_image | img_url: '200x' }}" alt="{{ product.title }}" loading="lazy"></a>
+                    </div>
+                    <div class="f-upsale-title">
+                      <a href="{{ product.url }}">{{ product.title | truncate: 30 }}</a>
+                      <div class="price-section">
+                        {% if product.compare_at_price != blank -%}
+                          <span class="discount-price">{{ product.compare_at_price | money }}</span>
+                        {%- endif %}
+                        <span class="actual-price">{{ product.price | money }}</span>
+                      </div>
+                    </div>
+                    <div class="f-upsale-btn">
+                      <button
+                        class="add f-upsale-add"
+                        type="submit"
+                        name="add"
+                        data-variant-id="{{ product.first_available_variant.id }}"
+                      >
+                        ADD
+                      </button>
+                    </div>
+                  </div>
+                {% endunless %}
+              {% endfor %}
+              {% elsif collectedCollectionNames contains "bedding" %}
+                   {% for product in settings['upsale_collection_household'] limit:limt %}
+                {% unless cartItemId contains product.id %}
+                  <div class="f-upsale-main">
+                    <div class="f-upsale-image">
+                      <a href="{{ product.url }}"><img src="{{ product.featured_image | img_url: '200x' }}" alt="{{ product.title }}" loading="lazy"></a>
+                    </div>
+                    <div class="f-upsale-title">
+                      <a href="{{ product.url }}">{{ product.title | truncate: 30 }}</a>
+                      <div class="price-section">
+                        {% if product.compare_at_price != blank -%}
+                          <span class="discount-price">{{ product.compare_at_price | money }}</span>
+                        {%- endif %}
+                        <span class="actual-price">{{ product.price | money }}</span>
+                      </div>
+                    </div>
+                    <div class="f-upsale-btn">
+                      <button
+                        class="add f-upsale-add"
+                        type="submit"
+                        name="add"
+                        data-variant-id="{{ product.first_available_variant.id }}"
+                      >
+                        ADD
+                      </button>
+                    </div>
+                  </div>
+                {% endunless %}
+              {% endfor %}
+            {% elsif collectedCollectionNames contains "kids" %}
+               {% for product in settings['upsale_collection_kids'] limit:limt %}
+                {% unless cartItemId contains product.id %}
+                  <div class="f-upsale-main">
+                    <div class="f-upsale-image">
+                      <a href="{{ product.url }}"><img src="{{ product.featured_image | img_url: '200x' }}" alt="{{ product.title }}" loading="lazy"></a>
+                    </div>
+                    <div class="f-upsale-title">
+                      <a href="{{ product.url }}">{{ product.title | truncate: 30 }}</a>
+                      <div class="price-section">
+                        {% if product.compare_at_price != blank -%}
+                          <span class="discount-price">{{ product.compare_at_price | money }}</span>
+                        {%- endif %}
+                        <span class="actual-price">{{ product.price | money }}</span>
+                      </div>
+                    </div>
+                    <div class="f-upsale-btn">
+                      <button
+                        class="add f-upsale-add"
+                        type="submit"
+                        name="add"
+                        data-variant-id="{{ product.first_available_variant.id }}"
+                      >
+                        ADD
+                      </button>
+                    </div>
+                  </div>
+                {% endunless %}
+              {% endfor %}
+          {% elsif collectedCollectionNames contains "home-health" %}
+                {% for product in settings['upsale_collection_skincare'] limit:limt %}
+                {% unless cartItemId contains product.id %}
+                  <div class="f-upsale-main">
+                    <div class="f-upsale-image">
+                      <a href="{{ product.url }}"><img src="{{ product.featured_image | img_url: '200x' }}" alt="{{ product.title }}" loading="lazy"></a>
+                    </div>
+                    <div class="f-upsale-title">
+                      <a href="{{ product.url }}">{{ product.title | truncate: 30 }}</a>
+                      <div class="price-section">
+                        {% if product.compare_at_price != blank -%}
+                          <span class="discount-price">{{ product.compare_at_price | money }}</span>
+                        {%- endif %}
+                        <span class="actual-price">{{ product.price | money }}</span>
+                      </div>
+                    </div>
+                    <div class="f-upsale-btn">
+                      <button
+                        class="add f-upsale-add"
+                        type="submit"
+                        name="add"
+                        data-variant-id="{{ product.first_available_variant.id }}"
+                      >
+                        ADD
+                      </button>
+                    </div>
+                  </div>
+                {% endunless %}
+              {% endfor %}
+         {% else %} 
+          {% for product in settings['upsale_collection_default'] limit:limt %}
+                {% unless cartItemId contains product.id %}
+                  <div class="f-upsale-main">
+                    <div class="f-upsale-image">
+                        <a href="{{ product.url }}"><img src="{{ product.featured_image | img_url: '200x' }}" alt="{{ product.title }}" loading="lazy"></a>
+                    </div>
+                    <div class="f-upsale-title">
+                      <a href="{{ product.url }}">{{ product.title | truncate: 30 }}</a>
+                      <div class="price-section">
+                        {% if product.compare_at_price != blank -%}
+                          <span class="discount-price">{{ product.compare_at_price | money }}</span>
+                        {%- endif %}
+                        <span class="actual-price">{{ product.price | money }}</span>
+                      </div>
+                    </div>
+                    <div class="f-upsale-btn">
+                      <button
+                        class="add f-upsale-add"
+                        type="submit"
+                        name="add"
+                        data-variant-id="{{ product.first_available_variant.id }}"
+                      >
+                        ADD
+                      </button>
+                    </div>
+                  </div>
+                {% endunless %}
+              {% endfor %}
+        {% endif %}
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Cart drawer"
+}
+{% endschema %}
+
+<style>
+
+    .f-cart-drawer {
+    position: fixed;
+    top: 0;
+    left: -9999px;
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 99999;
+    display: flex;
+    flex-direction: column;
+    /* padding: 24px; */
+    transition: left 0s 0.2s, opacity 0.2s;
+  }
+  .f-cart-drawer-box::-webkit-scrollbar {
+      display: none;
+  }
+   .f-cart-drawer-box{
+     -ms-overflow-style: none;
+    scrollbar-width: none;
+    }
+
+  .f-cart-drawer--active {
+    left: 0;
+    opacity: 1;
+    transition: left 0s, opacity 0.2s;
+  }
+
+  .f-cart-drawer-box {
+    width: 480px;
+    background: #fff;
+    /* border-radius: 12px; */
+    flex: 1;
+    margin-left: auto;
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+    transition: 0.2s opacity, 0.2s transform;
+    opacity: 0;
+    transform: translateX(40px);
+  }
+
+  .f-cart-drawer--active .f-cart-drawer-box {
+    transform: none;
+    opacity: 1;
+  }
+
+  .f-cart-drawer-header {
+    display: flex;
+    align-items: center;
+    padding: 10px 24px;
+    border-bottom: 1px solid #e7e7e7;
+  }
+
+  .f-cart-drawer-header h2 {
+      flex: 1;
+      color: #000;
+      font-family: Quicksand !important;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 700;
+  }
+  .f-cart-drawer-item-main-flex-right {
+      display: flex;
+      justify-content: space-between;
+  }
+  .f-cart-drawer-header-right {
+    color: #a1a1a1;
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .f-cart-drawer-header-right-items {
+    display: block;
+    font-weight: 500;
+  }
+
+   .f-cart-drawer-header-right-close {
+      width: auto;
+     min-width: auto;
+     color: #000;
+     cursor: pointer;
+    background: transparent;
+     box-shadow: none;
+      padding: 6px 5px 0px 17px;
+  }
+   .f-cart-drawer-header-right-close svg{
+         height: 16px;
+      width: 16px;
+   }
+
+  .f-cart-drawer-header-right-close:hover {
+    color: #000;
+    background: transparent;
+      box-shadow: none;
+  }
+
+  .f-cart-drawer-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .f-cart-drawer-items{
+     padding: 24px;
+  }
+
+  .f-cart-drawer-item {
+    display: flex;
+      align-items: center;
+      border-radius: 12px;
+      background: white;
+      overflow: hidden;
+      margin-bottom: 20px;
+  }
+
+  .f-cart-drawer-item + .f-cart-drawer-item {
+    margin-top: 10px;
+  }
+
+  .f-cart-drawer-item-image {
+    width: 120px;
+    line-height: 0px !important;
+  }
+
+  .f-cart-drawer-item-image img {
+    /* width: 120px; */
+    /* height: 155px; */
+    width: 85px;
+    object-fit: cover;
+  }
+
+  .f-cart-drawer-item-main {
+    flex: 1;
+    padding: 0 24px;
+  }
+
+  .f-cart-drawer-item-main-flex {
+  /*   display: flex; */
+  /*   align-items: center; */
+  /*   gap: 20px; */
+  }
+  button.f-cart-drawer-button:hover {
+      cursor: pointer;
+  }
+  .f-cart-drawer-item-main-flex-left {
+    flex: 1;
+  }
+
+  .f-cart-drawer-item-main-flex-left h3 {
+      font-family: Quicksand !important;
+      color: #000;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 700;
+  }
+
+  .f-cart-drawer-item-main-flex-left h3 a {
+    color: #212529;
+  }
+
+  .f-cart-drawer-item-main-flex-left span {
+      margin-top: 4px;
+      display: block;
+      color: #000;
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 400;
+  }
+
+  .f-cart-drawer-item-main-flex-right span {
+      color: #212529;
+      font-family: Quicksand;
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 500;
+  }
+
+  .f-cart-drawer-quantity-selector {
+    display: inline-flex;
+  /*   border: 1px solid #e7e7e7; */
+    border-radius: 4px;
+    margin-top: 10px;
+  }
+  .f-cart-drawer-quantity-selector input:focus-visible {
+      outline: none;
+      box-shadow: none;
+  }
+  .f-cart-drawer-quantity-selector button {
+    width: 28px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    user-select: none;
+    background: transparent;
+        border: none;
+    border-bottom: 1px solid #e7e7e7 !important;
+    min-width: auto;
+      padding: 0;
+    margin: 0px;
+      color: #0b1e4c;
+    box-shadow: none;
+      border-radius: 0px !important;
+  }
+
+  .f-cart-drawer-quantity-selector input {
+      width: 40%;
+      font-size: 13px;
+      text-align: center;
+      background-color: transparent;
+      border: none;
+        padding: 0;
+    border-bottom: 1px solid #e7e7e7;
+    border-radius: 0px;
+      margin: 0;
+      /* line-height: 24px; */
+      /* border-left: 1px solid #e7e7e7; */
+      /* border-right: 1px solid #e7e7e7; */
+  }
+
+  .f-cart-drawer-footer {
+    padding: 24px;
+    margin-top: auto;
+    border-top: 1px solid #e7e7e7;
+  }
+
+  .f-cart-drawer-footer-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+
+  .f-cart-drawer-footer-row:last-of-type {
+    margin-bottom: 16px;
+  }
+
+  .f-cart-drawer-footer-row h3 {
+      color: #000;
+      font-family: Quicksand !important;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 700;
+  }
+
+  .f-cart-drawer-footer-row span {
+      color: #000;
+      font-family: Quicksand;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 700;
+  }
+
+  .f-cart-drawer-button {
+    display: block;
+    width: 100%;
+    font-weight: 600;
+    background-color: #0B1E4D !important;
+    color: #fff;
+    line-height: 46px;
+    font-size: 16px;
+    padding: 5px 0px !important;
+    border-radius: 6px;
+  }
+    .f-cart-drawer-button:hover {
+    background-color: #f2efdc !important;
+  }
+
+  .f-cart-drawer-empty {
+      margin-top: 40px;
+      color: #212529;
+      text-align: center;
+      font-weight: 700;
+  }
+  .f-cart-drawer-item-main-flex-left a {
+      text-decoration: none;
+  }
+    .f-cart-drawer-item-main-flex-left a:hover {
+      text-decoration: underline;
+  }
+    .f-remove-item:hover {
+      cursor: pointer;
+      text-decoration: underline;
+       box-shadow: none !important;
+  }
+    .f-remove-item {
+      background: transparent !important;
+      border: none !important;
+      box-shadow: none;
+      color:#0b1e4c !important;
+      padding: 0;
+      text-align: left;
+      font-size:14px;
+  }
+    .f-cart-drawer-quantity-selector svg{
+      height: 10px;
+      width: 10px;
+    }
+
+
+  /*  upsale collection  */
+   .f-upsale-main {
+      display: flex;
+      /* align-items: center; */
+      padding: 20px 0px;
+      border-top: 1px solid rgba(46, 46, 46, 0.10);
+      border-bottom: 1px solid rgba(46, 46, 46, 0.10);
+      margin-bottom: 24px;
+      justify-content: space-between;
+  }
+    .f-upsale-image img {
+      width: 75px;
+      height: 63px;
+  }
+    .f-upsale-row {
+      padding: 0px 24px 24px 24px;
+  }
+    .add.f-upsale-add {
+      min-width: auto;
+      padding: 12px 24px 12px 24px;
+      font-size: 12px;
+      font-weight: 600;
+      width: 102px;
+      margin-top:10px;
+  }
+    .f-upsale-title a {
+      text-decoration: none;
+      color: #000;
+      font-family: Quicksand;
+      font-size: 14px;
+      font-weight: 400;
+  }
+   span.discount-price {
+      text-decoration: line-through;
+      margin-right: 11px;
+      color: #EF4444;
+      font-family: Quicksand;
+      font-size: 12px;
+      font-weight: 500;
+  }
+    span.actual-price {
+      font-weight: 500;
+      font-size: 12px;
+      color: #000;
+      font-family: Quicksand;
+  }
+    .up-title{
+      color: #000;
+      text-align: center;
+      font-family: Quicksand;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+          margin: 0px 0px 24px 0px;
+    }
+
+    .cart-drawer---main {
+      overflow-y: scroll;
+  }
+    .cart-drawer---main::-webkit-scrollbar {
+    display: none;
+  }
+
+
+  .cart-drawer---main {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+  @media(max-width:374px){
+    .f-upsale-row {
+      padding: 12px;
+  }
+    .add.f-upsale-add {
+      width: auto;
+  }
+    .f-cart-drawer-button {
+      line-height: 22px;
+  }
+  }
+    @media(max-width:600px){
+      .f-cart-drawer-box {
+      width: 100%;
+      }
+      .f-upsale-main {
+      gap: 10px;
+  }
+    }
+</style>

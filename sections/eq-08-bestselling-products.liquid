@@ -1,0 +1,131 @@
+{{ 'eq-our-bestselling-products.css' | asset_url | stylesheet_tag }}
+<section class="our-bestselling-products">
+    <div class="cus-container">
+        <div class="our-bestselling-products__title">
+            <h2>{{ section.settings.heading }}</h2>
+            {{ section.settings.text }}
+        </div>
+        <div class="our-bestselling-products__content js-our-bestselling-products-home">
+            {% for product in collections[section.settings.collection].products %}
+            <div class="slide">
+                <div class="our-bestselling-products__box">
+                    <a href="{{product.url}}" class="our-bestselling-products__box-img">
+                        <img src="{{ product.featured_image | img_url: 'master' }}" alt="Our Bestselling Products" />
+                    </a>
+                    <div class="our-bestselling-products__box-content">
+                        <div class="review">
+                            <div
+                            id="reviews-div-c"
+                            class="ruk_rating_snippet"
+                            data-sku="{{product.variants | map: 'sku' | join: ';'}};{{product.variants | map: 'id' | join: ';'}};{{product.handle}};"
+                        ></div>
+                        </div>
+                       
+                      
+                        <a href="{{product.url}}" class="our-bestselling-products__text-title">{{ product.title }}</a>
+                        <select name="id" class="js_product_var_change actual-variants" style="display:none;">
+                            {% for variant in product.variants %}
+                              {% assign discount = variant.compare_at_price | minus: variant.price | times: 100.0 | divided_by: variant.compare_at_price | money_without_currency | replace: "0," %}
+                                <option
+                                data-qty-service="{{variant.inventory_policy}}"
+                                 data-var-url="{{ variant.url  }}"
+                                data-qty="{% if variant.inventory_policy == 'continue' %}3 {% elsif variant.inventory_quantity < 3 and variant.inventory_quantity > 0 and variant.inventory_policy == 'deny' %}{{variant.inventory_quantity}} {% elsif variant.inventory_quantity == 0 and variant.inventory_policy == 'deny' %}3 {% elsif variant.inventory_quantity > 3 and variant.inventory_policy == 'deny' %} 3{% elsif variant.inventory_quantity < 0 and variant.inventory_policy == 'deny' %}3 {% endif %}"
+                                test="{{variant.inventory_management}}"
+                                data-option1="{{variant.option1 | handle}}" 
+                                data-option2="{{variant.option2 | handle}}" 
+                                data-option3="{{variant.option3 | handle}}" 
+                                data-save="{% if  variant.compare_at_price >  variant.price %}{{ variant.compare_at_price | minus: variant.price | money_without_trailing_zeros }}{% endif %}" 
+                                data-available="{{ variant.available }}" 
+                                {% if variant.id == selected_or_first_available_variant.id %}selected{% endif %} value="{{ variant.id }}" 
+                                {% if variant.image != blank %}
+                                data-image="{{ variant.image | img_url: 'master' }}"
+                                {% endif %} 
+                                data-price="{{ variant.price | money_with_currency }}" 
+                                data-compareat-price="{{ variant.compare_at_price | money_with_currency }}" 
+                                data-discount="{{ variant.compare_at_price | minus: variant.price | money }}">{{ variant.title }}
+                              </option>
+                            {% endfor %}
+                        </select>
+                        <div class="our-bestselling-products__price">
+                            {% if product.selected_or_first_available_variant.compare_at_price > product.selected_or_first_available_variant.price %}
+                            <del>{{ product.selected_or_first_available_variant.compare_at_price | money }}</del>
+                            {% endif %}
+                            <span>{{ product.selected_or_first_available_variant.price | money }}</span>
+                            {% if product.selected_or_first_available_variant.compare_at_price > product.selected_or_first_available_variant.price %}
+                            <label>Save {{ product.selected_or_first_available_variant.compare_at_price | minus: product.selected_or_first_available_variant.price | money }}</label>
+                            {% endif %}
+                        </div>
+                        
+                        {% for product_option in product.options_with_values %}
+                        <div class="our-bestselling-products__color-variant">
+                            {% for value in product_option.values %}
+                            {% assign option_name_in_small = product_option.name  %}
+                            {% if option_name_in_small == 'color' or option_name_in_small == 'Colour' %}
+                            {% assign valueImage = value | handle | append: '.png' %}
+                            <div class="our-bestselling-products__color-variant-box">
+                                <input type="radio" data-value="{{value | handle}}" name="{{ option_name_in_small }}" id="{{product.title | handle }}-{{ section.id }}-{{block.id}}-{{ option_name_in_small | handleize }}-{{ value | handleize }}" name="option-{{option_name_in_small}}" {% if product_option.selected_value == value %}checked{% endif %} />
+                                <label for="{{product.title | handle }}-{{ section.id }}-{{block.id}}-{{ option_name_in_small | handleize }}-{{ value | handleize }}" name="option-{{option_name_in_small}}" style="background-image: url({{ valueImage | file_img_url: 'master' }});"></label>
+                            </div>
+                            {% endif %}
+                            {% endfor %}
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+           
+        </div>
+    </div>
+</section>
+
+<script src="https://widget.reviews.co.uk/rating-snippet/dist.js"></script>
+<link rel="stylesheet" href="https://widget.reviews.co.uk/rating-snippet/dist.css"/>
+<script>
+ratingSnippet("ruk_rating_snippet", {
+  store: "eczemaclothing.com",
+  mode: "default",
+  color: "#0E1311",
+  linebreak: false,
+  text: "Reviews",
+  singularText: "Review",
+  lang: "en",
+  usePolaris: true,
+  showEmptyStars: false,
+});
+</script>
+ <script>
+    
+ </script>
+
+
+{% schema %}
+{
+   "name":"EQ Bestselling Products",
+   "settings":[
+      {
+        "type": "textarea",
+        "id": "heading",
+        "label": "Heading"
+      },
+      {
+        "type": "richtext",
+        "id": "text",
+        "label": "Text"
+      },
+      {
+        "type": "collection",
+        "id": "collection",
+        "label": "Collection"
+      }
+   ],
+   "presets":[
+      {
+         "name":"EQ 08 Bestselling Products",
+         "settings":{
+            
+         }
+      }
+   ]
+}
+{% endschema %}

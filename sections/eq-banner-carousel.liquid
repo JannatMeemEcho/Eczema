@@ -1,0 +1,65 @@
+
+{{ 'eq-banner-carousel.css' | asset_url | stylesheet_tag }}
+<section class="eq-banner-carousel">
+   <div class="eq-banner-carousel__wrap js-banner-carousel">
+      {% for block in section.blocks %}
+         {% if block.settings.image != blank %}
+         <div class="slide">
+            <figure>
+               <a href="{% if block.settings.image_url != blank %} {{ block.settings.image_url }} {% else %}javascript:void(0){% endif %}">
+                  <img src="{{ block.settings.image | img_url: 'master' }}" width="" height="" alt="" />
+               </a>
+            </figure>
+         </div>
+         {% endif %}
+      {% endfor %}
+      {% comment %}
+      <div class="slide">
+         <figure>
+            <a href="javascript:void(0)">
+               <img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/files/Web_banner_f5d546ac-6e63-487b-8d32-f2de54e64d05.png?v=1728557214" width="" height="" alt="" />
+            </a>
+         </figure>
+      </div>
+      <div class="slide">
+         <figure>
+            <a href="javascript:void(0)">
+               <img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/files/Master_-_email_square_square_banner_1920_x_900_px.png?v=1724345879" width="" height="" alt="" />
+            </a>
+         </figure>
+      </div>
+      {% endcomment %}
+   </div>
+</section>
+
+{% schema %}
+    {
+       "name":"EQ Banner Carousel",
+       "settings":[
+      
+   ],
+   "blocks":[
+      {
+         "type":"image",
+         "name":"Image",
+         "settings":[
+            {
+               "type":"image_picker",
+               "id":"image", 
+               "label":"Image"
+            },
+            {
+               "type":"url",
+               "id":"image_url",
+               "label":"Image URL"
+            }
+         ]
+      }
+   ],
+       "presets":[
+          {
+             "name":"EQ Banner Carousel"
+          }
+       ] 
+    }
+    {% endschema %}

@@ -1,0 +1,147 @@
+{{ 'eq-hero-banner.css' | asset_url | stylesheet_tag }}
+<style>
+    .eq-hero-banner__list li{
+        background-image: url("{{ 'icon-checked.svg' | file_url }}");
+    }
+</style>
+<section class="eq-hero-banner {% if template contains 'product' %}eq-hero-banner--pdp{% endif %}">
+    <div class="cus-container">
+        <div class="eq-hero-banner__wrap">
+            <div class="eq-hero-banner__left">
+                {% if section.settings.review_line != '' %}
+                <div class="review">
+                    <img src="{{ 'icon-stars.svg' |file_url }}" alt="Icon Star" />
+                    {{ section.settings.review_line }}
+                </div>
+                {% endif %}
+                <h2>{{ section.settings.heading }}</h2>
+                <p>{{ section.settings.subheading }}</p>
+
+                <!-- for product page  -->
+               
+                <ul class="eq-hero-banner__list {% if section.settings.list-style == 'bullet-point' %}eq-list_bullet{% endif %}">
+                    {% for block in section.blocks %}
+                    {% if block.type == 'text' %}
+                    {% if block.settings.text != '' %}
+                    <li>{{ block.settings.text }}</li>
+                    {% endif %}
+                    {% endif %}
+                    {% endfor %}
+                </ul>
+                {% if section.settings.button_text != '' %}
+                <a href="{% if template contains 'product' %} #eq-product-sec {% else %}{{ section.settings.button_link }}{% endif %}" class="button-primary {% if template contains 'product' %} scrollTo {% endif %}">{{ section.settings.button_text }} <img src="{{ 'icon-button-arrow.svg' |file_url }}" alt="Icon Button Arrow" /></a>
+                {% endif %}
+                <!-- for product page  -->
+            </div>
+            <div class="eq-hero-banner__right">
+                <figure>
+                 
+                    {% if section.settings.desk_image != blank %}
+                    <img data-src="{{ section.settings.desk_image | img_url: 'master' }}" class="desc-image lazyload" alt="Banner" />
+                    {% endif %}
+                    {% if section.settings.mob_image != blank %}
+                    <img data-src="{{ section.settings.mob_image | img_url: 'master' }}" class="mobile-image lazyload" alt="Banner" />
+                    {% endif %}
+                  
+                </figure>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% schema %}
+{
+   "name":"EQ Banner V2",
+   "settings":[
+      {
+        "type": "radio",
+        "id": "list-style",
+        "label": "Text List Style",
+        "options": [
+          {
+            "value": "bullet-point",
+            "label": "Bullet Points"
+          },
+          {
+            "value": "tick",
+            "label": "Ticks"
+          }
+        ],
+        "default": "bullet-point"
+      },
+      {
+        "type": "image_picker",
+        "id": "desk_image",
+        "label": "Desktop Image"
+      },
+      {
+        "type": "image_picker",
+        "id": "mob_image",
+        "label": "Mobile Image"
+      },
+      {
+        "type": "richtext",
+        "id": "review_line",
+        "label": "Review Line"
+      },
+      {
+        "type": "textarea",
+        "id": "heading",
+        "label": "Heading",
+        "default": "Are you ready to say goodbye to itchy discomfort?"
+      },
+      {
+        "type": "textarea",
+        "id": "subheading",
+        "label": "Subheading" 
+      },
+      {
+        "type": "text",
+        "id": "button_text",
+        "label": "Button Text",
+        "default": "Shop Now"
+      },
+      {
+        "type": "url",
+        "id": "button_link",
+        "label": "Button Link"
+      }
+   ],
+   "blocks":[
+      {
+         "type":"text",
+         "name":"Text",
+         "settings":[
+           {
+                "type": "richtext",
+                "id": "text",
+                "label": "Text"
+            }
+         ]
+      },
+      {
+        "type":"payment-icon",
+        "name":"Payment Icon",
+        "settings":[
+          {
+            "type": "header",
+            "content": "Display on product page"
+          },
+          {
+               "type": "image_picker",
+               "id": "payment_icon",
+               "label": "Payment Icon"
+           }
+        ]
+     }
+   ],
+   "presets":[
+      {
+         "name":"EQ 12 Banner V2",
+         "settings":{
+            
+         }
+      }
+   ]
+}
+{% endschema %}

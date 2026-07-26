@@ -1,0 +1,99 @@
+{% schema %}
+{
+  "name": "Announcement Bar",
+  "settings": [
+    {
+      "type": "color",
+      "label": "Background Color",
+      "id": "bg_color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "label": "Text Color",
+      "id": "text_color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "label": "Font Size",
+      "id": "font_size",
+      "min": 10,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 14
+    }
+  ],
+  "blocks": [
+    {
+      "type": "announcement",
+      "name": "Announcement",
+      "settings": [
+        {
+          "type": "richtext",
+          "label": "Announcement Text",
+          "id": "announcement_text",
+          "default": "<p>Free Shipping for UK orders over £60.</p>"
+        },
+        {
+          "type": "url",
+          "label": "URL",
+          "id": "announcement_url"
+        }
+      ],
+      "limit": 2
+    }
+  ]
+}
+{% endschema %}
+
+{% if section.blocks.size > 0 %}
+  <div class="announcements-bar">
+    {% for block in section.blocks %}
+      {% if block.settings.announcement_text %}
+      <div class="announcements">
+        {% if block.settings.announcement_url %}<a href="{{ block.settings.announcement_url }}" style="color: {{ section.settings.text_color }}; font-size: {{ section.settings.font_size }}px;">{% endif %}
+          {{ block.settings.announcement_text }}
+        {% if block.settings.announcement_url %}</a>{% endif %} 
+      </div>
+      {% endif %}  
+    {% endfor %}
+  </div>
+{% endif %}
+<style>
+#mobile_notify{
+    display:none;
+}   
+.announcements-bar {
+    background: #0B1E4D;
+    text-align:center;
+    padding:10px 0;
+}  
+.announcements-bar a, .announcements-bar p {
+    color: #FFF;
+    font-family: Quicksand;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: normal;
+    text-decoration: none;
+    text-align: center;
+    text-transform: uppercase;
+    margin:0;
+    padding:0;
+}  
+@media(max-width:768px){
+#desktop_notify{
+    display:none;
+} 
+#mobile_notify{
+    display:block;
+}   
+.announcements-bar {
+    background: #000;
+}
+.announcements-bar a, .announcements-bar p {
+    font-size: 12px;
+}
+}  
+</style> 

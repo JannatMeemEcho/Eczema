@@ -1,0 +1,110 @@
+<div class="outer-div">
+  <div class="columns">
+    <!-- Left column -->
+    <div class="left-column row-gap">
+      <h2 class="sec-heading">{{ section.settings.left_column_heading }}</h2>
+      {% for i in (1..4) %}
+        {% assign para_name = 'paragraph_' | append: i %}
+        {{- section.settings[para_name] -}}
+      {% endfor %}
+    </div>
+
+    <!-- Right column -->
+    <div class="right-column">
+      <img src="{{ section.settings.right_column_image | img_url: "300x" }}" alt="Eczema logo" loading="lazy">
+    </div>
+  </div>
+
+  <h3 class="logos-heading">{{ section.settings.final_section_heading }}</h3>
+  <div class="logo-wrapper">
+    {% for block in section.blocks %}
+      {% if block.name == logos %}
+        <img class="logo" src="{{ block.settings.logo_image | img_url: "100x" }}" alt="{{block.settings.logo_image}} logo" loading="lazy">
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>
+<style>
+  .outer-div {
+      max-width: 1400px;
+      margin: 40px auto;
+      border-radius: 8px;
+      background: rgba(23, 46, 102, 0.10);
+      padding: 60px 150px 40px 80px;
+      font-family: Quicksand!important;
+  }
+  @media screen and (max-width: 1400px) {
+      .outer-div {
+          margin: 40px 20px;
+      }
+  }
+  @media screen and (max-width: 1000px) {
+      .outer-div {
+        padding: 40px 80px;
+      }
+  }
+
+  .columns {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .sec-heading{
+      color: #2E2E2E;
+      font-family: Quicksand!important;
+      font-size: 38px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+  }
+
+  .logo-wrapper {
+    display: flex;
+    gap: 19px;
+    margin: 4px 0px;
+    align-items: center;
+  }
+  .row-gap p{
+      margin:32px 0px;
+      color: #2E2E2E;
+  }
+  .logos-heading{
+      color: #000;
+      font-family: Quicksand!important;
+      font-size: 22px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+  }
+  .logo{
+      height: 89.26px;
+      filter: grayscale(100%);
+  }
+    .logo:last-of-type{
+  height: 46.64px;;
+  }
+  @media only screen and (max-width:767px){
+    .outer-div {
+        padding: 24px 12px;
+      }
+    .columns {
+   flex-direction: column-reverse;
+   gap: 24px;
+  }
+  .row-gap p{
+      margin:24px 0px;
+  }
+  .row-gap{
+    margin-bottom: 8px;
+  }
+  .sec-heading{
+  font-size: 24px;
+  }
+  .row-gap p{
+    font-size: 14px;
+  }
+  .logo-wrapper{
+    flex-wrap: wrap;
+  }
+  }
+</style>

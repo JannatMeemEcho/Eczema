@@ -1,0 +1,11 @@
+.eq-banner-carousel{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+.eq-banner-carousel__wrap{
+    width: 100%;
+}
+.slide{ 
+    width: 100%; 
+}

@@ -1,0 +1,53 @@
+{{ 'eq-collection-banner.css' | asset_url | stylesheet_tag }}
+<style>
+    .collection-banner p:empty{
+        display: none;
+    }
+</style>
+<section class="collection-banner">
+    <div class="collection-banner__shape-left">
+        <img class="collection-banner__desk" src="{{ 'collection-banner-shap-left.svg' | file_url }}" alt="Banner Shape">
+        <img class="collection-banner__mobile" src="{{ 'collection-banner-shap-left1.png' | file_img_url: 'master' }}" alt="Banner Shape">
+    </div>
+    <div class="collection-banner__border-left">
+        <img class="collection-banner__desk" src="{{ 'collection-banner-border-top.png' | file_img_url: 'master' }}" alt="Banner Shape">
+        <img class="collection-banner__mobile" src="{{ 'collection-banner-border-top1.png' | file_img_url: 'master' }}" alt="Banner Shape">
+    </div>
+    <div class="collection-banner__shape-right">
+        <img class="collection-banner__desk" src="{{ 'collection-banner-shap-right.png' | file_img_url: 'master' }}" alt="Banner Shape">
+        <img class="collection-banner__mobile" src="{{ 'collection-banner-shap-right1.png' | file_img_url: 'master' }}" alt="Banner Shape">
+    </div>
+    <div class="cus-container">
+        <div class="collection-banner__wrap">
+            {% if section.settings.review_line != '' %}
+            <div class="review">
+                <img src="{{ 'icon-stars.svg' | file_url }}" alt="Icon Star">
+                {{ section.settings.review_line }}
+            </div>
+            {% endif %}
+            <h1>{{ collection.title }}</h1>
+            <p>{{ collection.description }}</p>
+        </div>
+    </div>
+</section>
+
+{% schema %}
+{
+   "name":"EQ Collection Banner",
+   "settings":[
+      {
+        "type": "richtext",
+        "id": "review_line",
+        "label": "Review Line"
+      }
+   ],
+   "presets":[
+      {
+         "name":"EQ Collection Banner",
+         "settings":{
+            
+         }
+      }
+   ]
+}
+{% endschema %}

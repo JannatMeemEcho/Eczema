@@ -1,0 +1,236 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "eq-blog-heading",
+      "blocks": {
+        "tag_TkfTBd": {
+          "type": "tag",
+          "disabled": true,
+          "settings": {
+            "tag": "allergies",
+            "tag_name": "allergies"
+          }
+        },
+        "tag_6dz9yN": {
+          "type": "tag",
+          "disabled": true,
+          "settings": {
+            "tag": "mental health",
+            "tag_name": "mental-health"
+          }
+        },
+        "tag_fgFza3": {
+          "type": "tag",
+          "disabled": true,
+          "settings": {
+            "tag": "itchy skin",
+            "tag_name": "itchy-skin"
+          }
+        }
+      },
+      "block_order": [
+        "tag_TkfTBd",
+        "tag_6dz9yN",
+        "tag_fgFza3"
+      ],
+      "settings": {
+        "heading": "Skin Conditions and Treatments",
+        "text": "<p>Your trusted hub for understanding eczema, psoriasis, TSW, and sensitive skin — with clear, practical advice to help you manage symptoms, choose the right treatments, and feel more in control every day.</p>"
+      }
+    },
+    "eq_latest_articles_94C3zg": {
+      "type": "eq-latest-articles",
+      "name": "EQ Latest Articles",
+      "settings": {
+        "blog_image": "shopify://shop_images/X532_feet.jpg",
+        "blog_title": "Itchy Feet?",
+        "blog_description": "Having Itchy feet is not an uncommon problem - according to the British Medical Journal, up to 30% of us might be suffering from this – some more seriously than others.&nbsp;",
+        "blog_date": "March 15th, 2021",
+        "select_article": "severe-skin-conditions-and-treatments/itchy-feet",
+        "heading": "Latest Articles",
+        "blog_list": "",
+        "button_text": "read all latest blogs",
+        "button_url": ""
+      }
+    },
+    "blog_tag_category_3mmmjG": {
+      "type": "blog-tag-category",
+      "name": "EQ Blog Tag Category",
+      "settings": {
+        "heading": "Understanding Skin Conditions",
+        "text": "<p>Understand the day-to-day impact of eczema, psoriasis, and other skin conditions.</p>",
+        "button_text": "All Understanding Skin Conditions",
+        "tag_name": "Understanding Skin Conditions",
+        "rows": 3
+      }
+    },
+    "blog_tag_category_YdqGFe": {
+      "type": "blog-tag-category",
+      "disabled": true,
+      "name": "EQ Blog Tag Category",
+      "settings": {
+        "heading": "Sensitive & Itchy Skin Support",
+        "text": "<p>Find insights on triggers, symptoms, and solutions for mild eczema and reactive, sensitive skin.</p>",
+        "button_text": "All Mental Health",
+        "tag_name": "mental-health",
+        "rows": 1
+      }
+    },
+    "blog_tag_category_hWUHQ4": {
+      "type": "blog-tag-category",
+      "name": "EQ Blog Tag Category",
+      "settings": {
+        "heading": "Topical Steroid Withdrawal (TSW)",
+        "text": "<p>Clear, compassionate guidance for those navigating TSW — with practical tools, lived experiences, and support to help you heal and take back control.</p>",
+        "button_text": "All Topical Steroid Withdrawal",
+        "tag_name": "Topical Steroid Withdrawal (TSW)",
+        "rows": 1
+      }
+    },
+    "eq_related_specific_blog_7xHdK3": {
+      "type": "eq-related-specific-blog",
+      "blocks": {
+        "image_with_text_LKmA9t": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/4_fcc52d50-fbaa-42b0-b25e-33449a8853d2.png",
+            "heading": "Allergies & Triggers",
+            "url": "shopify://blogs/allergies-eczema-triggers"
+          }
+        },
+        "image_with_text_UQmwUE": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/1_c44446b9-ad0a-45ef-8c2b-5f136408ec9a.png",
+            "heading": "Clothing for Eczema",
+            "url": "shopify://blogs/clothing-for-eczema"
+          }
+        },
+        "image_with_text_xERnH8": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/5_e543e7cd-caa5-42f3-9463-c427383d2e8f.png",
+            "heading": "Eczema & Mental Health",
+            "url": "shopify://blogs/eczema-mental-health"
+          }
+        },
+        "image_with_text_tmjMN6": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/6_a9f7f140-06cb-4c50-931b-2a6af811f58e.png",
+            "heading": "Eczema in Kids & Babies",
+            "url": "shopify://blogs/eczema-in-kids-babies"
+          }
+        },
+        "image_with_text_gn6UHc": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/3_f493503e-029d-4889-838f-8d945bd8d942.png",
+            "heading": "Managing Skin Conditions",
+            "url": "shopify://blogs/lifestyle-solutions-for-eczema"
+          }
+        },
+        "image_with_text_3DtBnT": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/2_e9933577-0864-457e-91f3-6fef915cdf08.png",
+            "heading": "Understanding Skin Conditions",
+            "url": "shopify://blogs/severe-skin-conditions-and-treatments"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_LKmA9t",
+        "image_with_text_UQmwUE",
+        "image_with_text_xERnH8",
+        "image_with_text_tmjMN6",
+        "image_with_text_gn6UHc",
+        "image_with_text_3DtBnT"
+      ],
+      "name": "EQ Related Specific Blog",
+      "settings": {
+        "heading": "More from the Comfort Hub"
+      }
+    },
+    "eq_article_list_n8Ewmj": {
+      "type": "eq-article-list",
+      "name": "EQ Article List",
+      "settings": {}
+    },
+    "eq_subscribe_kXb7he": {
+      "type": "eq-subscribe",
+      "blocks": {
+        "blog_categories_xfzCr7": {
+          "type": "blog-categories",
+          "settings": {
+            "blog_categories": "Clothing for Eczema"
+          }
+        },
+        "blog_categories_ypphti": {
+          "type": "blog-categories",
+          "settings": {
+            "blog_categories": "Lifestyle Solutions"
+          }
+        },
+        "blog_categories_pqPFn3": {
+          "type": "blog-categories",
+          "settings": {
+            "blog_categories": "Eczema & Mental Health"
+          }
+        },
+        "blog_categories_tkTHNE": {
+          "type": "blog-categories",
+          "settings": {
+            "blog_categories": "Skin Conditions & Treatments"
+          }
+        },
+        "blog_categories_8NeXLa": {
+          "type": "blog-categories",
+          "settings": {
+            "blog_categories": "Eczema in Kids & Babies"
+          }
+        },
+        "blog_categories_V8cctY": {
+          "type": "blog-categories",
+          "settings": {
+            "blog_categories": "Eczema & Allergies"
+          }
+        }
+      },
+      "block_order": [
+        "blog_categories_xfzCr7",
+        "blog_categories_ypphti",
+        "blog_categories_pqPFn3",
+        "blog_categories_tkTHNE",
+        "blog_categories_8NeXLa",
+        "blog_categories_V8cctY"
+      ],
+      "disabled": true,
+      "name": "EQ Subscribe",
+      "settings": {
+        "heading": "Subscribe",
+        "text": "for blog updates straight to your inbox",
+        "button_text": "subscribe"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "eq_latest_articles_94C3zg",
+    "blog_tag_category_3mmmjG",
+    "blog_tag_category_YdqGFe",
+    "blog_tag_category_hWUHQ4",
+    "eq_related_specific_blog_7xHdK3",
+    "eq_article_list_n8Ewmj",
+    "eq_subscribe_kXb7he"
+  ]
+}

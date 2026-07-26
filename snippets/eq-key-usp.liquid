@@ -1,0 +1,137 @@
+{% comment %}
+<div class="info-icon">
+  {% for tag in product.tags %}
+    {% assign current_tag = tag | downcase %}
+    {% case current_tag %}
+      {% when 'usp: 100% organic cotton' %}
+        <div class="box">
+          <div class="box__img">
+            {% if section.settings.logo1 != blank %}
+              <figure>
+                <img src="{{ section.settings.logo1 | img_url: "master" }}" alt="Info Icon">
+              </figure>
+            {% endif %}
+          </div>
+          <div class="box__text">
+            <p>{{ section.settings.text1 }}</p>
+          </div>
+        </div>
+      {% when 'usp: 98% organic cotton' %}
+        <div class="box">
+          <div class="box__img">
+            {% if section.settings.logo2 != blank %}
+              <figure>
+                <img src="{{ section.settings.logo2 | img_url: "master" }}" alt="Info Icon">
+              </figure>
+            {% endif %}
+          </div>
+          <div class="box__text">
+            <p>{{ section.settings.text2 }}</p>
+          </div>
+        </div>
+      {% when 'usp: washable at 60 degree' %}
+        <div class="box">
+          <div class="box__img">
+            {% if section.settings.logo3 != blank %}
+              <figure>
+                <img src="{{ section.settings.logo3 | img_url: "master" }}" alt="Info Icon">
+              </figure>
+            {% endif %}
+          </div>
+          <div class="box__text">
+            <p>{{ section.settings.text3 }}</p>
+          </div>
+        </div>
+      {% when 'usp: latex free' %}
+        <div class="box">
+          <div class="box__img">
+            {% if section.settings.logo4 != blank %}
+              <figure>
+                <img src="{{ section.settings.logo4 | img_url: "master" }}" alt="Info Icon">
+              </figure>
+            {% endif %}
+          </div>
+          <div class="box__text">
+            <p>{{ section.settings.text4 }}</p>
+          </div>
+        </div>
+      {% when 'usp: no internal label' %}
+        <div class="box">
+          <div class="box__img">
+            {% if section.settings.logo5 != blank %}
+              <figure>
+                <img src="{{ section.settings.logo5 | img_url: "master" }}" alt="Info Icon">
+              </figure>
+            {% endif %}
+          </div>
+          <div class="box__text">
+            <p>{{ section.settings.text5 }}</p>
+          </div>
+        </div>
+      {% when 'usp: aids sleep' %}
+        <div class="box">
+          <div class="box__img">
+            {% if section.settings.logo6 != blank %}
+              <figure>
+                <img src="{{ section.settings.logo6 | img_url: "master" }}" alt="Info Icon">
+              </figure>
+            {% endif %}
+          </div>
+          <div class="box__text">
+            <p>{{ section.settings.text6 }}</p>
+          </div>
+        </div>
+      {% when 'usp: flat seams' %}
+        <div class="box">
+          <div class="box__img">
+            {% if section.settings.logo7 != blank %}
+              <figure>
+                <img src="{{ section.settings.logo7 | img_url: "master" }}" alt="Info Icon">
+              </figure>
+            {% endif %}
+          </div>
+          <div class="box__text">
+            <p>{{ section.settings.text7 }}</p>
+          </div>
+        </div>
+      {% when 'usp: ultra soft' %}
+        <div class="box">
+          <div class="box__img">
+            {% if section.settings.logo8 != blank %}
+              <figure>
+                <img src="{{ section.settings.logo8 | img_url: "master" }}" alt="Info Icon">
+              </figure>
+            {% endif %}
+          </div>
+          <div class="box__text">
+            <p>{{ section.settings.text8 }}</p>
+          </div>
+        </div>
+    {% endcase %}
+  {% endfor %}
+</div>
+{% endcomment %}
+<div class="info-icon">
+  {% for block in section.blocks %}
+    {% for tag in product.tags %}
+      {% assign current_tag = tag | downcase %}
+      {% assign blockData = block.settings.tag_name | downcase %}
+      {% if current_tag == blockData %}
+        {% if block.settings.image != blank or block.settings.heading != '' or block.settings.text != '' %}
+          <div class="box">
+            <div class="box__img">
+              {% if block.settings.logo != blank %}
+                <figure>
+                  <img src="{{ block.settings.logo | img_url: "master" }}" alt="Info Icon">
+                </figure>
+              {% endif %}
+            </div>
+            <div class="box__text">
+              <p>{{ block.settings.text }}</p>
+            </div>
+          </div>
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
+</div>

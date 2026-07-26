@@ -1,0 +1,16 @@
+{{ 'eq-article.css' | asset_url | stylesheet_tag }} 
+
+<section class="eq-article">
+    <div class="cus-container">
+        <div class="eq-article__title">
+            <h1>{{ article.title }}</h1>
+            {{ article.excerpt }}
+            <figure>
+                <img src="{{ article.image | img_url: 'master' }}" alt="" />
+            </figure>
+        </div>
+        <div class="eq-article__content wysiwyg">
+            {{ article.content }}
+        </div>
+    </div>
+</section>

@@ -1,0 +1,114 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page-sections-delivery-info-template",
+      "blocks": {
+        "richtext_Ckc3Qh": {
+          "type": "richtext",
+          "settings": {
+            "title": "returns & refunds",
+            "text": "<p>We want you to be delighted with the quality of the goods you receive from Cotton Comfort. </p><p>However, if for any reason you do wish to return any items from your order, please do so <strong>within 14 days</strong> of purchase and in resalable condition for either a full refund of the value of the goods or an exchange.  </p><p>Returns (other than those for Eco-Outfitter School Uniform) must be sent to our warehouse at the following address: </p><p><strong>Cotton Comfort, c/o Whistl SW, Woodview Road, Paignton, TQ4 7SR, UK </strong></p><p></p><p>NB. If you are returning Eco-Outfitter School Uniform this must be sent directly back to them at the following address:  <strong>CH Robinson Worldwide (UK) Ltd, EcoOutfitters, Unit 1B Glencar Close, Derby Commercial Park, Derby, DE21 7HZ.   </strong></p><p>To keep prices down, <strong>we do not offer free returns.</strong> Consequently any delivery and postage charges are non-refundable unless your order is incorrect or faulty. Please get in touch if this is the case. </p><p>We do insist that any returned goods are carefully repacked in original packaging with no tags or labels removed. Please ensure that garments are tried on over your regular underwear and that products are not exposed to perfumed products or to the family pet if you consider that you may need to return them. </p><p>We reserve the right to refuse to accept any returned goods that do not conform to these conditions.  Items that have been altered or mended or laundered cannot be considered for return.  <br/><br/>Please return the Returns Note (or a copy) that arrived with your order, this gives your Order number and your order details and let us know if you wish to have an exchange of goods or a refund.</p><p>For your peace of mind please make sure you send 'signed for' or at minimum ask for a stamped ‘Certificate of Posting’. We cannot take responsibility for items that, for whatever reason, fail to reach us.<br/><br/>Socks and tights labels - please remove carefully using the pull thread or small scissors as tearing off the labels can result in causing a hole to develop. We will not be able to give an exchange or refund if you have caused label removal damage.<br/><br/>Refunds are normally processed within 7 days of receipt. </p>",
+            "richtext_background_colour": "#f2e1cf",
+            "richtext_text_colour": "#71a6ae",
+            "align": "left"
+          }
+        },
+        "richtext_DfbxCA": {
+          "type": "richtext",
+          "settings": {
+            "title": "UK mainland delivery",
+            "text": "<p>Our delivery charge is £4.75 per order to a UK address (excluding some Scottish Highland addresses). <br/><br/><strong>FREE POSTAGE ON ORDERS ABOVE £60 </strong>to a UK address (excluding some Scottish Highland addresses)<br/><br/>If the item(s) are 'In Stock' your order will be processed and mailed within 48 hours of receipt. Delivery generally takes 2-4 days.<br/><br/>We also offer a <strong>UK 24 Hour delivery</strong> service for a delivery charge of <strong>£9.75</strong> If the item(s) are 'In Stock' and only if <strong>the order is received before 12 noon</strong>, your order should arrive with you the <strong>next working day </strong>i.e. order on Friday and we will deliver on Monday. <strong>If you order on a weekend your parcel will be despatched the next working day.</strong> This service is subject to credit clearance and we require a day time telephone number for our security check. These orders will require a signature upon delivery.</p><p>We are sorry but we cannot offer this next day delivery/Saturday delivery to Highlands and offshore UK destinations.<br/><br/>If any items within your order are out of stock at the time of ordering, we will hold your order for up to 5 working days so that you receive your complete order in one shipment. If an item is out of stock longer, we will part ship your order. Items which are out of stock will be sent at no extra charge to you after your first delivery.<br/><br/>A signature may be required on receipt, so it may be more convenient for you if we deliver to your work or an address of a friend. We will send you an email when your order leaves us. This may contain a carrier reference for you to track your parcel.</p>",
+            "richtext_background_colour": "#f2e1cf",
+            "richtext_text_colour": "#71a6ae",
+            "align": "left"
+          }
+        },
+        "richtext_rKXigJ": {
+          "type": "richtext",
+          "settings": {
+            "title": "overseas delivery",
+            "text": "<p>We can deliver anywhere in the world.    </p><p>NB. We<strong> must have a phone number and email address for overseas couriers</strong> to contact you on - this is now <strong>MANDATORY</strong> for all overseas orders <br/><br/>We now have one flat rate for overseas (outside of UK, Northern Ireland, Channel Islands and Isle of Man):</p><p><strong>Overseas Standard Delivery: £19</strong></p><p></p><p>For exceptionally large or heavy orders we reserve the right to charge additional postage at cost and will confirm this with you before shipping.</p><p></p><p><strong>Will I pay local sales tax on delivery?  Not if you are in the EU and your order is under Euro 150</strong> (as at Aug '22 equivalent to c.£125).  Your local sales tax is now INCLUDED at checkout so you should NOT be charged any more on delivery.  In addition, there should be <strong>no duty </strong>payable for deliveries to the EU under Euro 150. </p><p>However, <span style=\"text-decoration:underline\">if you are outside of the EU or if you are within the EU and your order is over Euro 150, you may be charged local duty and tax on receipt of your good</span>s.  All prices at check out will include UK VAT charged at the current rate of 20% where applicable (adult clothing) and at 0% where applicable (childrens clothing). This is refundable if you live overseas so please contact us for this as we cannot automate this facility currently.    </p>",
+            "richtext_background_colour": "#f2e1cf",
+            "richtext_text_colour": "#71a6ae",
+            "align": "left"
+          }
+        },
+        "richtext_J3yn6j": {
+          "type": "richtext",
+          "settings": {
+            "title": "payment methods",
+            "text": "<p>We accept MasterCard, Visa, Visa Debit, Maestro and PayPal. </p><p>All credit / debit card transactions are subject to validation checks and are authorised by the card issuer.  If the issuer of your payment card refuses to authorise payment to us, we will not be liable for any delay or non-delivery.<br/><br/>No orders will be accepted or processed without a valid card or PayPal payment in the name of the registered cardholder.</p>",
+            "richtext_background_colour": "#f2e1cf",
+            "richtext_text_colour": "#71a6ae",
+            "align": "left"
+          }
+        },
+        "richtext_kngmNR": {
+          "type": "richtext",
+          "settings": {
+            "title": "the order process",
+            "text": "<p>When you place an order online or by phone we will email you confirmation that it has been received.<br/><br/>The order will then go through a number of checks before we accept it and confirm the products are being dispatched. These checks include stock availability, product prices, security, payment and fraud screening.<br/><br/>Your order has not been accepted until this process is complete and no contract exists until we confirm that the items have been dispatched to you.</p>",
+            "richtext_background_colour": "#f2e1cf",
+            "richtext_text_colour": "#71a6ae",
+            "align": "left"
+          }
+        },
+        "richtext_JDTWam": {
+          "type": "richtext",
+          "settings": {
+            "title": "faulty goods",
+            "text": "<p>If you receive goods which are faulty or have been damaged in transit, please let us know straight away by email or phone and we will either offer you a full refund or replace the goods at our cost. </p>",
+            "richtext_background_colour": "#f2e1cf",
+            "richtext_text_colour": "#71a6ae",
+            "align": "left"
+          }
+        },
+        "richtext_a8YRFH": {
+          "type": "richtext",
+          "settings": {
+            "title": "cancelling an order",
+            "text": "<p>If you wish to cancel your order, please call us on 0333 240 0886 or email us enquiries@eczemaclothing.com</p>",
+            "richtext_background_colour": "#f2e1cf",
+            "richtext_text_colour": "#71a6ae",
+            "align": "left"
+          }
+        },
+        "richtext_UpEazg": {
+          "type": "richtext",
+          "settings": {
+            "title": "your statutory rights",
+            "text": "<p>Our guarantees are provided in addition to your statutory rights as a consumer.</p>",
+            "richtext_background_colour": "#f2e1cf",
+            "richtext_text_colour": "#71a6ae",
+            "align": "left"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_Ckc3Qh",
+        "richtext_DfbxCA",
+        "richtext_rKXigJ",
+        "richtext_J3yn6j",
+        "richtext_kngmNR",
+        "richtext_JDTWam",
+        "richtext_a8YRFH",
+        "richtext_UpEazg"
+      ],
+      "settings": {
+        "show_title": true
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

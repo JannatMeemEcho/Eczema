@@ -1,0 +1,1076 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "layout": "eq-theme",
+  "sections": {
+    "eq_01_usp_aQ3wcc": {
+      "type": "eq-01-usp",
+      "blocks": {
+        "image_with_text_geRhnc": {
+          "type": "image-with-text",
+          "settings": {
+            "logo": "shopify://shop_images/icon-usp1.svg",
+            "text": "28-Day Returns"
+          }
+        },
+        "image_with_text_qkf9dp": {
+          "type": "image-with-text",
+          "settings": {
+            "logo": "shopify://shop_images/icon-usp2.svg",
+            "text": "Fast Shipping Worldwide"
+          }
+        },
+        "image_with_text_ExqL89": {
+          "type": "image-with-text",
+          "settings": {
+            "logo": "shopify://shop_images/icon-usp3.svg",
+            "text": "1000+ 5 Star Reviews"
+          }
+        },
+        "image_with_text_x4g8Aq": {
+          "type": "image-with-text",
+          "settings": {
+            "logo": "shopify://shop_images/icon-usp4.svg",
+            "text": "40+ Years Experience"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_geRhnc",
+        "image_with_text_qkf9dp",
+        "image_with_text_ExqL89",
+        "image_with_text_x4g8Aq"
+      ],
+      "settings": {}
+    },
+    "eq_02_banner_g8idWw": {
+      "type": "eq-02-banner",
+      "blocks": {
+        "features_wK3fUT": {
+          "type": "features",
+          "settings": {
+            "features": "<p>Know your triggers</p>"
+          }
+        },
+        "features_bmGRM6": {
+          "type": "features",
+          "settings": {
+            "features": "<p>Track your symptoms</p>"
+          }
+        },
+        "features_jK8UPD": {
+          "type": "features",
+          "settings": {
+            "features": "<p>Manage flare-ups confidently</p>"
+          }
+        },
+        "features_XL47Qc": {
+          "type": "features",
+          "settings": {
+            "features": "<p>Explore holistic eczema recommendations</p>"
+          }
+        }
+      },
+      "block_order": [
+        "features_wK3fUT",
+        "features_bmGRM6",
+        "features_jK8UPD",
+        "features_XL47Qc"
+      ],
+      "disabled": true,
+      "settings": {
+        "list-style": "bullet-point",
+        "review_line": "<p>Rated <strong>4.57</strong> based on <strong>2400+</strong> reviews</p>",
+        "sec_heading": "How to Itch Less and Sleep Better From Day One",
+        "subheading": "<p>Take back control over your skin</p>",
+        "button_text": "Download For Free",
+        "button_link": "shopify://pages/eczema-guide-101",
+        "button_bottom_text": "",
+        "reviewer_text": "“This booklet is utterly superb. It is full of wonderful day-to-day practical tips, which I know are going to be incredibly helpful to a large number of people suffering with Eczema.\"",
+        "reviewer_name": "George Moncrief",
+        "reviewer_verified_text": "Ex GP & past Chair Dermatology Council for Englandv"
+      }
+    },
+    "eq_02_banner_VUWt39": {
+      "type": "eq-02-banner",
+      "blocks": {
+        "features_im3iML": {
+          "type": "features",
+          "settings": {
+            "features": ""
+          }
+        },
+        "features_kh3DDw": {
+          "type": "features",
+          "settings": {
+            "features": "<p>Over <strong>100</strong> specially designed and chosen garments</p>"
+          }
+        },
+        "features_xLF44U": {
+          "type": "features",
+          "settings": {
+            "features": "<p><strong>Tried & Tested,</strong> we’ve done the hard work for you, we know it works</p>"
+          }
+        },
+        "features_ncY4Kz": {
+          "type": "features",
+          "settings": {
+            "features": "<p>The <strong>original eczema clothing brand</strong> with 40+ years of experience</p>"
+          }
+        }
+      },
+      "block_order": [
+        "features_im3iML",
+        "features_kh3DDw",
+        "features_xLF44U",
+        "features_ncY4Kz"
+      ],
+      "disabled": true,
+      "settings": {
+        "list-style": "bullet-point",
+        "review_line": "<p>Rated <strong>4.57</strong> based on <strong>2400+</strong> reviews</p>",
+        "banner_image": "shopify://shop_images/Master_-_email_square_square_banner_16.png",
+        "sec_heading": "How to Itch Less and Sleep Better From Day One",
+        "subheading": "<p>Make Clothing Part of Your Solution</p>",
+        "button_text": "shop now",
+        "button_link": "shopify://collections/best-sellers-and-new-arrivals",
+        "button_bottom_text": "<p><strong>98%</strong> agree the <strong>right clothing</strong> helps manage their eczema</p>",
+        "reviewer_text": "Fantastic products… would recommend to anyone who has a skin condition.",
+        "reviewer_name": "Anon",
+        "reviewer_verified_text": "Verified Review"
+      }
+    },
+    "eq_02_banner_slideshow_i6AWCm": {
+      "type": "eq-02-banner-slideshow",
+      "blocks": {
+        "features_Lxm3fH": {
+          "type": "features",
+          "settings": {
+            "features": "<p>Over <strong>100</strong> specially designed and chosen garments</p>"
+          }
+        },
+        "features_MaLP8T": {
+          "type": "features",
+          "settings": {
+            "features": "<p><strong>Tried & Tested,</strong> we’ve done the hard work for you, we know it works</p>"
+          }
+        },
+        "features_JPr6rg": {
+          "type": "features",
+          "settings": {
+            "features": "<p>The <strong>original eczema clothing brand</strong> with 40+ years of experience</p>"
+          }
+        },
+        "slide_GwgwAy": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/EMAIL_SQ_2_3.png",
+            "alt": "",
+            "link": "shopify://collections/navigation-sale",
+            "link_label": "Open slide link"
+          }
+        },
+        "slide_BAmL6W": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Master_-_email_square_square_banner_320_x_320_px_1000_x_1000_px.png",
+            "alt": "Spring blog",
+            "link": "shopify://collections/organic-cotton-bras",
+            "link_label": ""
+          }
+        },
+        "slide_xDx8NQ": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/EMail_-_MAIN_BANNER.pdf_51.png",
+            "alt": "Eczema 101 booklet eczema clothing",
+            "link": "https://eczemaclothing.com/pages/eczema-guide-101",
+            "link_label": "Open slide link"
+          }
+        },
+        "slide_YATFVV": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Master_-_email_square_square_banner_320_x_320_px_1000_x_1000_px_1.png",
+            "alt": "Banner slide",
+            "link": "shopify://collections/balmonds",
+            "link_label": "Open slide link"
+          }
+        }
+      },
+      "block_order": [
+        "features_Lxm3fH",
+        "features_MaLP8T",
+        "features_JPr6rg",
+        "slide_GwgwAy",
+        "slide_BAmL6W",
+        "slide_xDx8NQ",
+        "slide_YATFVV"
+      ],
+      "name": "EQ 02 Banner (Slideshow)",
+      "settings": {
+        "list-style": "bullet-point",
+        "review_line": "<p>Rated <strong>4.58 </strong>based on <strong>2,400+</strong> reviews</p>",
+        "sec_heading": "How to Itch Less and Sleep Better from Day One",
+        "subheading": "<p>Make Clothing Part of Your Solution</p>",
+        "button_text": "shop now",
+        "button_link": "shopify://collections/best-sellers-and-new-arrivals",
+        "button_bottom_text": "<p><strong>98%</strong> agree that the <strong>right clothing</strong> helps manage their eczema</p>",
+        "reviewer_text": "Fantastic products… would recommend to anyone who has a skin condition.",
+        "reviewer_name": "Anon",
+        "reviewer_verified_text": "Verified Customer",
+        "autoplay": true,
+        "autoplay_interval": 5
+      }
+    },
+    "eq_banner_carousel_PUDBU9": {
+      "type": "eq-banner-carousel",
+      "blocks": {
+        "image_arG9TV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/3335_-_1_January_Sale_2025_-_Social.jpg",
+            "image_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_arG9TV"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "eq_03_featured_icon_yp3Nte": {
+      "type": "eq-03-featured-icon",
+      "blocks": {
+        "logo_AR3hgk": {
+          "type": "logo",
+          "settings": {}
+        },
+        "logo_cz8Nir": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/as-featured-logo2.png"
+          }
+        },
+        "logo_8RLFQD": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/as-featured-logo3.png"
+          }
+        },
+        "logo_P6Y7V3": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/as-featured-logo5.png"
+          }
+        },
+        "logo_tDVfpM": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/as-featured-logo4.png"
+          }
+        },
+        "logo_JNtjLm": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/daily-mail-new.png"
+          }
+        },
+        "logo_7pKVqb": {
+          "type": "logo",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "logo_AR3hgk",
+        "logo_cz8Nir",
+        "logo_8RLFQD",
+        "logo_P6Y7V3",
+        "logo_tDVfpM",
+        "logo_JNtjLm",
+        "logo_7pKVqb"
+      ],
+      "custom_css": [],
+      "settings": {
+        "heading": "As Featured In"
+      }
+    },
+    "eq_03_featured_icon_rFGTwH": {
+      "type": "eq-03-featured-icon",
+      "blocks": {
+        "logo_j9BrAp": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/as-featured-logo1.png"
+          }
+        },
+        "logo_taXLDh": {
+          "type": "logo",
+          "settings": {}
+        },
+        "logo_4QGAmN": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/as-featured-logo2.png"
+          }
+        },
+        "logo_w8Lc8y": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/as-featured-logo3.png"
+          }
+        },
+        "logo_dwrhPx": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/as-featured-logo5.png"
+          }
+        },
+        "logo_bgDAVD": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/as-featured-logo4.png"
+          }
+        },
+        "logo_PyLbpy": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/daily-mail-new.png"
+          }
+        }
+      },
+      "block_order": [
+        "logo_j9BrAp",
+        "logo_taXLDh",
+        "logo_4QGAmN",
+        "logo_w8Lc8y",
+        "logo_dwrhPx",
+        "logo_bgDAVD",
+        "logo_PyLbpy"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "As Featured In"
+      }
+    },
+    "eq_04_shop_by_category_7bRyVK": {
+      "type": "eq-04-shop-by-category",
+      "blocks": {
+        "category_66DpNE": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/shop-by-category1.jpg",
+            "category_name": "men",
+            "category_link": "shopify://collections/men"
+          }
+        },
+        "category_eVjHmK": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/shop-by-category2.jpg",
+            "category_name": "women",
+            "category_link": "shopify://collections/womens-cotton-clothing"
+          }
+        },
+        "category_eX6gAW": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/bedding-new.png",
+            "category_name": "Bedding",
+            "category_link": "shopify://collections/bedding"
+          }
+        },
+        "category_Qe89YN": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/Cotton_Comfort_Aug_2025-379_1.jpg",
+            "category_name": "Skincare",
+            "category_link": "shopify://collections/eczema-skincare"
+          }
+        },
+        "category_LpyeAM": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/DSC_0672_high_res.jpg",
+            "category_name": "0-18 months",
+            "category_link": "shopify://collections/0-18-months"
+          }
+        },
+        "category_HB3gXg": {
+          "type": "category",
+          "settings": {
+            "category_name": "",
+            "category_link": ""
+          }
+        },
+        "category_XKfxfy": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/Dungaree_1c_3.jpg",
+            "category_name": "2-4 years",
+            "category_link": "shopify://collections/2-4-years"
+          }
+        },
+        "category_HM89ym": {
+          "type": "category",
+          "settings": {
+            "category_name": "",
+            "category_link": ""
+          }
+        },
+        "category_9nNAKf": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/X507_JOINY.jpg",
+            "category_name": "5-10 years",
+            "category_link": "shopify://collections/5-10-years"
+          }
+        },
+        "category_UPcECg": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/Cotton_Comfort_Aug_2025-261-2.jpg",
+            "category_name": "11-14 years",
+            "category_link": "shopify://collections/11-14-years"
+          }
+        }
+      },
+      "block_order": [
+        "category_66DpNE",
+        "category_eVjHmK",
+        "category_eX6gAW",
+        "category_Qe89YN",
+        "category_LpyeAM",
+        "category_HB3gXg",
+        "category_XKfxfy",
+        "category_HM89ym",
+        "category_9nNAKf",
+        "category_UPcECg"
+      ],
+      "settings": {
+        "sec_heading": "Shop By Category",
+        "text": "<p>Eczema clothing is specifically for people with eczema or other itchy skin conditions. Choose from a range of skin-friendly brands - including our in-house brand<a href=\"/collections/cotton-comfort\" target=\"_blank\" title=\"Cotton Comfort\"> Cotton Comfort</a>.</p>",
+        "button_text": "shop now",
+        "button_link": "shopify://collections/all",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "eq_06_video_VVDUz9": {
+      "type": "eq-06-video",
+      "settings": {
+        "heading": "We’re So Glad You’ve Found Us",
+        "subheading": "We guess you’ve been looking for solutions to itchy skin for a while?",
+        "text": "<p>Our small UK team has over 40 years of experience with eczema and allergies, so we understand the challenges of itchy sore skin, sleepless nights, and stressful days. <br/><br/>We don’t pretend to have found a cure – but we can help you live a more comfortable life. And we know our clothing works because we’ve walked the walk you’re on now. So, let’s walk a little further, together.</p>",
+        "button_text": "DISCOVER OUR STORY",
+        "button_link": "shopify://pages/our-story",
+        "video_image": "shopify://shop_images/video-image.jpg",
+        "video_url": "https://player.vimeo.com/video/1008372533"
+      }
+    },
+    "eq_04_shop_by_category_kYgQae": {
+      "type": "eq-04-shop-by-category",
+      "blocks": {
+        "category_J83mEn": {
+          "type": "category",
+          "settings": {
+            "category_name": "",
+            "category_link": ""
+          }
+        },
+        "category_ecVgmr": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/5_32d1eae1-42dc-4156-bf65-6673a9365fc2.png",
+            "category_name": "Adults",
+            "category_link": "shopify://pages/adults-eczema-clothing-recommendations"
+          }
+        },
+        "category_CDRi7M": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/7_2a3e1818-4e3d-4434-abe6-443364fd9fef.png",
+            "category_name": "0-18 months",
+            "category_link": "shopify://pages/kids-by-age-recommendations-0-18"
+          }
+        },
+        "category_YbAJpx": {
+          "type": "category",
+          "settings": {
+            "category_name": "",
+            "category_link": ""
+          }
+        },
+        "category_jz6epT": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/6_426a9e2d-1d53-4250-ad9a-305d7e68d7d6.png",
+            "category_name": "2-4 years",
+            "category_link": "shopify://pages/eczema-clothing-for-toddlers-2-4"
+          }
+        },
+        "category_XPLgb3": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/Copy_of_3336_-_Kids_By_Age_Web_Banners.png",
+            "category_name": "5-10 years",
+            "category_link": "shopify://pages/kids-recommendations-by-age-5-10"
+          }
+        },
+        "category_RYECiM": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/9_0dbdc017-1aaf-4e30-aa05-6b960c96ad15.png",
+            "category_name": "11-14+ years",
+            "category_link": "shopify://pages/kids-by-age-11-14"
+          }
+        }
+      },
+      "block_order": [
+        "category_J83mEn",
+        "category_ecVgmr",
+        "category_CDRi7M",
+        "category_YbAJpx",
+        "category_jz6epT",
+        "category_XPLgb3",
+        "category_RYECiM"
+      ],
+      "custom_css": [
+        "@media (min-width: 990px) {.shop-by-category__content {display: flex; flex-wrap: wrap; } .shop-by-category__content .shop-by-category__box {width: 20%; }}"
+      ],
+      "name": "EQ 04 Shop By Category",
+      "settings": {
+        "sec_heading": "Looking for Help with Severe Itching, Broken Skin, Poor Sleep & Flare-ups?",
+        "text": "<p>We have put together in-depth clothing recommendations by age for babies, children and adults who suffer from eczema or skin conditions. </p>",
+        "button_text": "SEE RECOMMENDATIONS",
+        "button_link": "shopify://pages/eczema-clothing-recommendations-by-age",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "eq_08_bestselling_products_dY9c6m": {
+      "type": "eq-08-bestselling-products",
+      "settings": {
+        "heading": "Our Newest and Bestselling Products",
+        "text": "<p>Here’s what customers like you are loving right now.</p>",
+        "collection": "best-sellers-and-new-arrivals"
+      }
+    },
+    "eq_07_our_clothes_4GXXTQ": {
+      "type": "eq-07-our-clothes",
+      "blocks": {
+        "features_rJJCdR": {
+          "type": "features",
+          "settings": {
+            "image": "shopify://shop_images/our-clothes-image1.png",
+            "heading": "100% Organic Cotton",
+            "text": "<p>This means no pesticides or chemicals are used during production (unlike standard cotton or manmade fibres) plus it’s soft, breathable and it really is 100% Organic Cotton!</p>"
+          }
+        },
+        "features_izpax3": {
+          "type": "features",
+          "settings": {
+            "image": "shopify://shop_images/Itch_Scratch_Cycle_-_Green_586x586_851d07d2-8dfc-4812-aa0b-655bc68e3baa.png",
+            "heading": "Breaks the Itch / Scratch Cycle",
+            "text": "<p>Our pioneering <a href=\"/collections/cotton-comfort\" target=\"_blank\" title=\"Cotton Comfort\">Cotton Comfort</a> registered designs have double-layered integral mittens to protect from scratching and minimize damage to the skin. This also offers additional protection from secondary infections and scarring.</p>"
+          }
+        },
+        "features_gkWyDG": {
+          "type": "features",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/new_aids_sleep-removebg-preview.png",
+            "heading": "Our garments are built to last",
+            "text": "<p>Follow the garment care guidelines correctly and you can get many years wear out of our Cotton Comfort clothing. Even better items can be re-cycled through our <a href=\"/pages/trade-in\" target=\"_blank\" title=\"/pages/trade-in\">Trade In</a> scheme.</p>"
+          }
+        },
+        "features_RXmCg9": {
+          "type": "features",
+          "settings": {
+            "image": "shopify://shop_images/new_aids_sleep-removebg-preview.png",
+            "heading": "Helps You Sleep",
+            "text": "<p>Less scratching, rubbing and chafing means less damage and more sleep - letting sensitive skin recover and heal.</p>"
+          }
+        },
+        "features_8tPnhf": {
+          "type": "features",
+          "settings": {
+            "image": "shopify://shop_images/our-clothes-image2.png",
+            "heading": "Free From Harmful Chemicals",
+            "text": "<p>Our range includes undyed natural options that are completely free of chemicals. Where we do use dyes, they have been tested and proven to be free of harmful levels of toxins.</p>"
+          }
+        },
+        "features_ywpDyn": {
+          "type": "features",
+          "settings": {
+            "image": "shopify://shop_images/our-clothes-image3.png",
+            "heading": "Washable at 60c",
+            "text": "<p>All our Cotton Comfort garments are made with Organic Cotton and washable at 60ºc (unlike silk or Tencel), which is the temperature needed to remove allergens, dead skin, and cream residue effectively.</p>"
+          }
+        },
+        "features_zbTb3X": {
+          "type": "features",
+          "settings": {
+            "image": "shopify://shop_images/our-clothes-image5.png",
+            "heading": "No Internal Label",
+            "text": "<p>Sick of scratchy labels? We are too, so we’ve put them on the outside or printed washing details on the garment.</p>"
+          }
+        },
+        "features_Vt9Kzk": {
+          "type": "features",
+          "settings": {
+            "image": "shopify://shop_images/Latex_Free_-_Light_Blue_1_586x586_f1ed4d5f-fb99-4171-9f3c-b6154acf5876.png",
+            "heading": "Latex Free",
+            "text": "<p>We cover any elastic used in waistbands/underwear with soft organic cotton to prevent irritation plus, absolutely no latex is used in any of our garments.</p>"
+          }
+        },
+        "features_AHm88r": {
+          "type": "features",
+          "settings": {
+            "image": "shopify://shop_images/our-clothes-image7.png",
+            "heading": "Flat Seams",
+            "text": "<p>Our Cotton Comfort specialist eczema garments are made with flat stitched seams to reduce irritation.</p>"
+          }
+        },
+        "features_h9Y7pP": {
+          "type": "features",
+          "settings": {
+            "image": "shopify://shop_images/Allergy_UK_-_Cream_586x586_54541f1c-f08e-4a5b-98c0-815a4e3e4bf9.png",
+            "heading": "Allergy UK",
+            "text": "<p>We are very proud that our entire <a href=\"/collections/cotton-comfort\" title=\"Cotton Comfort\">Cotton Comfort range</a> has been scientifically assessed and approved by qualified dermatologists on behalf of Allergy UK. It has been deemed to be suitable for people with eczema, sensitive skin, and allergies to dust mites, latex and synthetic fibres.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "features_rJJCdR",
+        "features_izpax3",
+        "features_gkWyDG",
+        "features_RXmCg9",
+        "features_8tPnhf",
+        "features_ywpDyn",
+        "features_zbTb3X",
+        "features_Vt9Kzk",
+        "features_AHm88r",
+        "features_h9Y7pP"
+      ],
+      "settings": {
+        "heading": "How Do Our Clothes Help Reduce Itchiness and Relieve Eczema Symptoms?",
+        "text": "<p>Each of our garments has some of the following benefits - you’ll find the individual details on our product pages.</p>",
+        "enable_bottom_sec": false,
+        "button_text": "",
+        "button_link": "",
+        "guaranteed_text": ""
+      }
+    },
+    "custom_html_section_VAKQP6": {
+      "type": "custom-html-section",
+      "disabled": true,
+      "settings": {
+        "custom_html": "<hr>\n<script src=\"https://widget.reviews.co.uk/carousel-inline-iframeless/dist.js?_t=2021070608\"></script>\n    <link rel=\"stylesheet\" href=\"https://assets.reviews.io/css/widgets/carousel-widget.css?_t=2021070608\">\n    <link rel=\"stylesheet\" href=\"https://assets.reviews.io/iconfont/reviewsio-icons/style.css?_t=2021070608\">\n    <div id=\"reviewsio-carousel-widget\"></div>\n    <script>\n    \n    new carouselInlineWidget('reviewsio-carousel-widget',{\n          //Your REVIEWS.io account ID:\n          store: 'eczemaclothing.com',\n          sku: '',\n          lang: 'en',\n          carousel_type: 'topHeader',\n          styles_carousel: 'CarouselWidget--topHeader',\n\n          //Widget settings:\n          options:{\n            general:{\n              //What reviews should the widget display? Available options: company, product, third_party. You can choose one type or multiple separated by comma.\n              review_type: 'company, product',\n              //Minimum number of reviews required for widget to be displayed\n              min_reviews: '1',\n              //Maximum number of reviews to include in the carousel widget.\n              max_reviews: '20',\n              address_format: 'CITY, COUNTRY',\n              //Carousel auto-scrolling speed. 3000 = 3 seconds. If you want to disable auto-scroll, set this value to false. \n              enable_auto_scroll: 10000,\n            },\n            header:{\n              //Show overall rating stars\n              enable_overall_stars: true,\n            },\n            reviews: {\n              //Show customer name\n              enable_customer_name: true,\n              //Show customer location\n              enable_customer_location: true,\n              //Show \"verified review\" badge\n              enable_verified_badge: true,\n              //Show \"I recommend this product\" badge (Only for product reviews)\n              enable_recommends_badge: true,\n              //Show photos attached to reviews\n              enable_photos: true,\n              //Show videos attached to reviews\n              enable_videos: true,\n              //Show when review was written\n              enable_review_date: true,\n              //Hide reviews written by the same customer (This may occur when customer reviews multiple products)\n              disable_same_customer: true,\n              //Minimum star rating\n              min_review_percent: 4,\n              //Show 3rd party review source\n              third_party_source: true,\n              //Hide reviews without comments (still shows if review has a photo)\n              hide_empty_reviews: true,\n              //Show product name\n              enable_product_name: true,\n              //Show only reviews which have specific tags (multiple comma separated tags allowed)\n              tags: \"\",\n              //Show branch, only one input\n              branch: \"\",\n              enable_branch_name: false,\n            },\n            popups: {\n              //Make review items clickable (When they are clicked, a popup appears with more information about a customer and review)\n              enable_review_popups:  true,\n              //Show \"was this review helpful\" buttons\n              enable_helpful_buttons: true,\n              //Show how many times review was upvoted as helpful \n              enable_helpful_count: true,\n              //Show share buttons\n              enable_share_buttons: true,\n            },\n          },\n          styles:{\n            //Base font size is a reference size for all text elements. When base value gets changed, all TextHeading and TexBody elements get proportionally adjusted.\n            '--base-font-size': '16px',\n            '--base-maxwidth':'100%',\n\n            //Logo styles:\n            '--reviewsio-logo-style':'var(--logo-normal)',\n\n            //Star styles:\n            '--common-star-color':'#AB9662',\n            '--common-star-disabled-color':' rgba(0,0,0,0.25)',\n            '--medium-star-size':' 22px',\n            '--small-star-size':'19px', //Modal\n            '--x-small-star-size':'16px',\n            '--x-small-star-display':'inline-flex',\n\n            //Header styles:\n            '--header-order':'1',\n            '--header-width':'160px',\n            '--header-bg-start-color':'transparent',\n            '--header-bg-end-color':'transparent',\n            '--header-gradient-direction':'135deg',\n            '--header-padding':'0.5em',\n            '--header-border-width':'0px',\n            '--header-border-color':'rgba(0,0,0,0.1)',\n            '--header-border-radius':'0px',\n            '--header-shadow-size':'0px',\n            '--header-shadow-color':'rgba(0, 0, 0, 0.1)',\n\n            //Header content styles:\n            '--header-star-color':'inherit',\n            '--header-disabled-star-color':'inherit',\n            '--header-heading-text-color':'inherit',\n            '--header-heading-font-size':'inherit',\n            '--header-heading-font-weight':'inherit',\n            '--header-heading-line-height':'inherit',\n            '--header-heading-text-transform':'inherit',\n            '--header-subheading-text-color':'inherit',\n            '--header-subheading-font-size':'inherit',\n            '--header-subheading-font-weight':'inherit',\n            '--header-subheading-line-height':'inherit',\n            '--header-subheading-text-transform':'inherit',\n\n            //Review item styles:\n            '--item-maximum-columns':'5',//Must be 3 or larger\n            '--item-background-start-color':'transparent',\n            '--item-background-end-color':'transparent',\n            '--item-gradient-direction':'135deg',\n            '--item-padding':'0.5em',\n            '--item-border-width':'0px',\n            '--item-border-color':'rgba(0,0,0,0.1)',\n            '--item-border-radius':'0px',\n            '--item-shadow-size':'0px',\n            '--item-shadow-color':'rgba(0,0,0,0.1)',\n\n            //Heading styles:\n            '--heading-text-color':' #0E1311',\n            '--heading-text-font-weight':' 600',\n            '--heading-text-font-family':' inherit',\n            '--heading-text-line-height':' 1.4',\n            '--heading-text-letter-spacing':'0',\n            '--heading-text-transform':'none',\n\n            //Body text styles:\n            '--body-text-color':' #0E1311',\n            '--body-text-font-weight':'400',\n            '--body-text-font-family':' inherit',\n            '--body-text-line-height':' 1.4',\n            '--body-text-letter-spacing':'0',\n            '--body-text-transform':'none',\n\n            //Scroll button styles:\n            '--scroll-button-icon-color':'#0E1311',\n            '--scroll-button-icon-size':'24px',\n            '--scroll-button-bg-color':'transparent',\n\n            '--scroll-button-border-width':'0px',\n            '--scroll-button-border-color':'rgba(0,0,0,0.1)',\n\n            '--scroll-button-border-radius':'60px',\n            '--scroll-button-shadow-size':'0px',\n            '--scroll-button-shadow-color':'rgba(0,0,0,0.1)',\n            '--scroll-button-horizontal-position':'0px',\n            '--scroll-button-vertical-position':'0px',\n\n            //Badge styles:\n            '--badge-icon-color':'#ab9662',\n            '--badge-icon-font-size':'15px',\n            '--badge-text-color':'#0E1311',\n            '--badge-text-font-size':'inherit',\n            '--badge-text-letter-spacing':'inherit',\n            '--badge-text-transform':'inherit',\n\n            //Author styles:\n            '--author-font-size':'inherit',\n            '--author-font-weight':'inherit',\n            '--author-text-transform':'inherit',\n\n            //Product photo or review photo styles:\n            '--photo-video-thumbnail-size':'60px',\n            '--photo-video-thumbnail-border-radius':'0px',\n\n            //Popup styles:\n            '--popup-backdrop-color':'rgba(0,0,0,0.75)',\n            '--popup-color':'#ffffff',\n            '--popup-star-color':'inherit',\n            '--popup-disabled-star-color':'inherit',\n            '--popup-heading-text-color':'inherit',\n            '--popup-body-text-color':'inherit',\n            '--popup-badge-icon-color':'inherit',\n            '--popup-badge-icon-font-size':'19px',\n            '--popup-badge-text-color':'inherit',\n            '--popup-badge-text-font-size':'14px',\n            '--popup-border-width':'0px',\n            '--popup-border-color':'rgba(0,0,0,0.1)',\n            '--popup-border-radius':'0px',\n            '--popup-shadow-size':'0px',\n            '--popup-shadow-color':'rgba(0,0,0,0.1)',\n            '--popup-icon-color':'#0E1311',\n\n            //Tooltip styles:\n            '--tooltip-bg-color':'#0E1311',\n            '--tooltip-text-color':'#ffffff',\n          },\n        });\n\n    </script>\n<hr>"
+      }
+    },
+    "custom_html_section_HWXj97": {
+      "type": "custom-html-section",
+      "name": "Custom HTML",
+      "settings": {
+        "custom_html": "<style>\n/*Custom override styles*/\n#lipscore-service-review-list {\n    padding: 0 5rem 20px;\n    overflow: hidden;\n    position: relative;\n    -webkit-overflow-scrolling: touch; \n  }\n  \n  #lipscore-service-review-list .lipscore-review-list-box-container {\n    display: flex;\n    position: relative;\n    will-change: transform; \n    width: max-content;\n    cursor: grab;\n    user-select: none;\n    transition: transform 0.1s ease-out;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-list-box-container:active {\n    cursor: grabbing;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-box {\n    flex: 0 0 400px;\n    height: auto;\n    margin: 0 10px;\n    padding: 20px;\n    background-color: #f2f2f2;\n    border-radius: 8px;\n    display: flex;\n    flex-direction: column;\n    transition: transform 0.3s ease, box-shadow 0.3s ease;\n    box-shadow: -4px 4px 10px rgba(0, 0, 0, 0.1);\n    backface-visibility: hidden;\n    will-change: transform;\n  }\n  \n  /* Pause animation on hover */\n  #lipscore-service-review-list:hover .lipscore-review-list-box-container {\n    animation-play-state: paused;\n  }\n  \n  #lipscore-service-review-list:active {\n    cursor: grabbing;\n  }\n  \n  #lipscore-service-review-list::-webkit-scrollbar {\n    display: none;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-info-wrapper {\n    display: flex;\n    flex-direction: column;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-creation-info {\n    display: flex;\n    flex-direction: column;\n    align-items: flex-start;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-author {\n    font-size: 14px;\n    color: #555;\n    font-weight: normal;\n    margin-right: 5px;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-date {\n    font-size: 16px;\n    font-weight: bold;\n    color: #555;\n    margin-top: 15px;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-rating-stars-wrapper {\n    margin-top: 10px;\n  }\n  \n  #lipscore-service-review-list .lipscore-rating-star {\n    width: 16px;\n    height: 16px;\n    margin-right: 2px;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-content {\n    margin-top: 15px;\n  }\n  \n  #lipscore-service-review-list .lipscore-review-text {\n    font-size: 16px;\n    line-height: 1.4;\n    color: #000;\n    font-weight: normal;\n  }\n  \n  #lipscore-service-review-list .lipscore-show-review-original-text-btn {\n    font-size: 12px;\n    color: #555;\n    font-weight: 300;\n    margin-top: 15px;\n    background: none;\n    border: none;\n    padding: 0;\n    cursor: pointer;\n    text-align: left;\n  }\n  \n  .lipscore-service-review-badge-small-short.lipscore-no-border,\n  .lipscore-service-review-badge-small-long.lipscore-no-border {\n    padding: 0 3rem;\n  }\n  \n  .lipscore-real-reviews-badge-container {\n      text-align: end;\n      margin: 5px 0 15px 0;\n  }\n  \n  .lipscore-real-reviews-badge-right {\n      display: inline-block;\n  }\n  \n  #lipscore-service-review-list .lipscore-text-muted.lipscore-review-info-delim,\n  #lipscore-service-review-list .lipscore-visually-hidden,\n  #lipscore-service-review-list\n    .lipscore-review-content-wrapper\n    > *:not(.lipscore-review-text),\n  #lipscore-service-review-list .lipscore-review-footer,\n  #lipscore-service-review-list .lipscore-review-media,\n  #lipscore-service-review-list .lipscore-review-reply,\n  #lipscore-service-review-list .lipscore-review-footer-wrapper,\n  #lipscore-service-review-list .lipscore-review-vote-wrapper,\n  #lipscore-service-review-list .lipscore-review-flag-wrapper,\n  #lipscore-service-review-list .lipscore-review-imported-wrapper,\n  #lipscore-service-review-list .lipscore-widget-lang,\n  #lipscore-service-review-list .lipscore-paginator {\n    display: none !important;\n  }\n  \n  @media (max-width: 768px) {\n    #lipscore-service-review-list {\n      padding: 0 15px 20px;\n      height: auto;\n      overflow-x: hidden;\n    }\n  \n    #lipscore-service-review-list .lipscore-review-list-box-container {\n      display: flex;\n      flex-wrap: nowrap;\n      transition: transform 0.3s ease;\n      width: 100%;\n    }\n  \n    #lipscore-service-review-list .lipscore-review-box {\n      flex: 0 0 calc(100% - 40px);\n      width: calc(100% - 40px);\n      margin: 0 20px;\n      padding: 15px;\n    }\n      \n      .lipscore-service-review-badge-small-short.lipscore-no-border, .lipscore-service-review-badge-small-long.lipscore-no-border {\n      padding: 0;\n          width: 100%;\n          text-align:center;\n  }\n      \n      .lipscore-real-reviews-badge-container {\n          text-align: center;\n      }\n  }\n</style>\n\n<div id=\"lipscore-service-review-list\"></div>\n\n<script>\nclass InfiniteSlider {\n  constructor(containerSelector, options = {}) {\n    this.container = document.querySelector(containerSelector);\n    if (!this.container) {\n      console.error('Container element not found.');\n      return;\n    }\n\n    this.reviews = this.container.innerHTML;\n    this.isMobile = this.checkIfMobile();\n    this.options = Object.assign(\n      {\n        speed: 50, // Pixels per second for auto-scroll\n        slideSelector: '.lipscore-review-box',\n        autoScroll: !this.isMobile, // Set initial autoScroll based on mobile status\n      },\n      options\n    );\n    this.totalWidth = 0;\n    this.slideWidth = 0;\n    this.currentPosition = 0;\n    this.isDragging = false;\n    this.isHovering = false;\n    this.isContainerVisible = true;\n    this.isPageVisible = true;\n    this.animationFrameId = null;\n    this.lastTimestamp = 0;\n\n    this.init();\n  }\n\n  // Update this method to only update isMobile and return the value\n  updateMobileStatus() {\n    this.isMobile = this.checkIfMobile();\n    return this.isMobile;\n  }\n\n  // Add this method to check if the device is mobile\n  checkIfMobile() {\n    return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(\n      navigator.userAgent\n    );\n  }\n\n  // Initialize slider\n  init() {\n    this.updateContent();\n    this.initObservers();\n    this.bindEvents();\n    this.startAnimation();\n  }\n\n  // Update content for infinite scroll\n  updateContent() {\n    this.container.innerHTML = this.reviews + this.reviews;\n\n    // Cache total width and slide width\n    this.totalWidth = this.container.scrollWidth;\n    const slide = this.container.querySelector(this.options.slideSelector);\n    if (slide) {\n      const slideStyles = window.getComputedStyle(slide);\n      this.slideWidth =\n        slide.offsetWidth +\n        parseFloat(slideStyles.marginLeft) +\n        parseFloat(slideStyles.marginRight);\n    }\n  }\n\n  // Update position for infinite scrolling\n  updatePosition() {\n    if (this.currentPosition >= this.totalWidth / 2) {\n      this.currentPosition -= this.totalWidth / 2;\n    } else if (this.currentPosition < 0) {\n      this.currentPosition += this.totalWidth / 2;\n    }\n    this.container.style.transform = `translateX(${-this.currentPosition}px)`;\n  }\n\n  // Animation step function\n  step(timestamp) {\n    const progress = timestamp - this.lastTimestamp;\n    this.lastTimestamp = timestamp;\n\n    // Only auto-scroll if it's not a mobile device and other conditions are met\n    if (\n      !this.isMobile &&\n      !this.isDragging &&\n      !this.isHovering &&\n      this.isContainerVisible &&\n      this.isPageVisible &&\n      this.options.autoScroll\n    ) {\n      this.currentPosition += (progress * this.options.speed) / 1000;\n      this.updatePosition();\n    }\n\n    this.animationFrameId = requestAnimationFrame(this.step.bind(this));\n  }\n\n  // Start the animation loop\n  startAnimation() {\n    this.lastTimestamp = performance.now();\n    this.animationFrameId = requestAnimationFrame(this.step.bind(this));\n  }\n\n  // Handle dragging\n  startDragging(e) {\n    e.preventDefault();\n    this.isDragging = true;\n    this.startX = e.type.includes('mouse') ? e.pageX : e.touches[0].pageX;\n    this.scrollLeft = this.currentPosition;\n    this.container.style.cursor = 'grabbing';\n    this.container.style.transition = 'none';\n  }\n\n  stopDragging() {\n    if (!this.isDragging) return;\n    this.isDragging = false;\n    this.container.style.cursor = 'grab';\n    this.container.style.transition = 'transform 0.3s ease-out';\n\n    const slideIndex = Math.round(this.currentPosition / this.slideWidth);\n    this.currentPosition = slideIndex * this.slideWidth;\n    this.updatePosition();\n  }\n\n  drag(e) {\n    if (!this.isDragging) return;\n    e.preventDefault();\n    const x = e.type.includes('mouse') ? e.pageX : e.touches[0].pageX;\n    const sensitivity = this.isMobile ? 2 : 1;\n    const walk = (x - this.startX) * sensitivity;\n    this.currentPosition = this.scrollLeft - walk;\n    this.updatePosition();\n  }\n\n  // Handle resize event with debounce\n  resizeHandler() {\n    clearTimeout(this.resizeTimeout);\n    this.resizeTimeout = setTimeout(() => {\n      const wasMobile = this.isMobile;\n      const isMobileNow = this.updateMobileStatus();\n      if (wasMobile !== isMobileNow) {\n        this.options.autoScroll = !isMobileNow;\n      }\n      this.updateContent();\n      this.updatePosition();\n    }, 250);\n  }\n\n  // Initialize observers for visibility and DOM mutations\n  initObservers() {\n    // Intersection Observer for container visibility\n    const observerOptions = {\n      root: null,\n      threshold: 0,\n    };\n    this.intersectionObserver = new IntersectionObserver((entries) => {\n      entries.forEach((entry) => {\n        if (entry.target === this.container) {\n          this.isContainerVisible = entry.isIntersecting;\n        }\n      });\n    }, observerOptions);\n    this.intersectionObserver.observe(this.container);\n\n    // Page visibility API\n    document.addEventListener('visibilitychange', () => {\n      this.isPageVisible = !document.hidden;\n    });\n  }\n\n  // Bind all necessary events\n  bindEvents() {\n    // Drag events\n    this.container.addEventListener('mousedown', this.startDragging.bind(this));\n    this.container.addEventListener(\n      'touchstart',\n      this.startDragging.bind(this),\n      {\n        passive: false,\n      }\n    );\n    document.addEventListener('mousemove', this.drag.bind(this));\n    document.addEventListener('touchmove', this.drag.bind(this), {\n      passive: false,\n    });\n    document.addEventListener('mouseup', this.stopDragging.bind(this));\n    document.addEventListener('touchend', this.stopDragging.bind(this));\n\n    // Hover events\n    this.container.addEventListener(\n      'mouseenter',\n      () => (this.isHovering = true)\n    );\n    this.container.addEventListener(\n      'mouseleave',\n      () => (this.isHovering = false)\n    );\n\n    // Window resize\n    window.addEventListener('resize', this.resizeHandler.bind(this));\n  }\n\n  // Cleanup event listeners and observers\n  cleanup() {\n    cancelAnimationFrame(this.animationFrameId);\n\n    this.container.removeEventListener(\n      'mousedown',\n      this.startDragging.bind(this)\n    );\n    this.container.removeEventListener(\n      'touchstart',\n      this.startDragging.bind(this),\n      {\n        passive: false,\n      }\n    );\n    document.removeEventListener('mousemove', this.drag.bind(this));\n    document.removeEventListener('touchmove', this.drag.bind(this), {\n      passive: false,\n    });\n    document.removeEventListener('mouseup', this.stopDragging.bind(this));\n    document.removeEventListener('touchend', this.stopDragging.bind(this));\n\n    window.removeEventListener('resize', this.resizeHandler.bind(this));\n\n    document.removeEventListener(\n      'visibilitychange',\n      this.visibilityChangeHandler\n    );\n\n    this.intersectionObserver.unobserve(this.container);\n  }\n}\n\ndocument.addEventListener('DOMContentLoaded', function () {\n  let currentContainer = null;\n  let slider = null; // Declare the slider variable at the correct scope\n\n  // Initialize slider function\n  function initializeSlider(container) {\n    if (slider) {\n      // Clean up the previous slider if it exists\n      slider.cleanup();\n    }\n    slider = new InfiniteSlider(container, {\n      speed: 50, // Custom speed\n    });\n  }\n\n  // MutationObserver to detect changes in the DOM\n  const observer = new MutationObserver((mutations) => {\n    const newContainer = document.querySelector(\n      '#lipscore-service-review-list .lipscore-review-list-box-container'\n    );\n    if (newContainer && newContainer !== currentContainer) {\n      if (currentContainer) {\n        if (slider) slider.cleanup(); // Clean up the previous slider before re-initializing\n      }\n      currentContainer = newContainer;\n      initializeSlider('#lipscore-service-review-list .lipscore-review-list-box-container'); // Initialize the slider\n    }\n  });\n\n  // Start observing the document body for changes\n  observer.observe(document.body, {\n    childList: true,\n    subtree: true,\n  });\n});\n</script>"
+      }
+    },
+    "eq_hp_review_aMDbqi": {
+      "type": "eq-hp-review",
+      "disabled": true,
+      "settings": {
+        "review_line": "<p>Rated <strong>4.64</strong> based on <strong>1,800+</strong> reviews</p>",
+        "heading": "What Our Customers Are Saying",
+        "text": "<p>Read the latest reviews from our happy customers.</p>",
+        "button_text": "shop now",
+        "button_link": "shopify://collections/all",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "eq_09_customer_review_9iPG8D": {
+      "type": "eq-09-customer-review",
+      "blocks": {
+        "review_UC3zw4": {
+          "type": "review",
+          "settings": {
+            "reviewer_image": "shopify://shop_images/Discoverybox.jpg",
+            "reviewer_heading": "Eczema Discovery Box",
+            "reviewer_comment": "Excellent idea. Medication that works perfectly for one person can inflame another's skin condition. In the past I have had to discard creams recommended by others. The range of small packs in the box allows one to find something to soothe your own individual skin before making a full-size purchase.",
+            "reviewer_name": "Alan Vowles",
+            "reviewer_verified_text": "Verified Customer"
+          }
+        },
+        "review_fxqMUy": {
+          "type": "review",
+          "settings": {
+            "reviewer_image": "shopify://shop_images/our-customers-saying-img1.jpg",
+            "reviewer_heading": "PJ Bottom in Swedish Blue Trim SML",
+            "reviewer_comment": "“My daughter has atopic excema, her legs are the worst area for scratching during the night. So far the pj bottom have proven to be comfortable  for her. They wash really well at 60 to. Although a little expensive I will try anything to help with her skin.”",
+            "reviewer_name": "Clare Crabtree.",
+            "reviewer_verified_text": "Verified Customer"
+          }
+        },
+        "review_r6Ykaq": {
+          "type": "review",
+          "settings": {
+            "reviewer_image": "shopify://shop_images/our-customers-saying-img2.jpg",
+            "reviewer_heading": "Long Sleeve Nightie In Forget-Me-Not Flower Print Small / Forget-Me-Not",
+            "reviewer_comment": "“I work as a palliative nurse and see many patients at home at the end of life. People are often in nightclothes that are difficult to take off and put on when being nursed in bed.  I bought 2 of these nightdresses for my 95 year old mother and they have been perfect for the Winter. They still look new. I realised today, how easy these nighties are to get on and off without stressing the patient”",
+            "reviewer_name": "Caroline",
+            "reviewer_verified_text": "Verified Customer"
+          }
+        },
+        "review_EjLXgP": {
+          "type": "review",
+          "settings": {
+            "reviewer_image": "shopify://shop_images/our-customers-saying-img3.jpg",
+            "reviewer_heading": "Cotton Arm Sleeves - 100% Organic",
+            "reviewer_comment": "“I discovered Eczema Clothing  company while browsing  the internet for clothining which would ACTUALLY help  with my  extremely eczema prone skin.  These cotton arm sleeves  have proved to be a great relief  when worn under cardigans  and coats . Will certainly be  visiting this site again👍”",
+            "reviewer_name": "Elizabeth Adamson",
+            "reviewer_verified_text": "Verified Customer"
+          }
+        },
+        "review_9KCPbp": {
+          "type": "review",
+          "settings": {
+            "reviewer_image": "shopify://shop_images/our-customers-saying-img4.jpg",
+            "reviewer_heading": "Long Sleeve Nightie In Forget-Me-Not Flower Print Small / Forget-Me-Not",
+            "reviewer_comment": "“I work as a palliative nurse and see many patients at home at the end of life. People are often in nightclothes that are difficult to take off and put on when being nursed in bed.  I bought 2 of these nightdresses for my 95 year old mother and they have been perfect for the Winter. They still look new. I realised today, how easy these nighties are to get on and off without stressing the patient”",
+            "reviewer_name": "Caroline",
+            "reviewer_verified_text": "Verified Customer"
+          }
+        },
+        "review_zHHCXA": {
+          "type": "review",
+          "settings": {
+            "reviewer_image": "shopify://shop_images/our-customers-saying-img1.jpg",
+            "reviewer_heading": "PJ Bottom in Swedish Blue Trim SML",
+            "reviewer_comment": "“My daughter has atopic excema, her legs are the worst area for scratching during the night. So far the pj bottom have proven to be comfortable  for her. They wash really well at 60 to. Although a little expensive I will try anything to help with her skin.”",
+            "reviewer_name": "Clare Crabtree.",
+            "reviewer_verified_text": "Verified Customer"
+          }
+        }
+      },
+      "block_order": [
+        "review_UC3zw4",
+        "review_fxqMUy",
+        "review_r6Ykaq",
+        "review_EjLXgP",
+        "review_9KCPbp",
+        "review_zHHCXA"
+      ],
+      "disabled": true,
+      "settings": {
+        "review_line": "<p>Rated <strong>4.64</strong> based on <strong>1,800+</strong> reviews</p>",
+        "heading": "What Our Customers Are Saying",
+        "text": "<p>Read the latest reviews from our happy customers.</p>",
+        "button_text": "shop now",
+        "button_link": "shopify://pages/trade-in",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "eq_10_clothing_trade_F4jpwJ": {
+      "type": "eq-10-clothing-trade",
+      "blocks": {
+        "text_TrCnCV": {
+          "type": "text",
+          "settings": {
+            "heading": "<b>No</b> bother",
+            "text": "<p>No need for photos or approvals</p>"
+          }
+        },
+        "text_aiEARX": {
+          "type": "text",
+          "settings": {
+            "heading": "<b>No</b> Quibble",
+            "text": "<p>Pricing that’s easy, clear and fair</p>"
+          }
+        },
+        "text_XCrJU9": {
+          "type": "text",
+          "settings": {
+            "heading": "<b>No</b> Charges",
+            "text": "<p>Free postage when sending us Trade In’s</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_TrCnCV",
+        "text_aiEARX",
+        "text_XCrJU9"
+      ],
+      "disabled": true,
+      "settings": {
+        "desk_image": "shopify://shop_images/eczema-clothing-trade-image.png",
+        "mob_image": "shopify://shop_images/eczema-clothing-trade-image-mobile.png",
+        "trade_logo": "shopify://shop_images/trade-logo.png",
+        "sec_heading": "Eczema Clothing Trade in",
+        "text": "<p>Trade in your unwanted Eczema Clothing for shopping credits and we'll make sure it goes to a good home. Nothing you send us will end up in landfill or be sent overseas.</p>",
+        "button_text": "click here for more info",
+        "button_url": "shopify://pages/trade-in",
+        "review_line": "<p>Rated <strong>4.64</strong> based on <strong>1,800+</strong> Reviews</p>"
+      }
+    },
+    "eq_11_faq_UU86UA": {
+      "type": "eq-11-faq",
+      "blocks": {
+        "faq_AnaXdw": {
+          "type": "faq",
+          "settings": {
+            "question": "What fit or size of clothing should I buy that is best for eczema?",
+            "answer": "<p>Sensitive skin and areas of eczema benefit from being covered and kept at a constant temperature. If a garment is loose, the fabric will move over the skin during movement and any rough areas of eczema will catch on the fabric and cause discomfort. Wearing clothing that is too big creates folds in the fabric that make some areas hotter (and itchier) than others and uncomfortable to sit or lie on.</p><p>The fit should allow unhindered movement and be fairly close-fitting without being tight. Beware skin-on-skin contact within the garment, especially under the arms or between the legs if the gusset is too low.</p>"
+          }
+        },
+        "faq_AHKxA6": {
+          "type": "faq",
+          "settings": {
+            "question": "Will I get hot in your eczema nightwear?",
+            "answer": "<p>Adults or children with severe eczema need to be kept as cool as possible - extra heat produces extra itching. For anyone with severe eczema, we do not recommend using duvets with our nightwear. It is usually sufficient to have a cotton sheet and maybe a light cotton blanket.</p><p>We recommend keeping a set of nightwear and a spare pillowcase (and for kids a bedtime toy) in a bag in the fridge to be cooling/soothing at bedtime. Older children enjoy being 'in charge' of their eczema and often respond well to having a spare top with integral mittens in the fridge that they can help themselves to when they are having an itchy period.</p>"
+          }
+        },
+        "faq_7DJrTh": {
+          "type": "faq",
+          "settings": {
+            "question": "Which fabric is best for eczema?",
+            "answer": "<p>The best-known eczema-friendly fabrics are organic cotton, silk, Tencel and bamboo. These natural fabrics are soft, breathable, and hypoallergenic, not to mention better for the environment. These are all smooth fabrics that do not have harsh textile fibres, which can prickle sensitive skin and cause physical irritation.</p>"
+          }
+        },
+        "faq_j9M3Te": {
+          "type": "faq",
+          "settings": {
+            "question": "What washing powder should I use?",
+            "answer": "<p>Choosing the right washing powder for your clothes is crucial. Ensure it is non-biological, SLS-free and ideally has the Allergy UK seal of approval.</p><p>Contact irritation occurs when the skin gets irritated by a product or fragrance. This can lead to itching which further aggravates the skin barrier. SLS (sodium lauryl sulphate) is a detergent that makes many products ‘froth’. It is found in many washing powders, shampoos, soaps, shower gels and cleaning products. It breaks down oils, disrupting and drying the skin barrier in sensitive skin and is best avoided by eczema sufferers.</p><p>Stronger fragranced products and those that contain dyes can also irritate. Choose a washing powder or liquid with the Allergy UK seal of approval, awarded to products with reduced allergen content that have been dermatologically tested.</p><p>We also recommend drying clothes and bedding inside if you (or your child) have a pollen allergy or a tendency towards hay fever.</p>"
+          }
+        },
+        "faq_PLynxM": {
+          "type": "faq",
+          "settings": {
+            "question": "Is it ok to have a bath before I put my eczema nightwear on?",
+            "answer": "<p>Consider bathing in the morning in warm (not hot) water. Moving from a warm bath to a cold bed (i.e. changes in temperature) makes the skin itchier and can disrupt sleep, making it best avoided just before bed.</p><p>Whenever you have baths, try to keep the bathroom warm so that you (or your child) aren’t stepping out of warm water into a cold environment when getting in or out of the bath.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_AnaXdw",
+        "faq_AHKxA6",
+        "faq_7DJrTh",
+        "faq_j9M3Te",
+        "faq_PLynxM"
+      ],
+      "settings": {
+        "heading": "Frequently Asked Questions",
+        "text": "<p>Our in-depth FAQ here to answer your questions.</p>",
+        "btn_text": "View More",
+        "btn_url": "shopify://pages/faqs"
+      }
+    },
+    "eq_12_banner_v2_UQCmwR": {
+      "type": "eq-12-banner-v2",
+      "blocks": {
+        "text_CP8Bhf": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Reduces itching and allergic reactions</p>"
+          }
+        },
+        "text_JJXKxx": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Feel more comfortable during the day, get better sleep at night</p>"
+          }
+        },
+        "text_939dX3": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Specially designed or chosen for sensitive skin</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_CP8Bhf",
+        "text_JJXKxx",
+        "text_939dX3"
+      ],
+      "settings": {
+        "list-style": "bullet-point",
+        "desk_image": "shopify://shop_images/banner_new.jpg",
+        "mob_image": "shopify://shop_images/banner_new.jpg",
+        "review_line": "<p>Rated <strong>4.64</strong> based on<strong> 2000+</strong> reviews</p>",
+        "heading": "Are you ready to say goodbye to itchy discomfort?",
+        "subheading": "We’ve looked far and wide in our search to find clothing that helps people with itchy skin...",
+        "button_text": "Shop Now",
+        "button_link": "shopify://collections/all"
+      }
+    },
+    "eq_05_how_it_work_r9WyVd": {
+      "type": "eq-05-how-it-work",
+      "blocks": {
+        "step_nhiHdU": {
+          "type": "step",
+          "settings": {
+            "image": "shopify://shop_images/new-step-3.png",
+            "heading": "<b>Find Clothes That Will</b> Help You",
+            "text": "<p>Itch less and sleep better with our range of super soft, soothing clothing.</p>"
+          }
+        },
+        "step_gUq7Rc": {
+          "type": "step",
+          "settings": {
+            "image": "shopify://shop_images/new-step-2.png",
+            "heading": "<b>Get Fast and</b> Secure Delivery",
+            "text": "<p>Our UK-tracked deliveries usually take between 2-3 days to reach your door. Orders over £60 get free delivery in the UK.</p>"
+          }
+        },
+        "step_C3K6BK": {
+          "type": "step",
+          "settings": {
+            "image": "shopify://shop_images/how-it-work-3.png",
+            "heading": "<b>Enjoy A New Level</b> of Comfort",
+            "text": "<p>And join our community who've given us over 1000 + 5-star reviews.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "step_nhiHdU",
+        "step_gUq7Rc",
+        "step_C3K6BK"
+      ],
+      "settings": {
+        "sec_heading": "Here’s How It Works In 3 Simple Steps",
+        "preheading": ""
+      }
+    },
+    "eq_13_our_blog_RfkBiq": {
+      "type": "eq-13-our-blog",
+      "blocks": {
+        "article_Bjhp8C": {
+          "type": "article",
+          "settings": {
+            "blog_image": "shopify://shop_images/blog-image1.webp",
+            "article": "eczema-mental-health/mental-health-and-eczema-how-your-skin-can-affect-your-mind"
+          }
+        },
+        "article_DLTTAN": {
+          "type": "article",
+          "settings": {
+            "blog_image": "shopify://shop_images/blog-image2.webp",
+            "article": "allergies-eczema-triggers/is-itchy-skin-a-lingering-symptom-of-long-covid"
+          }
+        },
+        "article_z4Hxrn": {
+          "type": "article",
+          "settings": {
+            "blog_image": "shopify://shop_images/blog-image3.webp",
+            "article": "clothing-for-eczema/why-are-natural-fabrics-good-for-sensitive-skin-and-eczema"
+          }
+        },
+        "article_miEGJe": {
+          "type": "article",
+          "settings": {
+            "blog_image": "shopify://shop_images/blog-image4.webp",
+            "article": "allergies-eczema-triggers/allergy-friendly-gardening-top-tips-for-an-itch-free-spring"
+          }
+        }
+      },
+      "block_order": [
+        "article_Bjhp8C",
+        "article_DLTTAN",
+        "article_z4Hxrn",
+        "article_miEGJe"
+      ],
+      "settings": {
+        "heading": "Read Our Blogs",
+        "text": "<p>For exclusive insights, tips and advice on skincare relief and reducing eczema irritation.</p>"
+      }
+    },
+    "171991240200592018": {
+      "type": "apps",
+      "blocks": {
+        "instafeed_app_block_hJGBMn": {
+          "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
+          "settings": {
+            "title": "",
+            "title_color": "",
+            "title_size_v2": 0,
+            "alignment": "center",
+            "instafeed_margin_top": 0,
+            "instafeed_margin_bottom": 0,
+            "instafeed_margin_sides": 0,
+            "show_instagram_link": false,
+            "link_alignment": "left",
+            "link_color": "#000000",
+            "background_color": "",
+            "feed_id": "",
+            "html_area": ""
+          }
+        }
+      },
+      "block_order": [
+        "instafeed_app_block_hJGBMn"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "eq_14_instagram_zgxm7H": {
+      "type": "eq-14-instagram",
+      "settings": {
+        "heading": "Join Our Instagram Family",
+        "text": "<p>Follow us <a href=\"https://www.instagram.com/eczema_clothing/\" target=\"_blank\" title=\"https://www.instagram.com/eczema_clothing/\">@eczema_clothing</a> to see the latest products, enter giveaways and get great tips!</p>"
+      }
+    },
+    "eq_15_newsletter_tPpKiw": {
+      "type": "eq-15-newsletter",
+      "settings": {
+        "heading": "Get 10% off your first order <span> - Sign up here</span>",
+        "text": "You’ll also get exclusive access to top tips, advice and support, plus first dibs on offers, competitions and new products."
+      }
+    },
+    "eq_hp_review_KeVGJm": {
+      "type": "eq-hp-review",
+      "disabled": true,
+      "settings": {
+        "review_line": "",
+        "heading": "",
+        "text": "",
+        "button_text": "shop now",
+        "button_link": "",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    }
+  },
+  "order": [
+    "eq_01_usp_aQ3wcc",
+    "eq_02_banner_g8idWw",
+    "eq_02_banner_VUWt39",
+    "eq_02_banner_slideshow_i6AWCm",
+    "eq_banner_carousel_PUDBU9",
+    "eq_03_featured_icon_yp3Nte",
+    "eq_03_featured_icon_rFGTwH",
+    "eq_04_shop_by_category_7bRyVK",
+    "eq_06_video_VVDUz9",
+    "eq_04_shop_by_category_kYgQae",
+    "eq_08_bestselling_products_dY9c6m",
+    "eq_07_our_clothes_4GXXTQ",
+    "custom_html_section_VAKQP6",
+    "custom_html_section_HWXj97",
+    "eq_hp_review_aMDbqi",
+    "eq_09_customer_review_9iPG8D",
+    "eq_10_clothing_trade_F4jpwJ",
+    "eq_11_faq_UU86UA",
+    "eq_12_banner_v2_UQCmwR",
+    "eq_05_how_it_work_r9WyVd",
+    "eq_13_our_blog_RfkBiq",
+    "171991240200592018",
+    "eq_14_instagram_zgxm7H",
+    "eq_15_newsletter_tPpKiw",
+    "eq_hp_review_KeVGJm"
+  ]
+}

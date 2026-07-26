@@ -1,0 +1,241 @@
+<!-- eq-choose-us section start  -->
+{{ 'eq-choose-us.css' | asset_url | stylesheet_tag }}
+{% if product.vendor == 'Cotton Comfort' %}
+<section class="eq-choose-us">
+    <div class="eq-choose-us__top-shape">
+        <img data-src="{{ 'eq-choose-us-shape1.png' | file_img_url: 'master' }}" alt="Top Shaap" class="lazyload">
+    </div>
+    <div class="eq-choose-us__bottom-shape">
+        <img data-src="{{ 'eq-choose-us-shape2.png' | file_img_url: 'master' }}" alt="Top Shaap" class="lazyload">
+    </div>
+    <div class="cus-container">
+        <div class="eq-choose-us__title">
+            {% if product.metafields.preheading.sec02 != blank %}
+            <h4>{{product.metafields.preheading.sec02}}</h4>
+            {% else %}
+            <h4>{{ section.settings.pre_heading }}</h4>
+            {% endif %}
+            {% if product.metafields.heading.sec02 != blank %}
+            <h2>{{product.metafields.heading.sec02}}</h2>
+            {% else %}
+            <h2>{{ section.settings.main_heading }}</h2>
+            {% endif %}
+        </div>
+        <div class="eq-choose-us__box">
+            <div class="eq-choose-us__box-header">
+                <div class="item"></div>
+                {% if product.metafields.logo.sec02 != blank %}
+                <div class="item">
+                    <figure>
+                        <img src="{{ product.metafields.logo.sec02 }}" alt="Choose Us Img">
+                    </figure>
+                </div>
+                {% else %}
+                {% if section.settings.eczema_logo != blank %}
+                <div class="item">
+                    <figure>
+                        <img src="{{ section.settings.eczema_logo | img_url: 'master' }}" alt="Choose Us Img">
+                    </figure>
+                </div>
+                {% endif %}
+                {% endif %}
+               {% if product.metafields.brand_name.sec02 != blank %}
+               <div class="item">
+                <h4>{{ product.metafields.brand_name.sec02 }}</h4>
+               </div>
+               {% else %}
+                {% if section.settings.heading != '' %}
+                <div class="item">
+                    <h4>{{ section.settings.heading }}</h4>
+                </div>
+                {% endif %}
+                {% endif %}
+            </div>
+
+            {% if product.metafields.title.sec02 != blank %}     
+            <div class="eq-choose-us__box-body">
+                {% for value in product.metafields.title.sec02 %}
+                <div class="wrap">
+                    <div class="item">
+                        <div class="item__content">
+                            <p>{{ value }}</p>
+                        </div>
+                    </div> 
+                    {% if product.metafields.eczema_clothing.sec02[forloop.index0] == 'True' %}
+                    <div class="item">
+                        <div class="item__content">
+                            <img src="{{ 'eq-choose-us-checkmark-icon.png' | file_img_url: 'master' }}"
+                                alt="Checkmark Icon">
+                        </div>
+                    </div>
+                    {% else %}
+                    <div class="item">
+                        <div class="item__content">
+                            <img src="{{ 'eq-choose-us-remove-icon.png' | file_img_url: 'master' }}" alt="Remove Icon">
+                        </div>
+                    </div>
+                    {% endif %}
+                    {% if product.metafields.other_brand.sec02[forloop.index0] == 'False' %}
+                    <div class="item">
+                        <div class="item__content">
+                            <img src="{{ 'eq-choose-us-remove-icon.png' | file_img_url: 'master' }}" alt="Remove Icon">
+                           
+                        </div>
+                    </div>
+                    {% else %}
+                    <div class="item">
+                        <div class="item__content">
+                            <img src="{{ 'eq-choose-us-checkmark-icon.png' | file_img_url: 'master' }}"
+                            alt="Checkmark Icon">
+                        </div>
+                    </div>
+                    {% endif %}
+                   
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+           {% if section.blocks.size > 0 %}
+            <div class="eq-choose-us__box-body">
+                {% for block in section.blocks %}
+                <div class="wrap">
+                    <div class="item">
+                        <div class="item__content">
+                            <p>{{ block.settings.text }}</p>
+                        </div>
+                    </div>
+                    {% if block.settings.eczema_clothing == 'true' %}
+                    
+                    <div class="item">
+                        <div class="item__content">
+                            <img src="{{ 'eq-choose-us-checkmark-icon.png' | file_img_url: 'master' }}"
+                                alt="Checkmark Icon">
+                        </div>
+                    </div>
+                    {% else %}
+                    <div class="item">
+                        <div class="item__content">
+                            <img src="{{ 'eq-choose-us-remove-icon.png' | file_img_url: 'master' }}" alt="Remove Icon">
+                        </div>
+                    </div>
+                    {% endif %}
+                    {% if block.settings.other_brand == 'false' %}
+                    <div class="item">
+                        <div class="item__content">
+                            <img src="{{ 'eq-choose-us-remove-icon.png' | file_img_url: 'master' }}" alt="Remove Icon">
+                           
+                        </div>
+                    </div>
+                    {% else %}
+                    <div class="item">
+                        <div class="item__content">
+                            <img src="{{ 'eq-choose-us-checkmark-icon.png' | file_img_url: 'master' }}"
+                            alt="Checkmark Icon">
+                        </div>
+                    </div>
+                    {% endif %}
+                   
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+            {% endif %}
+        </div>
+    </div>
+</section>
+{% endif %}
+<!-- eq-choose-us section END  -->
+
+
+{% schema %}
+{
+    "name":"EQ Difference",
+    "settings":[
+        {
+            "type": "textarea",
+            "id": "main_heading",
+            "label": "Heading",
+            "default": "Here’s What Makes Us Special"
+        },
+        {
+            "type": "textarea",
+            "id": "pre_heading",
+            "label": "Preheading",
+            "default": "Why Choose Us"
+        },
+        {
+            "type": "header",
+            "content": "Eczema Clothing"
+        },
+        {
+            "type": "image_picker",
+            "id": "eczema_logo",
+            "label": "Logo"
+        },
+        {
+            "type": "header",
+            "content": "Other Brand"
+        },
+        {
+            "type": "textarea",
+            "id": "heading",
+            "label": "Heading",
+            "default": "Others"
+        }
+    ],
+    "blocks":[
+       {
+          "type":"information",
+          "name":"Information",
+          "settings":[
+          {
+            "type":"text",
+            "id":"text",
+            "label":"Text"
+         },
+         {
+            "type": "select",
+            "id": "eczema_clothing",
+            "label": "Eczema Clothing",
+            "options": [
+              {
+                "value": "true",
+                "label": "True"
+              },
+              {
+                "value": "false",
+                "label": "False"
+              } 
+            ],
+            "default": "true"
+          },
+          {
+            "type": "select",
+            "id": "other_brand",
+            "label": "Other Brand",
+            "options": [
+              {
+                "value": "true",
+                "label": "True"
+              },
+              {
+                "value": "false",
+                "label": "False"
+              } 
+            ],
+            "default": "true"
+          }
+      ]
+   }
+          
+    ],
+    "presets":[
+       {
+          "name":"EQ 03 Product Difference",
+          "settings":{
+             
+          }
+       }
+    ]
+ }
+{% endschema %}

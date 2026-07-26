@@ -1,0 +1,314 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "default-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "full_width_image_section_X9AVQK": {
+      "type": "full-width-image-section",
+      "custom_css": [
+        "@media (max-width: 767px) {{display: none !important; }}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Relief_for_Hands_That_Need_a_Break_3.png",
+        "image_link": "https://eczemaclothing.com/collections/all?sort=best-selling&pf_t_category=Accessories&page=2",
+        "color_overlay_background": "#ffffff",
+        "color_overlay_text": "#333333",
+        "overlay_title": "",
+        "overlay_text": "",
+        "overlay_url_text_1": "",
+        "overlay_url_1": "",
+        "overlay_url_text_2": "",
+        "overlay_url_2": "",
+        "overlay_url_style": "button_1",
+        "overlay_position_x": 50,
+        "overlay_position_y": 70,
+        "color_label_background": "#ffffff",
+        "color_label_text": "#333333",
+        "show_chevron": true,
+        "product_id_1": "",
+        "chevron_position_1": "right",
+        "label_position_x_1": 20,
+        "label_position_y_1": 30,
+        "product_id_2": "",
+        "chevron_position_2": "right",
+        "label_position_x_2": 80,
+        "label_position_y_2": 50
+      }
+    },
+    "full_width_image_section_zVPm9p": {
+      "type": "full-width-image-section",
+      "custom_css": [
+        "@media screen and (min-width: 750px) {{display: none; }}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/1_2581d2fe-0582-4980-9036-15e94647db55.png",
+        "image_link": "",
+        "color_overlay_background": "#ffffff",
+        "color_overlay_text": "#333333",
+        "overlay_title": "",
+        "overlay_text": "",
+        "overlay_url_text_1": "",
+        "overlay_url_1": "",
+        "overlay_url_text_2": "",
+        "overlay_url_2": "",
+        "overlay_url_style": "button_1",
+        "overlay_position_x": 50,
+        "overlay_position_y": 70,
+        "color_label_background": "#ffffff",
+        "color_label_text": "#333333",
+        "show_chevron": true,
+        "product_id_1": "",
+        "chevron_position_1": "right",
+        "label_position_x_1": 20,
+        "label_position_y_1": 30,
+        "product_id_2": "",
+        "chevron_position_2": "right",
+        "label_position_x_2": 80,
+        "label_position_y_2": 50
+      }
+    },
+    "featured_collection_rxRebB": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Gloves for Eczema and Sensitive Skin",
+        "link_text": "Shop now",
+        "collection": "gloves-sleeves-for-eczema",
+        "show_vendor": false,
+        "enable_carousel": true,
+        "grid": 4,
+        "row_count": 1
+      }
+    },
+    "featured_product_XNLY4H": {
+      "type": "featured-product",
+      "settings": {
+        "product": "eczema-gloves-adult-2-pairs-100-organic-cotton",
+        "description": "<p>Our best selling, multi purpose 100% Organic Cotton gloves - ideal for sore hands and eczema.</p>",
+        "show_vendor": false,
+        "url_style": "button_1",
+        "section_background_colour": "#ced2db",
+        "section_text_colour": "#333333",
+        "enable_video_looping": false,
+        "layout": "image_before"
+      }
+    },
+    "featured_product_Ukq44E": {
+      "type": "featured-product",
+      "settings": {
+        "product": "fingerless-eczema-gloves-2-pairs-adults",
+        "description": "<p>New Fingerless Gloves, perfect for when sore, itchy hands need more freedom whilst still being protected from allergens. </p>",
+        "show_vendor": false,
+        "url_style": "button_1",
+        "section_background_colour": "#ced2db",
+        "section_text_colour": "#333333",
+        "enable_video_looping": false,
+        "layout": "image_after"
+      }
+    },
+    "eq_09_customer_review_9P76nK": {
+      "type": "eq-09-customer-review",
+      "blocks": {
+        "review_jQdq86": {
+          "type": "review",
+          "settings": {
+            "reviewer_heading": "Great quality",
+            "reviewer_comment": "Great quality. They are already helping my dry cracked hands. They help the moisturiser last longer.",
+            "reviewer_name": "Jonathan Mason",
+            "reviewer_verified_text": "Verified Purchase"
+          }
+        },
+        "review_rRxCLH": {
+          "type": "review",
+          "settings": {
+            "reviewer_heading": "These gloves are very good!",
+            "reviewer_comment": "These gloves are very good! I have bad wrist eczema and the long design helps me to not scratch my wrists. And the material is very soft too so that helps my eczema as well. The fit is quite nice too, I got a size medium and they fit quite well, however they are a little loose around the fingers. But other than that these are gloves are great and I would recommend them.",
+            "reviewer_name": "Anonymous",
+            "reviewer_verified_text": "Verified Purchase"
+          }
+        },
+        "review_k7NhVF": {
+          "type": "review",
+          "settings": {
+            "reviewer_heading": "These do the trick perfectly",
+            "reviewer_comment": "Great gloves, they wash lovely/made really well and are hard wearing, especially with my busy 4 year old. He needs that protection on his hands that are very sore from his eczema and these do the trick perfectly.",
+            "reviewer_name": "Emily Brierley",
+            "reviewer_verified_text": "Verified Purchase"
+          }
+        }
+      },
+      "block_order": [
+        "review_jQdq86",
+        "review_rRxCLH",
+        "review_k7NhVF"
+      ],
+      "settings": {
+        "review_line": "<p><strong>4.6 </strong>based on <strong>2,655 </strong>reviews</p>",
+        "heading": "What Our Customer Are saying",
+        "text": "<p>Read the latest reviews from our happy customers.</p>",
+        "button_text": "shop now",
+        "button_link": "shopify://collections/gloves-sleeves-for-eczema",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "eq_12_banner_v2_mqfYUQ": {
+      "type": "eq-12-banner-v2",
+      "disabled": true,
+      "settings": {
+        "list-style": "bullet-point",
+        "desk_image": "shopify://shop_images/REX9220.jpg",
+        "mob_image": "shopify://shop_images/REX9220.jpg",
+        "review_line": "",
+        "heading": "Are you ready to say goodbye to itchy discomfort?",
+        "subheading": "Get your gloves today.",
+        "button_text": "Shop Now",
+        "button_link": "shopify://collections/gloves-sleeves-for-eczema"
+      }
+    },
+    "eq_04_shop_by_category_jyRmjn": {
+      "type": "eq-04-shop-by-category",
+      "blocks": {
+        "category_tUz9rm": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/shop-by-category2.jpg",
+            "category_name": "Women",
+            "category_link": "shopify://collections/womens-cotton-clothing"
+          }
+        },
+        "category_PLU4eb": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/shop-by-category1.jpg",
+            "category_name": "Men",
+            "category_link": "shopify://collections/men"
+          }
+        },
+        "category_8Xz8pK": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/kids_pjs.jpg",
+            "category_name": "Kids",
+            "category_link": "https://eczemaclothing.com/collections/all?sort=best-selling&pf_t_kids=0-18%20months&pf_t_kids=2-4%20yrs&pf_t_kids=5-10%20yrs&pf_t_kids=11-14%20yrs"
+          }
+        },
+        "category_pWLTtk": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/skin-care-new.png",
+            "category_name": "Skincare",
+            "category_link": "https://eczemaclothing.com/collections/all?sort=best-selling&pf_t_kids=0-18%20months&pf_t_kids=2-4%20yrs&pf_t_kids=5-10%20yrs&pf_t_kids=11-14%20yrs"
+          }
+        }
+      },
+      "block_order": [
+        "category_tUz9rm",
+        "category_PLU4eb",
+        "category_8Xz8pK",
+        "category_pWLTtk"
+      ],
+      "name": "EQ 04 Shop By Category",
+      "settings": {
+        "sec_heading": "Shop By Category",
+        "text": "",
+        "button_text": "shop now",
+        "button_link": "",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "page_story_template_wKpE6b": {
+      "type": "page-story-template",
+      "blocks": {
+        "image_with_text_ia9976": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "left",
+            "section_background_colour": "#fbeae5",
+            "section_text_colour": "#333333",
+            "align": "left",
+            "title": "Image with text",
+            "text": "<p>Add a highlight from your story page</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_ia9976"
+      ],
+      "settings": {
+        "show_title": false
+      }
+    },
+    "full_width_image_section_dmm84i": {
+      "type": "full-width-image-section",
+      "disabled": true,
+      "settings": {
+        "image_link": "",
+        "color_overlay_background": "#ffffff",
+        "color_overlay_text": "#333333",
+        "overlay_title": "Full width image",
+        "overlay_text": "Show off your images, display a promotion with product links",
+        "overlay_url_text_1": "",
+        "overlay_url_1": "",
+        "overlay_url_text_2": "",
+        "overlay_url_2": "",
+        "overlay_url_style": "button_1",
+        "overlay_position_x": 50,
+        "overlay_position_y": 70,
+        "color_label_background": "#ffffff",
+        "color_label_text": "#333333",
+        "show_chevron": true,
+        "product_id_1": "",
+        "chevron_position_1": "right",
+        "label_position_x_1": 20,
+        "label_position_y_1": 30,
+        "product_id_2": "",
+        "chevron_position_2": "right",
+        "label_position_x_2": 80,
+        "label_position_y_2": 50
+      }
+    },
+    "rich_text_4Wd9eW": {
+      "type": "rich-text",
+      "settings": {
+        "title": "Clothing for Sensitive and Itchy Skin",
+        "text": "<p>We guess you’ve been looking for solutions to itchy skin for a while? Welcome to Eczema Clothing. </p><p>Our small UK team has over 40 years of experience with eczema and allergies, so we understand the challenges of itchy sore skin, sleepless nights, and stressful days.<br/><br/>We don’t pretend to have found a cure – but we can help you live a more comfortable life. And we know our clothing works because we’ve walked the walk you’re on now. So, let’s walk a little further, together.</p>",
+        "button_label": "Our Story >",
+        "button_link": "shopify://pages/our-story",
+        "section_url_style": "button_1",
+        "enlarge_text": false,
+        "full_width": false,
+        "color_bg": "#fafafa",
+        "color_title": "#333333",
+        "color_text": "#333333"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "full_width_image_section_X9AVQK",
+    "full_width_image_section_zVPm9p",
+    "featured_collection_rxRebB",
+    "featured_product_XNLY4H",
+    "featured_product_Ukq44E",
+    "eq_09_customer_review_9P76nK",
+    "eq_12_banner_v2_mqfYUQ",
+    "eq_04_shop_by_category_jyRmjn",
+    "rich_text_4Wd9eW",
+    "page_story_template_wKpE6b",
+    "full_width_image_section_dmm84i"
+  ]
+}

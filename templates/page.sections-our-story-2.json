@@ -1,0 +1,177 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page-sections-our-story-2-template",
+      "blocks": {
+        "full_width_image_UydXKD": {
+          "type": "full-width-image",
+          "settings": {
+            "image": "shopify://shop_images/dorothy-jo-header_58a0e16b-44d6-44fa-bc0e-36ef017d0e79.jpg",
+            "color_overlay_background": "#ffffff",
+            "color_overlay_text": "#71a6ae",
+            "overlay_title": "",
+            "overlay_text": "We are mothers of daughters who suffered with severe eczema as babies and children and we have over 40 years experience in the eczema clothing market",
+            "overlay_url_text": "",
+            "overlay_url": "",
+            "overlay_url_style": "button_1",
+            "overlay_position_x": 50,
+            "overlay_position_y": 80
+          }
+        },
+        "richtext_E6Lc7c": {
+          "type": "richtext",
+          "settings": {
+            "title": "committed to changing lives",
+            "text": "<p>Nothing can prepare you or your family for the sheer distress of seeing your child suffering as they scratch at weeping itchy eczema or the challenge of enduring sleepless nights and stressful days. </p><p>Having had personal experience of this exhausting and distressing condition we are committed to changing the lives of those who are impacted by eczema and other skin conditions, by providing comfortable sustainable clothing and useful advice.</p><p>Our cornerstone is soft organic cotton, grown without toxins processed without chemicals along with designs that really do help to break the ‘itch/scratch’ cycle, providing you with help and comfort.</p>",
+            "richtext_background_colour": "#ffffff",
+            "richtext_text_colour": "#71a6ae",
+            "align": "left"
+          }
+        },
+        "image_with_text_3jpFxw": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/designs.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "where it all began:Dorothy starts a ‘self help’ group in 1979",
+            "text": "<p>Cotton Comfort (or Cotton On as it was first known) was born out of a desperate need for comfortable and practical clothes for Dorothy’s daughter Hannah who developed severe eczema when she was 6 months old.</p><p>With nothing available in the shops for anyone with eczema, Dorothy created the first Cotton Comfort designs for Hannah and the whole concept of specialist eczema clothing was born.</p><p>And so one of our best selling designs was born – an all in one 100% cotton suit with buttons down the back and seams on the outside. Closely followed by our scratch mitten T to cover the hands and prevent damage caused by scratching. </p><p>These two products are seen here worn together.</p><p>Our designs have evolved over the past 40 years  and have given comfort to generations of children worldwide.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "richtext_KJQnkF": {
+          "type": "richtext",
+          "settings": {
+            "title": "innovative design and attention to detail",
+            "text": "<p>This innovative design and attention to detail finally enabled Hannah to sleep better and gave her skin time to recover overnight with no itchy scratchy seams, no zips, or Velcro to scratch against.  </p>",
+            "richtext_background_colour": "#f2e1cf",
+            "richtext_text_colour": "#71a6ae",
+            "align": "center"
+          }
+        },
+        "richtext_4tJ4dF": {
+          "type": "richtext",
+          "settings": {
+            "title": "pioneering approach and perseverance",
+            "text": "<p>Hannah was desperate to wear dresses like her sister in the day time, yet childrens’ tights at that time were all made of nylon. After much searching, Dorothy found a factory in Leicester prepared to make cotton ones but they had a minimum order of 3000 pairs!  So she placed an order, then panicked! The newly formed Eczema Society were delighted to mention the tights to their members and before they arrived Dorothy had sold them all.  </p><p>Other hard to find items were subsequently sourced and sold on to grateful customers with the first colour brochure being distributed in 1981. </p>",
+            "richtext_background_colour": "#f2e1cf",
+            "richtext_text_colour": "#71a6ae",
+            "align": "center"
+          }
+        },
+        "image_with_text_z4rTrG": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/cotton.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "100% organic cotton",
+            "text": "<p>Making clothes out of 100% Organic Cotton not only makes them comfortable and free from toxic residues but also ensures they can be washed at high temperatures to remove creams, dead skin and dust mite allergen.</p><p>Dorothy became increasingly aware of the chemicals used in conventional cotton production which have such adverse effects on sensitive skin, especially formaldehyde, the use of which increased with the advent of cheap cotton clothing from China and India (some printed cottons at this time also contained traces of lead and mercury from the dyeing process). </p><p>As a result she sought out and collaborated with ethical early pioneers of organic cotton manufacture to produce the soft, cosy and comfortable 100% organic cotton fabrics that we still use today.  </p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_UKVD4F": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/expert-logos_12ef1a92-34ae-4094-9444-390a20936def.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "trusted by experts",
+            "text": "<p>Our innovative designs were soon endorsed by Professor David Atherton of Great Ormond Street Hospital, a leading consultant Paediatric Dermatologist as ‘<em>the best available for their purpose</em>’. </p><p>And Cotton Comfort was recognised by theNational Eczema Society for our ‘<em>invaluable range of eczema clothing</em>’.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "richtext_9EMT8i": {
+          "type": "richtext",
+          "settings": {
+            "title": "the next chapter – Jo’s story",
+            "text": "<p><em>Jo says: </em></p><p>My daughter Bonnie was born in 2004 and soon developed horrific infected eczema over 90% of her body.  After exploring every avenue I could find, both natural and medical, speaking to countless people and trying out various ointments and therapies, I finally found some respite in a combination of treatments, routine and dietary changes.  </p>",
+            "richtext_background_colour": "#f2e1cf",
+            "richtext_text_colour": "#71a6ae",
+            "align": "center"
+          }
+        },
+        "image_with_text_RhnHgc": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/jo-bonnie-1.jpg",
+            "section_background_colour": "#fbeae5",
+            "section_text_colour": "#333333",
+            "align": "left",
+            "title": "a grateful cotton comfort customer",
+            "text": "<p>A critical aspect of the regime was to put Bonnie in sleepwear and clothes that didn’t further irritate her skin and helped her (and us!) sleep.  </p><p>These were hard to find and it was only when I finally found Cotton Comfort that this was achieved and I went on to become a regular and exceptionally grateful customer. </p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_q9dyt4": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/jo-bonnie-2.jpg",
+            "section_background_colour": "#f2e1cf",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "",
+            "text": "<p>Bonnie is now a young adult and has benefitted enormously from Cotton Comfort’s designs, soft comfortable clothes and Dorothy’s wise words of advice. </p><p>I have never forgotten how instrumental Cotton Comfort was to Bonnie’s and our whole family’s happiness and I always thought that one day I would see if I could get involved and help more people access these wonderful clothes which changed our lives. </p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "richtext_Dwc7Ya": {
+          "type": "richtext",
+          "settings": {
+            "title": "committed to changing lives",
+            "text": "<p>In the summer of 2020, in the midst of Covid and realising that I still felt passionately about helping people with eczema or other stressful skin conditions, I contacted Dorothy to see if I could help. As luck would have it Dorothy was looking for someone to work with and eventually handover the business to, who truly understood Cotton Comfort's customers.</p><p>I am thrilled with the opportunity to change lives through Cotton Comfort and I am committed to reaching as many people as possible with our innovative, trusted and sustainable products.</p><p><em> Jo  x </em></p>",
+            "richtext_background_colour": "#f2e1cf",
+            "richtext_text_colour": "#71a6ae",
+            "align": "center"
+          }
+        }
+      },
+      "block_order": [
+        "full_width_image_UydXKD",
+        "richtext_E6Lc7c",
+        "image_with_text_3jpFxw",
+        "richtext_KJQnkF",
+        "richtext_4tJ4dF",
+        "image_with_text_z4rTrG",
+        "image_with_text_UKVD4F",
+        "richtext_9EMT8i",
+        "image_with_text_RhnHgc",
+        "image_with_text_q9dyt4",
+        "richtext_Dwc7Ya"
+      ],
+      "settings": {
+        "show_title": true
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

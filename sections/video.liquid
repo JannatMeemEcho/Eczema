@@ -1,0 +1,52 @@
+<section id="section-id-{{ section.id }}" class="relative container container--no-mobile-padding large-row" data-section-type="video" data-section-id="{{ section.id }}">
+  <div class="page-width">
+    {% if section.settings.video_title != blank %}
+      <div class="text-center large-row">
+        <h2 class="small-title">{{ section.settings.video_title | escape }}</h2>
+      </div>
+    {% endif %}
+
+    {% if section.settings.video != blank %}
+      <div class="video-container video-container--image video-container--modal-mobile global-border-radius image-overlay image-overlay--bg-{{ section.settings.overlay_style }}"
+        data-video-id="{{ section.settings.video.id }}"
+        data-video-url="{{ section.settings.video }}"
+        data-video-type="{{ section.settings.video.type }}"
+        data-video-autoplay="false"
+        data-video-loop="false">
+        <div class="video-container__video"></div>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+  {
+    "name": "Video",
+    "class": "section-video",
+    "settings": [
+      {
+        "id": "video",
+        "type": "video_url",
+        "label": "Video link",
+        "accept": ["youtube", "vimeo"],
+        "info": "Supports Youtube and Vimeo",
+        "default": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+      },
+      {
+        "type": "textarea",
+        "id": "video_title",
+        "label": "Heading",
+        "default": "Video"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Video",
+        "category": "Video",
+        "settings": {
+          "video": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+        }
+      }
+    ]
+  }
+{% endschema %}

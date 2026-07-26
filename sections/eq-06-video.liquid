@@ -1,0 +1,92 @@
+{{ 'eq-discover-our-story.css' | asset_url | stylesheet_tag }}
+<section class="discover-our-story">
+    <div class="cus-container">
+        <div class="discover-our-story__wrap">
+            <div class="discover-our-story__left">
+                <h2>{{ section.settings.heading }}</h2>
+                <p>{{ section.settings.subheading }}</p>
+                <div class="discover-our-story__desc">
+                    {{ section.settings.text }}
+                </div>
+                {% if section.settings.button_text != '' %}
+                <a href="{{ section.settings.button_link }}" class="button-primary">{{ section.settings.button_text }} <img src="{{ 'icon-button-arrow.svg' | file_url }}" alt="Icon Button Arrow" /></a>
+                {% endif %}
+            </div>
+            <div class="discover-our-story__right">
+                <figure>
+                    {% if section.settings.video_image != blank %}
+                    <img data-src="{{ section.settings.video_image | img_url: 'master' }}" class="lazyload discover-our-story__main-img" alt="video Img" />
+                    {% endif %}
+                    {% if section.settings.video_url != blank %}
+                    <a href="{{ section.settings.video_url }}" data-fancybox="" data-poster="{{ section.settings.video_image | img_url: 'master' }}" class="icon-play-video" aria-label="Video Section">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 60 61" height="61" width="60">
+                        <g clip-path="url(#clip0_2249_1667)">
+                        <path fill="white" d="M30 0.70166C13.5 0.70166 0 14.2017 0 30.7017C0 47.2017 13.5 60.7017 30 60.7017C46.5 60.7017 60 47.2017 60 30.7017C60 14.2017 46.5 0.70166 30 0.70166ZM22.5 45.7017V15.7017L45 30.7017L22.5 45.7017Z"></path>
+                        </g>
+                        <defs>
+                        <clipPath id="clip0_2249_1667">
+                        <rect transform="translate(0 0.70166)" fill="white" height="60" width="60"></rect>
+                        </clipPath>
+                        </defs>
+                        </svg>
+                    </a>
+                    {% endif %}
+                </figure>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% schema %}
+{
+   "name":"EQ Video",
+   "settings":[
+      {
+        "type": "textarea",
+        "id": "heading",
+        "label": "Heading",
+        "default": "We’re So Glad You’ve Found Us"
+      },
+      {
+        "type": "textarea",
+        "id": "subheading",
+        "label": "Subheading",
+        "default": "We guess you’ve been looking for solutions to itchy skin for a while"
+      },
+      {
+        "type": "richtext",
+        "id": "text",
+        "label": "Text"
+      },
+      {
+        "type": "text",
+        "id": "button_text",
+        "label": "Button Text",
+        "default": "DISCOVER OUR STORY"
+      },
+      {
+        "type": "url",
+        "id": "button_link",
+        "label": "Button Link"
+      },
+      {
+        "type": "image_picker",
+        "id": "video_image",
+        "label": "Video Image"
+      },
+      {
+        "type": "url",
+        "id": "video_url",
+        "label": "Video URL"
+      }
+   ],
+   "presets":[
+      {
+         "name":"EQ 06 Video",
+         "settings":{
+            
+         }
+      }
+   ]
+}
+{% endschema %}

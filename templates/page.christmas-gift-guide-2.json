@@ -1,0 +1,224 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page-sections-belmonds-template",
+      "blocks": {
+        "full_width_image_7YkMfc": {
+          "type": "full-width-image",
+          "settings": {
+            "image": "shopify://shop_images/3287_-_Christmas_Campaign_2024_-_Web_Banner.jpg",
+            "color_overlay_background": "#ffffff",
+            "color_overlay_text": "#333333",
+            "overlay_title": "",
+            "overlay_text": "",
+            "overlay_url_text": "",
+            "overlay_url": "",
+            "overlay_url_style": "button_1",
+            "overlay_position_x": 50,
+            "overlay_position_y": 70
+          }
+        },
+        "richtext_UnfFqd": {
+          "type": "richtext",
+          "settings": {
+            "title": "Eczema-Friendly Gifts for Everyone",
+            "text": "<p>This Christmas, share the gift of comfort and care with our specially curated Gift Guide. </p><p>Filled with eczema-friendly clothing, skincare, and accessories all created to soothe sensitive skin with either soft, breathable fabrics, innovative designs or natural products to reduce irritation. </p><p>Thoughtful presents that will keep your loved ones cozy, comfortable, and itch-free all winter long and beyond.</p>",
+            "richtext_background_colour": "#ffffff",
+            "richtext_text_colour": "#0b1e4c",
+            "align": "left"
+          }
+        },
+        "custom_html_f8pJUt": {
+          "type": "custom-html",
+          "settings": {
+            "custom_html": "<div class=\"reading-width text-center\">                        <div class=\"rich-text-section__btn-row\">                            <a class=\"btn btn--large btn--primary\" href=\"/collections/all-christmas\">SHOP ALL CHRISTMAS </a>                        </div>\n                   </div>"
+          }
+        },
+        "richtext_7z7xFE": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "title": "Gifts for Adults",
+            "text": "<p>Treat <strong>someone special</strong> to the ultimate in comfort with gifts designed to soothe and protect <strong>sensitive skin. </strong></p><p>From <a href=\"https://eczemaclothing.com/collections/eczema-nightwear\" target=\"_blank\" title=\"https://eczemaclothing.com/collections/eczema-nightwear\"><strong>sleep heroes</strong></a> that ensure a restful, itch-free night to <a href=\"https://eczemaclothing.com/collections/womens-daywear?pf_t_adult=Men&pf_t_adult=Women&pf_t_category=Daywear&page=2\" target=\"_blank\" title=\"https://eczemaclothing.com/\"><strong>daytime classics</strong></a> offering stylish, eczema-friendly comfort from socks, underwear to base layers and knitwear, there’s something for everyone. </p><p>Or help them brave the cold with cozy <a href=\"https://eczemaclothing.com/collections/mens-gloves-and-hats?pf_t_adult=Women&pf_t_adult=Men\" target=\"_blank\" title=\"https://eczemaclothing.com/collections/mens-gloves-and-hats?pf_t_adult=Women&pf_t_adult=Men\"><strong>winter warmers</strong></a> like irritant-free hats, scarves and gloves, or choose <a href=\"https://eczemaclothing.com/collections/home-health\" target=\"_blank\" title=\"https://eczemaclothing.com/collections/home-health\"><strong>all round essentials</strong></a><strong> </strong>to shield skin from the elements. </p><p>Need more help? Check out our curated suggestions below...</p><p></p><p></p>",
+            "richtext_background_colour": "#f2f2f2",
+            "richtext_text_colour": "#0b1e4c",
+            "align": "left"
+          }
+        },
+        "collection_tkfMwg": {
+          "type": "collection",
+          "settings": {
+            "title": "For Her",
+            "link_text": "",
+            "collection": "gifts-for-her",
+            "show_vendor": false,
+            "enable_carousel": true,
+            "grid": 4,
+            "row_count": 1
+          }
+        },
+        "custom_html_tmqVBQ": {
+          "type": "custom-html",
+          "settings": {
+            "custom_html": "<div class=\"reading-width text-center\">                        <div class=\"rich-text-section__btn-row\">                            <a class=\"btn btn--small btn--primary\" href=\"/collections/gifts-for-her\">SHOP CHRISTMAS FOR HER </a>                        </div>\n                   </div>"
+          }
+        },
+        "collection_zxcTtp": {
+          "type": "collection",
+          "settings": {
+            "title": "For Him",
+            "link_text": "",
+            "collection": "gifts-for-him",
+            "show_vendor": false,
+            "enable_carousel": true,
+            "grid": 4,
+            "row_count": 1
+          }
+        },
+        "custom_html_XwtDdD": {
+          "type": "custom-html",
+          "settings": {
+            "custom_html": "<div class=\"reading-width text-center\">                        <div class=\"rich-text-section__btn-row\">                            <a class=\"btn btn--small btn--primary\" href=\"/collections/gifts-for-him\">SHOP CHRISTMAS FOR HIM </a>                        </div>\n                   </div>"
+          }
+        },
+        "collection_MEftTK": {
+          "type": "collection",
+          "settings": {
+            "title": "For Grandparents",
+            "link_text": "",
+            "collection": "gifts-for-grandparents",
+            "show_vendor": false,
+            "enable_carousel": true,
+            "grid": 4,
+            "row_count": 1
+          }
+        },
+        "custom_html_Y7n6eM": {
+          "type": "custom-html",
+          "settings": {
+            "custom_html": "<div class=\"reading-width text-center\">                        <div class=\"rich-text-section__btn-row\">                            <a class=\"btn btn--small btn--primary\" href=\"/collections/all-christmas\">SHOP ALL CHRISTMAS </a>                        </div>\n                   </div>"
+          }
+        },
+        "collection_zMK7Bk": {
+          "type": "collection",
+          "settings": {
+            "title": "Skin Care For Everyone",
+            "link_text": "",
+            "collection": "eczema-skincare",
+            "show_vendor": false,
+            "enable_carousel": true,
+            "grid": 4,
+            "row_count": 1
+          }
+        },
+        "custom_html_QFwfkT": {
+          "type": "custom-html",
+          "settings": {
+            "custom_html": "<div class=\"reading-width text-center\">                        <div class=\"rich-text-section__btn-row\">                            <a class=\"btn btn--small btn--primary\" href=\"/collections/home-health\">SHOP ALL SKINCARE</a>                        </div>\n                   </div>"
+          }
+        },
+        "richtext_8pBNGB": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "title": "Gifts for Kids",
+            "text": "<p>Give <strong>the little (and not so little ) ones</strong> in your life the gift of comfort and care with specially designed products to soothe sensitive skin. </p><p>From<strong> </strong><a href=\"https://eczemaclothing.com/collections/kids-nightwear\" target=\"_blank\" title=\"https://eczemaclothing.com/collections/kids-nightwear\"><strong>bedtime buddies</strong></a> that offer a calm, itch-free night to <a href=\"https://eczemaclothing.com/collections/kids-daywear\" target=\"_blank\" title=\"https://eczemaclothing.com/collections/kids-daywear\"><strong>cozy comforts</strong></a> for lounging and play, these gifts will help protect their delicate skin and keep them itch-free during all their winter adventures. </p><p>For more focused ideas use of top picks by age or our something for every child edit.</p>",
+            "richtext_background_colour": "#f2f2f2",
+            "richtext_text_colour": "#0b1e4c",
+            "align": "left"
+          }
+        },
+        "collection_WRjiPq": {
+          "type": "collection",
+          "settings": {
+            "title": "For Kids",
+            "link_text": "",
+            "collection": "gifts-for-kids",
+            "show_vendor": false,
+            "enable_carousel": true,
+            "grid": 4,
+            "row_count": 1
+          }
+        },
+        "custom_html_Vwn4nR": {
+          "type": "custom-html",
+          "settings": {
+            "custom_html": "<div class=\"reading-width text-center\">                        <div class=\"rich-text-section__btn-row\">                            <a class=\"btn btn--small btn--primary\" href=\"/collections/gifts-for-kids\">SHOP ALL CHRISTMAS FOR KIDS</a>                        </div>\n                   </div>"
+          }
+        }
+      },
+      "block_order": [
+        "full_width_image_7YkMfc",
+        "richtext_UnfFqd",
+        "custom_html_f8pJUt",
+        "richtext_7z7xFE",
+        "collection_tkfMwg",
+        "custom_html_tmqVBQ",
+        "collection_zxcTtp",
+        "custom_html_XwtDdD",
+        "collection_MEftTK",
+        "custom_html_Y7n6eM",
+        "collection_zMK7Bk",
+        "custom_html_QFwfkT",
+        "richtext_8pBNGB",
+        "collection_WRjiPq",
+        "custom_html_Vwn4nR"
+      ],
+      "settings": {
+        "show_title": false
+      }
+    },
+    "collection_list_BmDWTH": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_MQcWUt": {
+          "type": "collection",
+          "settings": {
+            "collection": "gift-card"
+          }
+        },
+        "collection_BgMpMm": {
+          "type": "collection",
+          "settings": {
+            "collection": "sale-25-and-under"
+          }
+        },
+        "collection_yeyHYP": {
+          "type": "collection",
+          "settings": {
+            "collection": "sale-25-to-45"
+          }
+        },
+        "collection_gahnPc": {
+          "type": "collection",
+          "settings": {
+            "collection": "sale-45"
+          }
+        }
+      },
+      "block_order": [
+        "collection_MQcWUt",
+        "collection_BgMpMm",
+        "collection_yeyHYP",
+        "collection_gahnPc"
+      ],
+      "settings": {
+        "title": "Gifts For Every Budget",
+        "grid": 4
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collection_list_BmDWTH"
+  ]
+}

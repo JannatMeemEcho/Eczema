@@ -1,0 +1,203 @@
+<div class="outer-div">
+  <div class="columns">
+    <!-- Left column -->
+    <div class="left-column row-gap">
+      <h2 class="sec-heading">{{ section.settings.left_column_heading }}</h2>
+      {% for i in (1..4) %}
+        {% assign para_name = 'paragraph_' | append: i %}
+        {{- section.settings[para_name] -}}
+      {% endfor %}
+    </div>
+
+    <!-- Right column -->
+    <div class="right-column">
+      <img src="{{ section.settings.right_column_image | image_url }}" alt="Eczema logo">
+    </div>
+  </div>
+
+  <h3 class="logos-heading">{{ section.settings.final_section_heading }}</h3>
+  <div class="logo-wrapper">
+    {% for block in section.blocks %}
+      {% if block.name == logos %}
+        <img class="logo" src="{{ block.settings.logo_image | image_url }}" alt="{{block.settings.logo_image}} logo">
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>
+<style>
+  .outer-div {
+      max-width: 1400px;
+      margin: 40px auto;
+      border-radius: 8px;
+      background: #E8DCCC;
+      padding: 60px 150px 40px 80px;
+      font-family: Quicksand!important;
+  }
+  .left-column {
+    width: 60%;
+}
+  .right-column {
+    width: 40%;
+}
+  @media screen and (max-width: 1400px) {
+      .outer-div {
+          margin: 40px 20px;
+      }
+  }
+  @media screen and (max-width: 1000px) {
+      .outer-div {
+        padding: 40px 80px;
+      }
+  }
+
+  .columns {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .sec-heading{
+      color: #2E2E2E;
+      font-family: Quicksand!important;
+      font-size: 38px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+  }
+
+  .logo-wrapper {
+    display: flex;
+    gap: 19px;
+    margin: 4px 0px;
+    align-items: center;
+  }
+  .row-gap p{
+      margin:32px 0px;
+      color: #2E2E2E;
+  }
+  .logos-heading{
+      color: #000;
+      font-family: Quicksand!important;
+      font-size: 22px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+  }
+  .logo{
+      height: 89.26px;
+      filter: grayscale(100%);
+  }
+    .logo:last-of-type{
+  height: 46.64px;;
+  }
+  .right-column img {
+    float: right;
+}
+  @media only screen and (max-width:767px){
+    .outer-div {
+        padding: 24px 12px;
+      }
+    .columns {
+   flex-direction: column-reverse;
+   gap: 24px;
+  }
+  .row-gap p{
+      margin:24px 0px;
+  }
+  .row-gap{
+    margin-bottom: 8px;
+  }
+  .sec-heading{
+  font-size: 24px;
+  }
+  .row-gap p{
+    font-size: 14px;
+  }
+  .logo-wrapper{
+    flex-wrap: wrap;
+  }
+     .left-column {
+    width: 100%;
+}
+  .right-column {
+    width: 100%;
+}
+     .right-column img {
+        float: unset;
+    display: block;
+    margin: auto;
+}
+  }
+</style>
+
+
+{% schema %}
+  {
+    "name": "New Text Image",
+    "settings": [
+       {
+      "type": "header",
+      "content": "Buy from Us section"
+    },
+    {
+      "type": "text",
+      "id": "left_column_heading",
+      "label": "Heading",
+      "default": "Why buy from us?"
+    },
+    {
+      "type": "richtext",
+      "id": "paragraph_1",
+      "label": "Paragraph 1",
+      "default": "<p>Default paragraph text</p>"
+    },
+    {
+      "type": "richtext",
+      "id": "paragraph_2",
+      "label": "Paragraph 2",
+      "default": "<p>Default paragraph text</p>"
+    },
+    {
+      "type": "richtext",
+      "id": "paragraph_3",
+      "label": "Paragraph 3",
+      "default": "<p>Default paragraph text</p>"
+    },
+    {
+      "type": "richtext",
+      "id": "paragraph_4",
+      "label": "Paragraph 4",
+      "default": "<p>Default paragraph text</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "right_column_image",
+      "label": "Right Column Image"
+    },
+      {
+      "type": "text",
+      "id": "final_section_heading",
+      "label": "Final Section Heading",
+      "default": "Final heading"
+    }
+    ],
+    "blocks": [
+    {
+      "type": "logos",
+      "name": "logos",
+      "settings": [
+        {
+          "type": "image_picker",
+          "label": "Logo image",
+          "id": "logo_image"
+        }
+      ]
+}
+    ],
+    "presets": [
+      {
+        "name": "New Text Image"
+      }
+    ]
+  }
+{% endschema %}
+

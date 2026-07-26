@@ -1,0 +1,354 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "full_width_image_section_tt88bE": {
+      "type": "full-width-image-section",
+      "custom_css": [
+        "@media (max-width: 767px) {{display: none !important; }}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Relief_for_Hands_That_Need_a_Break_1900_x_800_px_1.png",
+        "image_link": "https://eczemaclothing.com/search?pf_t_adult=Men&pf_t_adult=Women&pf_t_category=Underwear&sort=best-selling&page=2",
+        "color_overlay_background": "#ffffff",
+        "color_overlay_text": "#333333",
+        "overlay_title": "",
+        "overlay_text": "",
+        "overlay_url_text_1": "",
+        "overlay_url_1": "",
+        "overlay_url_text_2": "",
+        "overlay_url_2": "",
+        "overlay_url_style": "button_1",
+        "overlay_position_x": 50,
+        "overlay_position_y": 70,
+        "color_label_background": "#ffffff",
+        "color_label_text": "#333333",
+        "show_chevron": true,
+        "product_id_1": "",
+        "chevron_position_1": "right",
+        "label_position_x_1": 20,
+        "label_position_y_1": 30,
+        "product_id_2": "",
+        "chevron_position_2": "right",
+        "label_position_x_2": 80,
+        "label_position_y_2": 50
+      }
+    },
+    "full_width_image_section_8PxV9A": {
+      "type": "full-width-image-section",
+      "custom_css": [
+        "@media screen and (min-width: 750px) {{display: none; }}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Relief_for_Hands_That_Need_a_Break_685_x_685_px.png",
+        "image_link": "",
+        "color_overlay_background": "#ffffff",
+        "color_overlay_text": "#333333",
+        "overlay_title": "",
+        "overlay_text": "",
+        "overlay_url_text_1": "",
+        "overlay_url_1": "",
+        "overlay_url_text_2": "",
+        "overlay_url_2": "",
+        "overlay_url_style": "button_1",
+        "overlay_position_x": 50,
+        "overlay_position_y": 70,
+        "color_label_background": "#ffffff",
+        "color_label_text": "#333333",
+        "show_chevron": true,
+        "product_id_1": "",
+        "chevron_position_1": "right",
+        "label_position_x_1": 20,
+        "label_position_y_1": 30,
+        "product_id_2": "",
+        "chevron_position_2": "right",
+        "label_position_x_2": 80,
+        "label_position_y_2": 50
+      }
+    },
+    "main": {
+      "type": "page-sections-underwear-for-itchy-skin-template",
+      "blocks": {
+        "collection_fhgWjF": {
+          "type": "collection",
+          "settings": {
+            "title": "Featured Collection",
+            "link_text": "Shop now",
+            "collection": "underwear-for-itchy-skin",
+            "show_vendor": false,
+            "enable_carousel": false,
+            "grid": 4,
+            "row_count": 1
+          }
+        },
+        "richtext_ptm9GR": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "title": "What is the right clothing for sensitive or itchy skin?",
+            "text": "",
+            "richtext_background_colour": "#ffffff",
+            "richtext_text_colour": "#71a6ae",
+            "align": "center"
+          }
+        },
+        "image_with_text_3xxxy7": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/organic-cotton.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "Fabric - 100% Organic Cotton",
+            "text": "<p>The right fabric for sensitive, itchy or eczema prone skin needs to be chemical-free, latex free and washable at 60 degrees to properly remove creams, dead skin and dust mites. Organic Cotton fits the bill perfectly. </p><p>This breathable sustainable fabric is light enough to float over irritated skin yet strong enough to protect it.  It looks good and lasts well.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_nLKRdz": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/REVIEWS.io_Social_Proof_Image.png",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "Design - Attention to detail",
+            "text": "<p>The right design for sensitive or itchy skin needs to protect your skin, fit well and have no tight elastic, no itchy raised seams, no metal or rough fastenings (like Velcro). </p><p>Our carefully curated collection of organic cotton underwear has been specifically designed or chosen by people who understand skin conditions and allergies.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "custom_html_ftqN7b": {
+          "type": "custom-html",
+          "disabled": true,
+          "settings": {
+            "custom_html": "<div id=\"shopify-section-164130989447e7f4e2\" class=\"shopify-section section-rich-text\">\n            <section class=\"relative container container--no-mobile-padding large-row section-164130989447e7f4e2\" data-section-id=\"164130989447e7f4e2\" data-section-type=\"rich-text-section\">\n                <style data-shopify=\"\">\n                .section-164130989447e7f4e2 .rich-text-section {\n                    background-color: #f5e7da;\n                    color: #71a6ae;\n                }\n\n                .section-164130989447e7f4e2 .rich-text-section .large-title {\n                    color: #71a6ae;\n                }\n                </style>\n                <div class=\"page-width rich-text-section large-section global-border-radius\">\n                    <div class=\"reading-width text-center\">\n\n                        <h2 class=\"large-title\">We're here to help</h2>\n\n                        <div class=\"rte \">\n                            <p>If you have any questions or comments about our clothing please drop Jo an email at jogreenslade@cottoncomfort.co.uk</p>\n                            <p>If you'd like to place, amend or chase an order please email enquiries@eczemaclothing.com (this goes to the warehouse team)</p>\n                        </div>\n\n                    </div>\n                </div>\n            </section>\n\n        </div>\n        <div id=\"shopify-section-165537322836bcf1af\" class=\"shopify-section section-collection-list\">\n            <section class=\"relative large-row container\" data-section-id=\"165537322836bcf1af\" data-section-type=\"collection-list\">\n                <div class=\"page-width\">\n\n                    <div class=\"grid-flex\">\n\n                        <div class=\"product-block grid-flex__item one-third small-down--one-half\">\n                            <div class=\"hover-images global-border-radius\">\n                                <a class=\"product-block__image image-one\" href=\"/collections/womens-underwear\">\n                                    <div class=\"rimage-outer-wrapper\" style=\"max-width: 1000px; max-height: 1000px\">\n                                        <div class=\"rimage-wrapper lazyload--placeholder\" style=\"padding-top:100.0%\">\n\n                                            <img class=\"rimage__image lazyload fade-in \" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'/%3E\" data-src=\"//cdn.shopify.com/s/files/1/0376/7258/3227/collections/women-underwear_{width}x.jpg?v=1611675730\" data-widths=\"[180, 220, 300, 360, 460, 540, 720, 900, 1080, 1296, 1512, 1728, 2048]\" data-aspectratio=\"1.0\" data-sizes=\"auto\" alt=\"Pure Cotton Underwear for Women\">\n\n                                            <noscript>\n\n                                                <img src=\"//cdn.shopify.com/s/files/1/0376/7258/3227/collections/women-underwear_1024x1024.jpg?v=1611675730\" alt=\"Pure Cotton Underwear for Women\" class=\"rimage__image\">\n                                            </noscript>\n                                        </div>\n                                    </div>\n\n                                </a>\n                            </div>\n                            <div class=\"product-block__title\">\n                                <a href=\"/collections/womens-underwear\">womens underwear</a>\n                            </div>\n                        </div>\n\n                        <div class=\"product-block grid-flex__item one-third small-down--one-half\">\n                            <div class=\"hover-images global-border-radius\">\n                                <a class=\"product-block__image image-one\" href=\"/collections/kids-underwear\">\n                                    <div class=\"rimage-outer-wrapper\" style=\"max-width: 1000px; max-height: 1000px\">\n                                        <div class=\"rimage-wrapper lazyload--placeholder\" style=\"padding-top:100.0%\">\n\n                                            <img class=\"rimage__image lazyload fade-in \" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'/%3E\" data-src=\"//cdn.shopify.com/s/files/1/0376/7258/3227/collections/kids-underwear_{width}x.jpg?v=1611683648\" data-widths=\"[180, 220, 300, 360, 460, 540, 720, 900, 1080, 1296, 1512, 1728, 2048]\" data-aspectratio=\"1.0\" data-sizes=\"auto\" alt=\"Soft Organic Cotton Underwear for Kids\">\n\n                                            <noscript>\n\n                                                <img src=\"//cdn.shopify.com/s/files/1/0376/7258/3227/collections/kids-underwear_1024x1024.jpg?v=1611683648\" alt=\"Soft Organic Cotton Underwear for Kids\" class=\"rimage__image\">\n                                            </noscript>\n                                        </div>\n                                    </div>\n\n                                </a>\n                            </div>\n                            <div class=\"product-block__title\">\n                                <a href=\"/collections/kids-underwear\">kids underwear</a>\n                            </div>\n                        </div>\n\n                        <div class=\"product-block grid-flex__item one-third small-down--one-half\">\n                            <div class=\"hover-images global-border-radius\">\n                                <a class=\"product-block__image image-one\" href=\"/collections/mens-underwear\">\n                                    <div class=\"rimage-outer-wrapper\" style=\"max-width: 1000px; max-height: 1000px\">\n                                        <div class=\"rimage-wrapper lazyload--placeholder\" style=\"padding-top:100.0%\">\n\n                                            <img class=\"rimage__image lazyload fade-in \" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'/%3E\" data-src=\"//cdn.shopify.com/s/files/1/0376/7258/3227/collections/mens-underwear_{width}x.jpg?v=1611679567\" data-widths=\"[180, 220, 300, 360, 460, 540, 720, 900, 1080, 1296, 1512, 1728, 2048]\" data-aspectratio=\"1.0\" data-sizes=\"auto\" alt=\"Pure Organic Cotton Underwear for Men\">\n\n                                            <noscript>\n\n                                                <img src=\"//cdn.shopify.com/s/files/1/0376/7258/3227/collections/mens-underwear_1024x1024.jpg?v=1611679567\" alt=\"Pure Organic Cotton Underwear for Men\" class=\"rimage__image\">\n                                            </noscript>\n                                        </div>\n                                    </div>\n\n                                </a>\n                            </div>\n                            <div class=\"product-block__title\">\n                                <a href=\"/collections/mens-underwear\">mens underwear</a>\n                            </div>\n                        </div>\n\n                    </div>\n                </div>\n            </section>\n</div>"
+          }
+        },
+        "image_with_text_UTF3CQ": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/down-there-blog.jpg",
+            "section_background_colour": "#f5e7da",
+            "section_text_colour": "#71a6ae",
+            "align": "left",
+            "title": "itchy skin matters",
+            "text": "<p>We’re a hub of support and information for people with sensitive skin. Through our blog ’Itchy Skin Matters’ we aim to raise the voices of those who are often overlooked within the eczema community. You’ll also find our personal insights, top tips and expert advice on our website.  </p>",
+            "url_text": "Blog",
+            "url": "shopify://blogs/itchy-skin-matters/what-happens-when-eczema-strikes-down-there",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "collection_fhgWjF",
+        "richtext_ptm9GR",
+        "image_with_text_3xxxy7",
+        "image_with_text_nLKRdz",
+        "custom_html_ftqN7b",
+        "image_with_text_UTF3CQ"
+      ],
+      "disabled": true,
+      "settings": {
+        "show_title": false
+      }
+    },
+    "featured_collection_Ck3CYj": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Womens Underwear",
+        "link_text": "Shop now",
+        "collection": "womens-cotton-underwear",
+        "show_vendor": false,
+        "enable_carousel": true,
+        "grid": 4,
+        "row_count": 1
+      }
+    },
+    "featured_collection_fwpbA8": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Mens Underwear",
+        "link_text": "Shop now",
+        "collection": "mens-cotton-underwear",
+        "show_vendor": false,
+        "enable_carousel": true,
+        "grid": 4,
+        "row_count": 1
+      }
+    },
+    "image_with_text_9eLJxG": {
+      "type": "image-with-text",
+      "settings": {
+        "image": "shopify://shop_images/Cottonique_Bras.jpg",
+        "image_link": "",
+        "image_size": "0",
+        "image_position": "left",
+        "title": "Organic Cotton for Sensitive or Itchy Skin",
+        "text": "<p>The right fabric for sensitive, itchy or eczema prone skin needs to be chemical-free, latex free and washable at 60 degrees to properly remove creams, dead skin and dust mites. Organic Cotton fits the bill perfectly. </p><p>This breathable sustainable fabric is light enough to float over irritated skin yet strong enough to protect it.  It looks good and lasts well.</p>",
+        "button_label": "Find out more >",
+        "button_link": "shopify://blogs/clothing-for-eczema",
+        "url_style": "button_1",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#333333"
+      }
+    },
+    "eq_04_shop_by_category_cXhkVL": {
+      "type": "eq-04-shop-by-category",
+      "blocks": {
+        "category_hc3Vhe": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/shop-by-category2.jpg",
+            "category_name": "Women",
+            "category_link": "shopify://collections/womens-cotton-clothing"
+          }
+        },
+        "category_AFcn7y": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/shop-by-category1.jpg",
+            "category_name": "Men",
+            "category_link": ""
+          }
+        },
+        "category_A7BhNN": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/shop-by-category7.jpg",
+            "category_name": "Kids",
+            "category_link": "shopify://collections/kids"
+          }
+        },
+        "category_y4HcUR": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/skin-care-new.png",
+            "category_name": "Skincare",
+            "category_link": "shopify://collections/skincare"
+          }
+        }
+      },
+      "block_order": [
+        "category_hc3Vhe",
+        "category_AFcn7y",
+        "category_A7BhNN",
+        "category_y4HcUR"
+      ],
+      "name": "EQ 04 Shop By Category",
+      "settings": {
+        "sec_heading": "More From Eczema Clothing",
+        "text": "",
+        "button_text": "shop now",
+        "button_link": "",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "eq_01_usp_kXawmJ": {
+      "type": "eq-01-usp",
+      "blocks": {
+        "image_with_text_e3UV4X": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "logo": "shopify://shop_images/Label_Free_-_Cream_586x586_d4ff1ac6-d4b0-4e07-8e1e-2c94a7cf8ebe.png",
+            "text": "Label Free"
+          }
+        },
+        "image_with_text_6RnqEW": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_e3UV4X",
+        "image_with_text_6RnqEW"
+      ],
+      "disabled": true,
+      "name": "EQ 01 USP",
+      "settings": {}
+    },
+    "eq_07_our_clothes_fECMx6": {
+      "type": "eq-07-our-clothes",
+      "blocks": {
+        "features_NAWztH": {
+          "type": "features",
+          "settings": {
+            "image": "shopify://shop_images/100_Organic_Cotton_-_Blue_586x586_192fc6ec-d7d1-4e6f-a18d-082350aa1dc0.png",
+            "heading": "100% Organic Cotton",
+            "text": ""
+          }
+        },
+        "features_TKXGGF": {
+          "type": "features",
+          "settings": {
+            "image": "shopify://shop_images/Flat_Seams_-_Light_Blue_586x586_8759874c-5b4f-4bf6-837e-8c06f402694d.png",
+            "heading": "Flat Seams",
+            "text": ""
+          }
+        },
+        "features_nhTy63": {
+          "type": "features",
+          "settings": {
+            "image": "shopify://shop_images/Label_Free_-_Cream_586x586_d4ff1ac6-d4b0-4e07-8e1e-2c94a7cf8ebe.png",
+            "heading": "Label-Free",
+            "text": ""
+          }
+        },
+        "features_kz89Nd": {
+          "type": "features",
+          "settings": {
+            "image": "shopify://shop_images/No_Harmful_Chemicals_-_Green_586x586_b6f080f8-e354-4b3a-b59a-cf703904e05b.png",
+            "heading": "No Harmful Chemicals",
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "features_NAWztH",
+        "features_TKXGGF",
+        "features_nhTy63",
+        "features_kz89Nd"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Why Choose Eczema Clothing?",
+        "text": "",
+        "enable_bottom_sec": false,
+        "button_text": "shop now",
+        "button_link": "",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    }
+  },
+  "order": [
+    "full_width_image_section_tt88bE",
+    "full_width_image_section_8PxV9A",
+    "main",
+    "featured_collection_Ck3CYj",
+    "featured_collection_fwpbA8",
+    "image_with_text_9eLJxG",
+    "eq_04_shop_by_category_cXhkVL",
+    "eq_01_usp_kXawmJ",
+    "eq_07_our_clothes_fECMx6"
+  ]
+}

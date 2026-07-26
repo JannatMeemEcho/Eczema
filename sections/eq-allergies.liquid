@@ -1,0 +1,85 @@
+{{ 'eq-allergies.css' | asset_url | stylesheet_tag }}
+
+<section class="eq-allergies">
+  <div class="cus-container">
+    <div class="eq-allergies__title-wrap">
+      <div class="eq-allergies__title">
+        <h2>{{ section.settings.heading }}</h2>
+        {{ section.settings.text }}
+      </div>
+      {% if section.settings.article_button_text != '' %}
+        <a href="{{ section.settings.article_button_url }}" class="btn-text-link">{{ section.settings.article_button_text }} ></a>
+      {% endif %}
+    </div>
+    {% if section.settings.blog != blank %}
+      <div class="eq-allergies__content js-allergies-slider">
+        {% for article in blogs[section.settings.blog].articles limit: 4 %}
+          <div class="slide">
+            <div class="eq-allergies__box">
+              <a href="{{ article.url }}" class="article_image">
+                <img src="{{ article.image | img_url: '2x' }}" width="310" height="199" alt="">
+              </a>
+              <div class="eq-allergies__box-desc">
+                <a href="{{ article.url }}" class="article_title">
+                  {{ article.title }}
+                </a>
+                <p>{{ article.published_at | date: '%d-%m-%Y' }}</p>
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+    {% if section.settings.article_button_text != '' %}
+      <div class="eq-allergies__btn-wrap">
+        <a href="{{ section.settings.article_button_url }}" class="eq-allergies__btn">{{ section.settings.article_button_text }}&nbsp;></a>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "EQ Article Slider",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Allergies"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text"
+    },
+    {
+      "type": "text",
+      "id": "article_button_text",
+      "label": "Button Text",
+      "default": "all Allergies"
+    },
+    {
+      "type": "url",
+      "id": "article_button_url",
+      "label": "Button URL"
+    },
+    {
+      "type": "blog",
+      "id": "blog",
+      "label": "Blog"
+    }
+  ],
+  "presets": [
+    {
+      "name": "EQ Article Slider"
+    }
+  ]
+}
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

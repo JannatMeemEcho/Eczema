@@ -1,0 +1,79 @@
+{{ 'eq-our-latest-blog.css' | asset_url | stylesheet_tag }}
+<section class="our-latest-blog">
+    <div class="our-latest-blog__top-shape">
+        <img data-src="{{ 'our-latest-blog-shape.svg' | file_url }}" class="lazyload" alt="Shaap" />
+    </div>
+    <div class="cus-container">
+        <div class="our-latest-blog__title">
+            <h2>{{ section.settings.heading }}</h2>
+            {{ section.settings.text }}
+        </div>
+        <div class="our-latest-blog__content js-our-latest-blog-slider">
+            {% for block in section.blocks %}
+            {% assign article = block.settings.article %}
+            {% if article != blank %}
+            <div class="slide">
+                <div class="our-latest-blog__box">
+                    {% if block.settings.blog_image != blank %}
+                    <a href="{{ article.url }}" class="our-latest-blog__main-image">
+                        <img src="{{ block.settings.blog_image | img_url: 'master' }}" alt="Our Latest Post" />
+                    </a>
+                    {% endif %}
+                    <div class="our-latest-blog__box-desc">
+                        <span>{{ article.published_at | date: "%B %d, %Y" }}</span>
+                        <a href="{{ article.url }}" class="our-latest-blog__main-title">{{ article.title }}</a>
+                        <a href="{{ article.url }}" class="link-read-more"><b>Read More</b> <img src="{{ 'read-more-arrow.svg' | file_url }}" alt="Link Arrow" /></a>
+                    </div>
+                </div>
+            </div>
+             {% endif %}
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+{% schema %}
+{
+   "name":"EQ Our Blog",
+   "settings":[
+        {
+            "type": "textarea",
+            "id": "heading",
+            "label": "Heading",
+            "default": "Read Our Latest Blog"
+        },
+        {
+            "type": "richtext",
+            "id": "text",
+            "label": "Text"
+        }
+      
+   ],
+   "blocks":[
+      {
+         "type":"article",
+         "name":"Article",
+         "settings":[
+           {
+                "type": "image_picker",
+                "id": "blog_image",
+                "label": "Article Image"
+            },
+            {
+                "type": "article",
+                "id": "article",
+                "label": "Article"
+            }
+         ]
+      }
+   ],
+   "presets":[
+      {
+         "name":"EQ 13 Our Blog",
+         "settings":{
+            
+         }
+      }
+   ]
+}
+{% endschema %}

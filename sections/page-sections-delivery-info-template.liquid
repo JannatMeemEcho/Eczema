@@ -1,0 +1,97 @@
+<div class="container container--no-mobile-padding" data-section-id="{{ section.id }}" data-section-type="page-delivery-info-template">
+  <div class="reading-width">
+    <h1 class=" {% unless section.settings.show_title %}visually-hidden{% endunless %} large-title row">{{ page.title }}</h1>
+    <div class="rte rte--expanded-images">
+      {{ page.content }}
+    </div>
+  </div>
+  <div class="page-width large-row-under">
+    {% for block in section.blocks %}
+      {% if block.type == 'richtext' %}
+
+        <style>
+          .block-{{ block.id }}.rich-text {
+            background-color: {{ block.settings.richtext_background_colour }};
+            color: {{ block.settings.richtext_text_colour }};
+          }
+        </style>
+    
+     <section class="large-row rich-text global-border-radius block-{{ block.id }} text-{{ block.settings.align }}" {{ block.shopify_attributes }}>
+          <div class="reading-width large-section">
+            <h1 class="title large-title">{{ block.settings.title }}</h1>
+            <div class="rte">
+              {{ block.settings.text }}
+            </div>
+          </div>
+        </section>
+     <div class="large-row" {{ block.shopify_attributes }}>
+          <div class="page-width">
+            {{ block.settings.custom_html }}
+          </div>
+        </div>
+
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>
+
+
+
+{% schema %}
+  {
+    "name": "Delivery page",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "show_title",
+        "label": "Show title",
+        "default": true
+      }
+    ],
+    "blocks": [
+      {
+        "type": "richtext",
+        "name": "Rich text",
+        "settings": [
+          {
+            "type": "text",
+            "id": "title",
+            "label": "Heading",
+            "default": "Rich text"
+          },
+          {
+            "type": "richtext",
+            "id": "text",
+            "label": "Content",
+            "default": "<p>Use this section to highlight key sections in your store</p>"
+          },
+          {
+            "type": "color",
+            "id": "richtext_background_colour",
+            "label": "Background color",
+            "default": "#f2f2f2"
+          },
+          {
+            "type": "color",
+            "id": "richtext_text_colour",
+            "label": "Text color",
+            "default": "#333333"
+          },
+          {
+            "type": "select",
+            "id": "align",
+            "label": "Text alignment",
+            "options": [
+              { "value": "left", "label": "Left" },
+              { "value": "center", "label": "Center" }
+            ],
+            "default": "left"
+          }
+        ]
+      }
+]
+  }
+{% endschema %}
+
+
+

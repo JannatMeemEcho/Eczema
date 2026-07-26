@@ -1,0 +1,98 @@
+{{ 'eq-blog-home-articles.css' | asset_url | stylesheet_tag }}
+
+<section class="eq-blog-home-articles">
+  <div class="cus-container">
+    <div class="eq-blog-home-articles__wrap">
+      <div class="eq-blog-home-articles__title-wrap">
+        <div class="eq-blog-home-articles__title">
+          <h2>{{ section.settings.heading }}</h2>
+          {{ section.settings.text }}
+        </div>
+        <a href="{{ section.settings.article_button_url }}" class="btn-text-link">{{ section.settings.article_button_text }} ></a>
+      </div>
+      <div class="article-design-wrap">
+        {% comment %}
+        {% for block in section.blocks %}
+          {% if block.settings.article != blank %}
+            <div class="article-design-wrap__box">
+              <a href="javascript:void(0)" class="article-design-wrap__img">
+                <img src="{{ block.settings.article.image | img_url: '2x' }}" width="150" height="83" alt="">
+              </a>
+              <div class="article-design-wrap__desc">
+                <a href="{{ block.settings.article.url }}" class="article-design-wrap__title">
+                  {{- block.settings.article.title -}}
+                </a>
+                <p>{{ block.settings.article.published_at | date: '%B %d, %Y' }}</p>
+              </div>
+            </div>
+          {% endif %}
+        {% endfor %}
+        {% endcomment %}
+         {% for article in blogs[section.settings.sec_blog].articles limit: 4 %}
+            <div class="article-design-wrap__box">
+              <a href="{{ article.url }}" class="article-design-wrap__img">
+                <img src="{{ article.image | img_url: '2x' }}" width="150" height="83" alt="">
+              </a>
+              <div class="article-design-wrap__desc">
+                <a href="{{ article.url }}" class="article-design-wrap__title">
+                  {{- article.title -}}
+                </a>
+                <p>{{ article.published_at | date: '%B %d, %Y' }}</p>
+              </div>
+            </div>
+          {% endfor %}
+      </div>
+      {% if section.settings.article_button_text != '' %}
+      <div class="eq-blog-home-articles__btn-wrap">
+        <a href="{{ section.settings.article_button_url }}" class="eq-blog-home-articles__btn">{{ section.settings.article_button_text }} ></a>
+      </div>
+    {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "EQ Blog Home Articles",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Clothing for Eczema"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text"
+    },
+    {
+      "type": "blog",
+      "id": "sec_blog",
+      "label": "Blog"
+    },
+    {
+        "type": "text",
+        "id": "article_button_text",
+        "label": "Button Text",
+        "default": "all Clothing for Eczema"
+      },
+      {
+        "type": "url",
+        "id": "article_button_url",
+        "label": "Button URL"
+      }
+  ],
+  "presets": [
+    {
+      "name": "EQ Blog Home Articles"
+    }
+  ]
+}
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

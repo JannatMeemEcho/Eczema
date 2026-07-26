@@ -1,0 +1,71 @@
+{{ 'eq-feature-blog.css' | asset_url | stylesheet_tag }}
+
+<section class="eq-feature-blog">
+    <div class="cus-container">
+        <div class="eq-feature-blog__wrap">
+            <div class="eq-feature-blog__left">
+                 <a href="{% if section.settings.select_article != blank %}{{ section.settings.select_article.url }}{% else %}javascript:;{% endif %}">
+                    <h2>{{ section.settings.blog_title }}</h2>
+                </a>
+                <p>{{ section.settings.blog_desc }}</p>
+                <span>{{ section.settings.blog_date }}</span>
+            </div>
+            {% if section.settings.blog_image != blank %}
+            <div class="eq-feature-blog__right">
+                <a href="{% if section.settings.select_article != blank %}{{ section.settings.select_article.url }}{% else %}javascript:;{% endif %}">
+                    <figure>
+                        <img src="{{ section.settings.blog_image | img_url: '2x' }}" width="548" height="314" alt="" />
+                    </figure>
+                </a>
+            </div>
+        {% endif %}
+        </div>
+    </div>
+</section>
+
+{% schema %}
+{
+  "name": "EQ Feature Blog",
+  "settings": [
+    {
+        "type": "image_picker",
+        "id": "blog_image",
+        "label": "Blog Image"
+    },
+    {
+        "type": "textarea",
+        "id": "blog_title",
+        "label": "Blog Title",
+        "default": "Featured: Blog Post 2"
+    },
+    {
+        "type": "textarea",
+        "id": "blog_desc",
+        "label": "Blog Description",
+        "default": "blog description"
+    },
+    {
+        "type": "text",
+        "id": "blog_date",
+        "label": "Date",
+        "default": "16/09/2024"
+    },
+    {
+        "type": "article",
+        "id": "select_article",
+        "label": "Select Blog Post"
+    }
+  ],
+  "presets": [
+    {
+      "name": "EQ Feature Blog"
+    }
+  ]
+}
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

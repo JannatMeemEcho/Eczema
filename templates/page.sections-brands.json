@@ -1,0 +1,381 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page-sections-brands-template",
+      "blocks": {
+        "image_with_text_yJKcQf": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/Allergy_UK_template_4.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Albero Natur",
+            "text": "<p>ALBERO NATUR is a brand established in 2013 under the umbrella of parent company LEELA COTTON.  Headquartered in Bremen, Germany, their production facilities are in Izmir and Istanbul in Turkey using organic cotton grown in Turkey.  </p><p><strong>Both companies are GOTS-certified,</strong> with all their products coming from organically grown cotton and being <strong>manufactured under fair and ethical conditions.</strong>  Albero offers a broad range of comfy cotton garments for both men and women. </p><p>Our customers particularly like that they do not have garment labels but use vegetable dye instead to identify the garments sizing etc.</p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/albero",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_ymLqtM": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/For_Her_Xmas_Gif_email_and_socials.png",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Balmonds",
+            "text": "<p>Founded in 2007,  Balmonds is a family-run skincare brand with a commitment to gentle, effective care for sensitive and eczema-prone skin. </p><p>Their natural, soothing formulas use <strong>nourishing ingredients without harsh chemicals</strong>, making them ideal for anyone  seeking safe relief for themselves or their children. <br/><br/>Their Skin Salvation Balm is the UK’s first 100% natural cream for eczema to be officially classified as a Medical Device, providing a synthetic-free option to help treat the symptoms of eczema and psoriasis and care for dry, itchy skin.<br/><br/></p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/balmonds",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_N6J76x": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/Beauty_Kin.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Beauty Kin",
+            "text": "<p>Beauty Kin's aim is to provide <strong>concentrated skincare without compromises</strong>. Their UK made Soothe Bars are made using a non drying formula that is <strong>vegan and cruelty free </strong>and soothing for dry, sensitive skin. </p><p>As a brand, Beauty Kin really care about the environment and are proud to be Vegan Society accredited, RSPO certified, and Cruelty-Free. All packaging is fully recyclable and their bars use 90% less water to manufacture than gels and liquid soaps.</p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/beauty-kin",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_y8Yka8": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/codex.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Codex",
+            "text": "<p>Codex Labs works alongside dermatologists and ethnobotanists to craft skincare that nurtures the microbiome and promotes healthy skin, all while prioritising sustainability. From thoughtfully designed formulas to eco-conscious packaging, their products harness the benefits of plants and are and are supported by clinical research.</p><p>Their gentle yet effective products are <strong>suitable for anyone with sensitive skin.</strong></p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/codex",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_8j3RzL": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/Allergy_UK_template_6.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Comazo",
+            "text": "<p>COMAZO, based in Southern Germany,  was founded in 1884 by Conrad Maier who started out manufacturing fabrics. Underwear manufacturing followed and <strong>they have now been doing this for over 100 years. </strong></p><p>In early 2009, they became <strong>the first German underwear company to be Fairtrade-licensed </strong>after launching their first Fairtrade underwear collection made from 100% fair trade organic cotton under the brand label Comazo Earth.  </p><p>In January 2021, Earth Ltd was founded as a spin-off of the Comazo Group and exclusively produces sustainably made fair trade cotton underwear that is also GOTS certified. </p><p>The Comazo group carefully controls its entire manufacturing chain with all production in house. Fabrics are bleached, dyed, finished and cut using modern and environmentally progressive processes. Quality yarn is a priority for them to ensure a super soft finish to garments (with minimal shrinkage) for adults and kids. </p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/comazo",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_gBb7FW": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/Master_-_email_square_square_banner_10.png",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Cotton Comfort",
+            "text": "<p>Created to provide suitable clothing for children with eczema, Cotton Comfort was founded in 1980 under the brand name ‘Cotton On’.  Dorothy Clark, whose daughter suffered with severe eczema, was a pioneer in the use of 100% pure Organic Cotton. Starting with girls tights and nightwear Cotton On revolutionized the lives of thousands suffering from severe eczema in the UK and Cotton Comfort garments are now stocked by eczema specialists around the world.  The garments have also been endorsed by Great Ormond Street Hospital consultants.  </p><p><strong>The entire range has been approved by Allergy UK.</strong> Garments have been scientifically assessed and approved by qualified dermatologists on behalf of Allergy UK and are deemed to be suitable for people with eczema, sensitive skin and allergies to dust mites, latex and synthetic fibres.</p><p>100% Organic Cotton is used for all garments and the majority of the garments are protected by UK registration.  Production is currently in Turkey, India and Ukraine with generally family or communally owned factories that meet high ethical standards. </p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/cotton-comfort",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_BWDM6x": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/Cottonique_-_Branding.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Cottonique",
+            "text": "<p>Founded by a CEO who suffered from serious atopic dermatitis as a child, Cottonique’s mission is to provide solutions for the millions of people who suffer quietly everyday from the harmful fabrics, chemicals, allergens, and irritants in clothing. They have applied <strong>over a decade of innovation</strong> in clothing production to bring you allergy-free cotton clothing safe from allergens, irritants, and other harmful chemicals. </p><p>Cottonique is a US company that manufactures in the Philippines using <strong>GOTS-certified cotton </strong>from India and products include <strong>latex/spandex-free and chemical-free</strong> 100% cotton bras, briefs, shorts, t-shirts, and nightwear, both in elasticized and non-elastic styles. </p><p>Cottonique eliminates the use of bleaching compounds, colour dyes and textile resins that can pose a threat to sensitive skin. The <strong>cotton used is 100% organically-grown</strong> and the fabric is highly absorbent and breathable.</p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/cottonique",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_AtniwY": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/eco-outfitters-product.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "EcoOutfitters",
+            "text": "<p>EcoOutfitters was founded by two London mothers who were frustrated that so many school uniforms are made of polyester, acrylic or polycotton mix.<br/>They wanted the uniforms their kids have to wear for at least 35 hours a week made ethically, with natural and planet-friendly fabrics which have<strong> no nasty chemicals</strong>, so that kids can be comfortable and allergy-free during the school day. </p><p>So they created EcoOutfitters to provide school uniform<strong> made from 100% pure organic cotton which is not treated with any nasties </strong>such as chlorine bleach, Teflon, formaldehyde, and does not contain any toxic dyes, keeping kids cool and healthy while they learn.  </p><p>Manufacturing is in India and Turkey and their supply chain, from seed to the final product, is <strong>certified by GOTS</strong> (Global Organic Textile Standard) against their strict environmental and social criteria. Every stage in making their organic uniforms, such as spinning, knitting, dyeing, and sewing is done without the use of any toxic substances that can affect children’s development and wreak havoc to our already fragile ecosystem. </p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/ecooutfitters",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_UtnatJ": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/juliemay-product.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Juliemay",
+            "text": "<p>Juliemay is an allergy-free lingerie brand that helps women with eczema and allergies look and feel their best by providing a safe and comfortable alternative. All products available have been certifed as ‘allergy friendly’ by Allergy UK, with the bra sets boasting synthetic, nickel and latex-free labels, alongside being elastane allergy-friendly. Their cotton bra, cotton knickers and silk lingerie are 100% pure silk lined and are made of superior quality Pima cotton and pure silk that are luxuriously soft, lightweight and breathable. By using organic cotton as the main fabric, the brand has curated underwear that is hypoallegenic and breathable unlike<br/>traditional bras that can often create thermal insulation and feel uncomfortable as a result.  The cotton used is tightly woven to eliminate that sweaty feeling and its feel is three times softer than ordinary cotton. </p><p>Their designers have worked with dermatologists to help customers relieve uncomfortable symptoms and reduce exposure to their triggers, whilst ensuring that collections are comfortable and durable.  Juliemay Lingerie having helped many women regain confidence through products that are feminine, ethically made and allergy-free. The garments are produced in China, just over the border from Hong Kong, in a factory that is owned and managed by Tiffany’s (Juliemay founder) family which enables them to product high quality garments with 100% pure silk at a reasonable price yet also maintain high ethical standards. </p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/juliemay",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_jn3LTV": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/grodo-strumpf-product.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Grödo",
+            "text": "<p>The company Wilhelm Grözinger Strumpffabrik GmbH, who sell under the Grödo brand, was founded in 1924 in Dornhan in the Black Forest in south west Germany.  </p><p>Since 1982 they have been intensively involved in the production of hosiery made from pure natural fibres. <strong>They develop the highest quality products</strong> with passion and in line with their philosophy \"In harmony with people, the environment and wearing comfort\". </p><p>From small beginnings they have developed an extensive range of natural socks and tights for babies, children and adults. They use excellent yarns for this production, which are exclusively dyed in Germany and produced in Eastern Europe (Croatia, Slovenia and Slovakia). In their natural collection stocked by Eczema Clothing, <strong>they only use GOTS certified cotton </strong>from controlled organic cultivation. Grödo has been a member of the International Association of the Natural Textile Industry (IVN) for 20 years.</p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/grodo",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_LCPDWw": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/Allergy_UK_template_5.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Karpasa",
+            "text": "<p>Karpasa London are creators of 100% organic cotton, 360 thread count, high-quality bedding designed to provide every day luxury that is soft on the skin. </p><p>Their entire bedding range is made sustainably, without the use of any pesticides or harmful chemicals, making it ideal for anyone with sensitive skin. </p><p>All Karpasa products are of high quality - made to last, soft in texture, more resilient and allow better airflow. </p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/karpasa",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_THMnUF": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/3174_-_Fathers_Day_2024-Email_Banner_28dd8604-f464-4ff9-86be-dd47465518cd.png",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Kite",
+            "text": "<p>Made using beautifully soft fabric with attention to detail and no compromise when it comes to quality.  </p><p>As a brand they are <strong>proud to be GOTS certified.</strong> All the elements in their supply chain – ranging from the cotton grower to embroiderers – have been inspected to ensure they meet comprehensive organic and ethical standards.<br/> <br/>They are committed to using only the softest organic fabrics and craft each garment to provide exceptional fit, comfort and durability. </p><p>Explore the range and find colourful comfort for kids and women. </p><p> </p><p></p><p></p><p></p><p></p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/kite",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_Wtwgbx": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/living-crafts-product.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Living Crafts",
+            "text": "<p>LIVING CRAFTS began more than 30 years ago as a sole-trader-business in a garage.  Based in Selbitz, eastern Germany, it has grown to become a prominent eco-friendly company successfully producing high-quality natural textiles under environmentally friendly and socio-economically fair conditions. </p><p>Being responsible towards nature is first and foremost for LIVING CRAFTS. This approach dictates the strict ecological guidelines and parameters in their production and manufacturing processes as well as in trading and transporting their products. LIVING CRAFTS use <strong>GOTS-certified organic cotton</strong> grown in Turkey and India – this ensures their raw materials are<strong> grown organically without pesticides or chemical additives</strong> in the cultivation and processing of the raw materials; their colours are free from poison; they condition their textiles without using any chemical additives; they pay attention to fair working  conditions at their production sites.  Moreover, they choose <strong>environmentally friendly, non-toxic dyes for our fabrics, </strong>keep the environmental impact as low as possible and also fund a research and development department which looks into the use of innovative natural fibres.</p><p>Sustainability is not a vogue word for LIVING CRAFTS but a matter of tradition which they are proud of. They hold themselves to high standards such as GOTS and are regularly checked and verified by independent institutes.</p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/living-crafts",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_Kqy4P7": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/E27.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Medovie",
+            "text": "<p>MEDOVIE want to be the first company in the world<strong> providing safe, effective, natural and proven by science products</strong> which are here for the long term. By mixing the wisdom of traditional Chinese Medicine with advanced research and providing long lasting, holistic comfort to those with restless skin problems through their products and ongoing consultation.</p><p>Medovie has dedicated its efforts into extensive clinical studies with hundreds of subjects to develop the ground-breaking 3HX™ formula <strong>96% natural and proven to have positive and recognisable results to chronic skin conditions.</strong> Their scientists have overcome many challenges and developed a precise, stabilised method so that every time a product is developed it will have the same high active formulation.</p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/medovie",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_JAEUqT": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/Skincare_restock.png",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "MooGoo",
+            "text": "<p><br/>MooGoo is an Australian skincare brand known for its <strong>gentle, natural products made for sensitive and problem-prone skin. </strong></p><p>Originally created to soothe dairy cows, their first cream quickly became popular with people too — and the range has grown ever since. Today, MooGoo offers <strong>nourishing, chemical-free skincare</strong> trusted by all ages, especially those with eczema, psoriasis, and easily irritated skin.<br/><br/>MooGoo know there's no one-size-fits-all solution, but each formula is backed by research and made with care — the kind they'd use on their own families.<br/><br/></p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/moogoo",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_RdpKPp": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/Master_-_email_square_square_banner_7.png",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Nudea",
+            "text": "<p>At Nudea, <strong>comfort comes first - </strong>without compromising the planet. Their underwear is thoughtfully designed to feel effortlessly comfortable, using sustainable materials and responsible production methods. </p><p><strong>Made to be worn every day</strong> and loved for longer, Nudea proves that feeling good and doing good can go hand in hand.</p><p>Nudea is <strong>committed to doing better for people and the planet</strong> by using recycled, sustainable and innovative fabrics, operating transparently as a certified B Corporation</p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/nudea",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_D9Rwqx": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/Allergy_UK_template_ee92e907-d0b3-48aa-8365-6f1d94c34e4b.png",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "OatSoak",
+            "text": "<p>OatSoak is a gentle skincare brand <strong>dedicated to soothing sensitive, irritated, and eczema-prone skin</strong>. Rooted in the calming power of oats and clean, natural materials, they offer thoughtfully designed, small-batch essentials that bring comfort without compromise. </p><p><strong>Made for the whole family</strong>, their products focus on softness, simplicity, and skin-kind innovation to help calm irritation, so everyone can rest, recover, and feel at ease in their skin.<br/></p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/oatsoak",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_mMejbA": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/Master_-_email_square_square_banner_3_96fef780-6462-4d98-a56f-66a4ee0cc0c8.png",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Olsson Scandinavia",
+            "text": "<p>Olsson Scandinavia creates gentle-care hair essentials designed for people whose scalps can’t tolerate ordinary products. Born out of Scandinavian simplicity, the range was <strong>developed with dermatologists</strong> to provide salon-quality performance <strong>without fragrance, colourants or harsh ingredients.</strong> Every formula is crafted to minimise the risk of irritation and help calm sensitive, reactive or eczema-prone skin — making it a trusted choice for those living with eczema, psoriasis, dermatitis, or general scalp discomfort.</p><p><strong>Recommended by Allergy UK and Asthma Allergy Nordic</strong>, Olsson Scandinavia brings peace of mind to those who’ve struggled to find haircare that’s both effective and genuinely kind to their skin. It’s a thoughtful choice - and <strong>a perfect fit for our community </strong>seeking comfort and calm in every part of their routine.</p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/olsson",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_AVRGXT": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/Skincare_restock_2.png",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "SilverGuard",
+            "text": "<p><br/>SilverGuard is a specialist brand known for its<strong> innovative use of silver fibre to help soothe and protect skin. </strong></p><p>Their soft, breathable textiles are designed to reduce irritation, support skin healing, and provide lasting comfort — especially for those dealing with itchy or inflamed skin conditions.<br/><br/>SilverGuard’s <strong>IONIC+ silver technology is naturally self-sanitising,</strong> helping to fight bacteria and viruses to keep skin cleaner and reduce breakouts.<br/><br/><br/><br/><br/></p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/silverguard",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_ftTyah": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/silver-msm-product.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Silver MSM",
+            "text": "<p>Living Energy Systems, who produce the Silver-MSM products, are based in the heart of rural Devon in south west England. What began in 1998 as a father’s attempts to produce irritant-free, effective skin and hair care products for his young family has developed into a company that develops artisanal, innovative, natural skincare products that helps customers internationally.</p><p><br/>Living Energy Systems combines the <strong>active ingredients colloidal silver and MicroSilverTM </strong>(a chemical-free, ECOCERT-approved component with astounding remedial properties) with the simple desire to produce effective and ethical solutions to a range of skin complaints. </p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/silver-msm",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_VYztdd": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/yoro-naturals-product.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "YoRo Naturals",
+            "text": "<p>YoRo Naturals was developed by an eczema mum, Jennifer, desperate for a natural solution to her son’s severe eczema. </p><p>Through numerous trials and errors, countless treatments, and lots and lots of patience, she finally found a combination of dietary changes, natural skincare and protective clothing to help heal her son’s skin by 98%. </p><p>YoRo Naturals, who supply our organic manuka skin soothing cream, is committed to helping others discover their own unique and natural skin healing journey.  After going through so many trials and errors to heal her son’s eczema, Jennifer was impassioned to create her own line of natural eczema skincare and clothing products that align with her own holistic and environmental values.  </p><p>Yoro Naturals’ natural skincare products are <strong>made with pure, simple, and effective ingredients</strong> you can pronounce. Whether you suffer from eczema, psoriasis, rosacea, acne, or another sensitive skin condition, their clean beauty products will help soothe and nourish your skin head-to-toe.</p>",
+            "url_text": "See the range",
+            "url": "shopify://collections/yoro-naturals",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_WpnfTj": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/gots-logo.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "What does GOTS mean?",
+            "text": "<p>GOTS (Global Organic Textile Standard) certification for a textile provides assurance that the cultivation and entire process of production are conducted in agreement with the globally approved GOTS standards. These standards ensure a sustainable chain of production of textiles, beginning with the cultivation of organic cotton, an environmentally and socially acceptable production approach right up to transparent labeling on the end product. GOTS also verify that everybody involved in the production chain is earning a fair wage and no child labour is used. By buying GOTS certified products you are not just buying organic, you are<br/>supporting sustainability and ethics in the textile industry.   </p><p>Organic cotton is grown without the use of synthetic fertilizers and harmful pesticides, keeping the soil fertile, water clean, and air pure for future generations.<br/>Organic cotton farmers and their families don’t have to handle any toxins, and they receive a premium price for their cotton, which can help elevate entire communities out of poverty.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_yJKcQf",
+        "image_with_text_ymLqtM",
+        "image_with_text_N6J76x",
+        "image_with_text_y8Yka8",
+        "image_with_text_8j3RzL",
+        "image_with_text_gBb7FW",
+        "image_with_text_BWDM6x",
+        "image_with_text_AtniwY",
+        "image_with_text_UtnatJ",
+        "image_with_text_jn3LTV",
+        "image_with_text_LCPDWw",
+        "image_with_text_THMnUF",
+        "image_with_text_Wtwgbx",
+        "image_with_text_Kqy4P7",
+        "image_with_text_JAEUqT",
+        "image_with_text_RdpKPp",
+        "image_with_text_D9Rwqx",
+        "image_with_text_mMejbA",
+        "image_with_text_AVRGXT",
+        "image_with_text_ftTyah",
+        "image_with_text_VYztdd",
+        "image_with_text_WpnfTj"
+      ],
+      "settings": {
+        "show_title": true
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

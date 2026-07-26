@@ -1,0 +1,77 @@
+{{ 'eq-related-specific-blog.css' | asset_url | stylesheet_tag }}
+
+<section class="eq-related-specific-blog">
+  <div class="cus-container">
+    <div class="eq-related-specific-blog__title">
+      <h2>{{ section.settings.heading }}</h2>
+    </div>
+  
+    <div class="eq-related-specific-blog__content">
+      {% for block in section.blocks %}
+            <div class="eq-related-specific-blog__box">
+        {% if block.settings.image != blank %}        
+        <a href="{{block.settings.url}}" class="blog_image">
+          <img
+            data-src="{{ block.settings.image | img_url: '2x' }}"
+            width="319"
+            height="193"
+            class="lazyload"
+            alt=""
+          >
+        </a>
+        {% endif %}
+        <a href="{{block.settings.url}}" class="blog_title">{{ block.settings.heading }}</a>
+      </div>
+      {% endfor %}  
+    </div>
+    
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "EQ Related Specific Blog",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "heading",
+      "label": "Heading", 
+      "default": "Looking for something specific?"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "image-with-text",
+      "name": "Image With Text",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+            "type": "textarea",
+            "id": "heading",
+            "label": "Heading"
+        },
+        {
+            "type": "url",
+            "id": "url",
+            "label": "URL"
+        }
+      ] 
+    }
+  ],
+  "presets": [
+    {
+      "name": "EQ Related Specific Blog"
+    }
+  ]
+}
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

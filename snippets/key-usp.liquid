@@ -1,0 +1,82 @@
+<div class="features-block">
+  {% for tag in product.tags %}
+    {% assign current_tag = tag | downcase %}
+    {% case current_tag %}
+      {% when 'usp: 100% organic cotton' %}
+        <div class="single-feature">
+          <p class="icon">
+            <img src="{{ '100 Organic Cotton icon.png' | asset_img_url: "40x40" }}" alt="100% Organic Cotton icon" loading="lazy">
+          </p>
+          <p class="text">100% Organic Cotton</p>
+        </div>
+      {% when 'usp: 98% organic cotton' %}
+        <div class="single-feature">
+          <p class="icon">
+            <img src="{{ '98 Organic Cotton icon.png' | asset_img_url: "40x40" }}" alt="98% Organic Cotton icon" loading="lazy">
+          </p>
+          <p class="text">98% Organic Cotton</p>
+        </div>
+      {% when 'usp: washable at 60 degree' %}
+        <div class="single-feature">
+          <p class="icon">
+            <img src="{{ 'Wash at 60 degrees icon.png' | asset_img_url: "40x40" }}" alt="Washable at 60&deg icon" loading="lazy">
+          </p>
+          <p class="text">Washable at 60&deg</p>
+        </div>
+      {% when 'usp: latex free' %}
+        <div class="single-feature">
+          <p class="icon"><img src="{{ 'Latex Free icon.png' | asset_img_url: "40x40" }}" alt="Latex free icon" loading="lazy"></p>
+          <p class="text">Latex free</p>
+        </div>
+      {% when 'usp: no internal label' %}
+        <div class="single-feature">
+          <p class="icon"><img src="{{ 'Label Free icon.png' | asset_img_url: "40x40" }}" alt="No internal label icon" loading="lazy"></p>
+          <p class="text">No internal label</p>
+        </div>
+      {% when 'usp: aids sleep' %}
+        <div class="single-feature">
+          <p class="icon"><img src="{{ 'Aids Sleep icon.png' | asset_img_url: "40x40" }}" alt="Aids sleep icon" loading="lazy"></p>
+          <p class="text">Aids sleep</p>
+        </div>
+      {% when 'usp: flat seams' %}
+        <div class="single-feature">
+          <p class="icon"><img src="{{ 'Flat Seams icon.png' | asset_img_url: "40x40" }}" alt="Flat seams icon" loading="lazy"></p>
+          <p class="text">Flat seams</p>
+        </div>
+      {% when 'usp: ultra soft' %}
+        <div class="single-feature">
+          <p class="icon"><img src="{{ 'Ultra Soft icon.png' | asset_img_url: "40x40" }}" alt="Ultra soft icon" loading="lazy"></p>
+          <p class="text">Ultra soft</p>
+        </div>
+    {% endcase %}
+  {% endfor %}
+</div>
+<style>
+  .features-block {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    border-radius: 4px;
+    background: #fafafa;
+    flex-wrap: wrap;
+  }
+  .single-feature {
+    width: 33.3%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px!important;
+    align-items: center;
+  }
+  .single-feature .icon {
+    width: 40px;
+    height: 40px;
+    margin-top: 0px;
+    margin-bottom: 15px;
+  }
+  .single-feature .text {
+    margin: 0;
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 14px;
+  }
+</style>

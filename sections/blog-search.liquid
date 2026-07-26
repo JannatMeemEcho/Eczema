@@ -1,0 +1,57 @@
+{{ 'blog-search.css' | asset_url | stylesheet_tag }}
+
+<section class="blog-search" id="blog-search-{{ section.id }}">
+    <div class="blog-search__title">{{ section.settings.title }}</div>
+    <div class="blog-search__container">
+      <input type="text" name="search" name="q" placeholder="{{ section.settings.placeholder }}" aria-label="{{ section.settings.placeholder }}">
+      <button type="submit" id="blog-search__button">{% render 'icon-search' %}</button>
+    </div>
+    <div class="blog-search__result-container" id="blog-search__results">
+        <div class="blog-search__results">
+          <div class="blog-search__empty-results">{{ section.settings.empty_results_message }}</div>
+        </div>
+        <predictive-search class="hidden">
+        </predictive-search>
+        <div class="blog-search__close-button">{% render 'icon-close' %}</div>
+    </div>
+</section>
+
+<script src="{{ 'blog-search.js' | asset_url }}" defer></script>
+
+
+
+{% schema %}
+{
+  "name": "Blog Search",
+  "class": "shopify-section--blog-search",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+        "type": "text",
+        "id": "title",
+        "label": "Title",
+        "default": "Search"
+    },
+    {
+      "type": "text",
+      "id": "placeholder",
+      "label": "Placeholder",
+      "default": "Search blog articles..."
+    },
+    {
+      "type": "text",
+      "id": "empty_results_message",
+      "label": "Empty Results Message",
+      "default": "No results found"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Blog Search",
+      "settings": {}
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,176 @@
+
+
+{{ 'eq-our-bestselling-products.css' | asset_url | stylesheet_tag }}
+<section class="our-bestselling-products">
+    <div class="cus-container">
+        <div class="our-bestselling-products__title">
+            <h4> {{ section.settings.preheading }}</h4>
+            <h2>{{ section.settings.heading }}</h2>
+        </div>
+        <div class="our-bestselling-products__content js-our-bestselling-products product-recommendations" data-url="{{ routes.product_recommendations_url }}?section_id={{ section.id }}&product_id={{ product.id }}&limit=4&intent=related">
+            {%- for product in recommendations.products -%}
+            <div class="slide">
+                <div class="our-bestselling-products__box">
+                    <a href="javascript:void(0)" class="our-bestselling-products__box-img">
+                        <img src="{{ product.featured_image | image_url: width: 300, height: 300 }}" alt="Our Bestselling Products" />
+                    </a>
+                    <div class="our-bestselling-products__box-content">
+                        <div class="review">
+                            <div
+                            id="reviews-div-c"
+                            class="ruk_rating_snippet"
+                            data-sku="{{product.variants | map: 'sku' | join: ';'}};{{product.variants | map: 'id' | join: ';'}};{{product.handle}};"
+                        ></div>
+                        </div>
+                        <a href="{{product.url}}" class="our-bestselling-products__text-title">{{ product.title }}</a>
+                        <select name="id" class="js_product_var_change actual-variants" style="display:none;">
+                            {% for variant in product.variants %}
+                              {% assign discount = variant.compare_at_price | minus: variant.price | times: 100.0 | divided_by: variant.compare_at_price | money_without_currency | replace: "0," %}
+                                <option
+                                data-qty-service="{{variant.inventory_policy}}"
+                                data-qty="{% if variant.inventory_policy == 'continue' %}3 {% elsif variant.inventory_quantity < 3 and variant.inventory_quantity > 0 and variant.inventory_policy == 'deny' %}{{variant.inventory_quantity}} {% elsif variant.inventory_quantity == 0 and variant.inventory_policy == 'deny' %}3 {% elsif variant.inventory_quantity > 3 and variant.inventory_policy == 'deny' %} 3{% elsif variant.inventory_quantity < 0 and variant.inventory_policy == 'deny' %}3 {% endif %}"
+                                test="{{variant.inventory_management}}"
+                                data-option1="{{variant.option1 | handle}}" 
+                                data-option2="{{variant.option2 | handle}}" 
+                                data-option3="{{variant.option3 | handle}}" 
+                                data-save="{% if  variant.compare_at_price >  variant.price %}{{ variant.compare_at_price | minus: variant.price | money_without_trailing_zeros }}{% endif %}" 
+                                data-available="{{ variant.available }}" 
+                                {% if variant.id == product.selected_or_first_available_variant.id %}selected{% endif %} value="{{ variant.id }}" 
+                                {% if variant.image != blank %}
+                                data-image="{{ variant.image | img_url: 'master' }}" 
+                                {% endif %}
+                                data-price="{{ variant.price | money_with_currency }}" 
+                                data-compareat-price="{{ variant.compare_at_price | money_with_currency }}" 
+                                data-discount="{{ variant.compare_at_price | minus: variant.price | money }}">{{ variant.title }}
+                              </option>
+                            {% endfor %}
+                        </select>
+                        <div class="our-bestselling-products__price">
+                          {% if product.selected_or_first_available_variant.compare_at_pric > product.selected_or_first_available_variant.price %}
+                            <del>{{ product.selected_or_first_available_variant.compare_at_price | money }}</del>
+                            {% endif %}
+                            <span>{{ product.selected_or_first_available_variant.price | money }}</span>
+                            {% if product.selected_or_first_available_variant.compare_at_price > product.selected_or_first_available_variant.price %}
+                            <label>Save {{ product.selected_or_first_available_variant.compare_at_price | minus: product.selected_or_first_available_variant.price | money }}</label>
+                            {% endif %}
+                        </div>
+                        {% for product_option in product.options_with_values %}
+                        <div class="our-bestselling-products__color-variant">
+                            {% for value in product_option.values %}
+                            {% assign option_name_in_small = product_option.name  %}
+                            {% if option_name_in_small == 'color' or option_name_in_small == 'Colour' %}
+                            {% assign valueImage = value | handle | append: '.png' %}
+                            <div class="our-bestselling-products__color-variant-box">
+                                <input type="radio" data-value="{{value | handle}}" name="{{ option_name_in_small }}" id="{{ section.id }}-{{block.id}}-{{ option_name_in_small | handleize }}-{{ value | handleize }}-{{product.title | handle}}" name="option-{{option_name_in_small}}" {% if product_option.selected_value == value %}checked{% endif %} />
+                                <label for="{{ section.id }}-{{block.id}}-{{ option_name_in_small | handleize }}-{{ value | handleize }}-{{product.title | handle}}" name="option-{{option_name_in_small}}" style="background-image: url({{ valueImage | file_img_url: 'master' }});"></label>
+                            </div>
+                            {% endif %}
+                            {% endfor %}
+                          
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+            {%- endfor -%}
+        </div>
+    </div>
+</section>
+
+<script src="https://widget.reviews.co.uk/rating-snippet/dist.js"></script>
+<link rel="stylesheet" href="https://widget.reviews.co.uk/rating-snippet/dist.css"/>
+<script>
+ratingSnippet("ruk_rating_snippet", {
+  store: "eczemaclothing.com",
+  mode: "default",
+  color: "#0E1311",
+  linebreak: false,
+  text: "Reviews",
+  singularText: "Review",
+  lang: "en",
+  usePolaris: true,
+  showEmptyStars: false,
+});
+</script>
+
+ 
+
+
+{% schema %}
+{
+   "name":"EQ Related Products",
+   "settings":[
+      {
+        "type": "textarea",
+        "id": "heading",
+        "label": "Heading"
+      },
+      {
+        "type": "textarea",
+        "id": "preheading",
+        "label": "Preheading"
+      }
+   ],
+   "presets":[
+      {
+         "name":"EQ Related Products",
+         "settings":{
+            
+         }
+      }
+   ]
+}
+{% endschema %}
+
+{% javascript %}
+  const handleIntersection = (entries, observer) => {
+    if (!entries[0].isIntersecting) return;
+
+    observer.unobserve(productRecommendationsSection);
+
+    const url = productRecommendationsSection.dataset.url;
+
+    fetch(url)
+      .then(response => response.text())
+      .then(text => {
+        const html = document.createElement('div');
+        html.innerHTML = text;
+        const recommendations = html.querySelector('.product-recommendations');
+
+        if (recommendations && recommendations.innerHTML.trim().length) {
+          productRecommendationsSection.innerHTML = recommendations.innerHTML;
+          $('.js-our-bestselling-products').slick({
+            slidesToShow: 3,
+            slidesToScroll: 1,
+            infinite: true,
+            arrows: true,
+            prevArrow: '<button type="button" class="prev-arrow"><svg width="48" height="49" viewBox="0 0 48 49" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="24" transform="matrix(-1 0 0 1 48 0.70166)" fill="#CED2DB"/><path d="M35 23.7017C35.5523 23.7017 36 24.1494 36 24.7017C36 25.2539 35.5523 25.7017 35 25.7017V23.7017ZM12.2929 25.4088C11.9024 25.0182 11.9024 24.3851 12.2929 23.9946L18.6569 17.6306C19.0474 17.2401 19.6805 17.2401 20.0711 17.6306C20.4616 18.0211 20.4616 18.6543 20.0711 19.0448L14.4142 24.7017L20.0711 30.3585C20.4616 30.749 20.4616 31.3822 20.0711 31.7727C19.6805 32.1633 19.0474 32.1633 18.6569 31.7727L12.2929 25.4088ZM35 25.7017L13 25.7017V23.7017L35 23.7017V25.7017Z" fill="#0B1E4C"/></svg></button>',
+            nextArrow: '<button type="button" class="next-arrow"><svg width="48" height="49" viewBox="0 0 48 49" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24.7017" r="24" fill="#CED2DB"/><path d="M13 23.7017C12.4477 23.7017 12 24.1494 12 24.7017C12 25.2539 12.4477 25.7017 13 25.7017V23.7017ZM35.7071 25.4088C36.0976 25.0182 36.0976 24.3851 35.7071 23.9946L29.3431 17.6306C28.9526 17.2401 28.3195 17.2401 27.9289 17.6306C27.5384 18.0211 27.5384 18.6543 27.9289 19.0448L33.5858 24.7017L27.9289 30.3585C27.5384 30.749 27.5384 31.3822 27.9289 31.7727C28.3195 32.1633 28.9526 32.1633 29.3431 31.7727L35.7071 25.4088ZM13 25.7017L35 25.7017V23.7017L13 23.7017V25.7017Z" fill="#0B1E4C"/></svg></button>',
+            responsive: [
+                {
+                    breakpoint: 992,
+                    settings: {
+                        slidesToShow: 2
+                    }
+                    
+                },
+                {
+                    breakpoint: 768,
+                    settings: {
+                        slidesToShow: 1
+                    }
+                }
+            ]
+        });
+        }
+      })
+      .catch(e => {
+        console.error(e);
+      });
+  };
+
+  const productRecommendationsSection = document.querySelector('.product-recommendations');
+  const observer = new IntersectionObserver(handleIntersection, {rootMargin: '0px 0px 200px 0px'});
+
+  observer.observe(productRecommendationsSection);
+{% endjavascript %}

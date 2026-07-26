@@ -1,0 +1,53 @@
+{{ 'eq-you-may-also.css' | asset_url | stylesheet_tag }}
+
+{% if article.metafields.custom.article_product != blank %} 
+<section class="eq-you-may-also">
+  <div class="cus-container">
+    <div class="eq-you-may-also__title">
+      <h2>{{ article.metafields.custom.article_product_section_heading }}</h2>
+    </div>
+    <div class="eq-you-may-also__content js-eq-you-may-also-slider">
+      {% for related_product in article.metafields.custom.article_product.value %}
+        <div class="slide">
+          <div class="eq-you-may-also__wrap">
+            <a href="{{ related_product.url }}" class="eq-you-may-also__img">
+              <img src="{{ related_product.featured_image | img_url: '2x' }}" width="266" height="266" alt="">
+            </a>
+            <a href="{{ related_product.url }}" class="eq-you-may-also__product-title">{{ related_product.title }}</a>
+            <p class="eq-you-may-also__price">{{ related_product.selected_or_first_available_variant.price | money }}</p>
+          </div>
+        </div>
+      {% endfor %} 
+    </div>
+  </div>
+</section> 
+{% endif %}
+
+{% schema %}
+{
+  "name": "EQ You May Also",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "blog_title",
+      "label": "Blog Title"
+    },
+    {
+      "type": "product_list",
+      "id": "product",
+      "label": "Product"
+    }
+  ],
+  "presets": [
+    {
+      "name": "EQ You May Also"
+    }
+  ]
+}
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

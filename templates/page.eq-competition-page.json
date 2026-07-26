@@ -1,0 +1,90 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page-story-template",
+      "blocks": {
+        "image_with_text_HYGPLj": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/jo-bonnie-1_1296x_848a1ea5-ed2a-458a-b68e-55cebcbd0d11.jpg",
+            "section_background_colour": "#f2efdc",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Our Story",
+            "text": "<p><strong>We are families whose lives have been dominated by eczema and allergies. </strong></p><p>Jo, who took over the business in 2021, and Dorothy, who founded it in 1980, have daughters who had severe eczema as young children.<br/>Nothing can prepare you or your family for the sheer distress of seeing your child suffering as they scratch at weeping, itchy sore skin or endure sleepless nights and stressful days. </p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_FbFP64": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/cotton-buds.jpg",
+            "section_background_colour": "#f2efdc",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "",
+            "text": "<p>This personal experience inspired both Dorothy and Jo to design and seek suitable clothing for their own children and then to provide this for others in similar situations.  </p><p>Cotton was by far the best available fabric – soft yet durable and washable at high temperatures.  Dorothy was a pioneer in the use of Organic Cotton, always focusing on natural products and avoiding the use of chemicals.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_n77jqG": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/X507-3.jpg",
+            "section_background_colour": "#fbeae5",
+            "section_text_colour": "#333333",
+            "align": "left",
+            "title": "",
+            "text": "<p>One of our first garments created the foundation for our best selling Eczema Scratch Mitten PJ, made under the brand name ‘Cotton On’ (now ‘Cotton Comfort’). These and other innovative in-house designs were soon complemented by suitable cotton garments found from other brands. </p><p>Over 40 years later, Eczema Clothing now sells more than 100 products specifically designed or chosen for adults as well as children with eczema or other itchy skin conditions from a broad range of skin friendly brands.  We also provide  independent practical advice for families living with eczema and allergies.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_3mU8aj": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/tried-tested-stamp-olive.jpg",
+            "section_background_colour": "#f2efdc",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "",
+            "text": "<p>Our team uses its extensive experience and specialist knowledge to test any new products - often with the input of our most loyal customers - and only include items that make the grade, whether in cotton or newer fabrics like Tencel.  </p><p><strong>Tried and tested since 1980.</strong></p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_HYGPLj",
+        "image_with_text_FbFP64",
+        "image_with_text_n77jqG",
+        "image_with_text_3mU8aj"
+      ],
+      "settings": {
+        "show_title": false
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

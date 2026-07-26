@@ -1,0 +1,260 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "default-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "full_width_image_section_mtGC6Y": {
+      "type": "full-width-image-section",
+      "custom_css": [
+        "@media (max-width: 767px) {{display: none !important; }}"
+      ],
+      "name": "Full width image",
+      "settings": {
+        "image": "shopify://shop_images/3336_-_Kids_By_Age_Web_Banners_-_LIVE_7.png",
+        "image_link": "",
+        "color_overlay_background": "#ffffff",
+        "color_overlay_text": "#333333",
+        "overlay_title": "",
+        "overlay_text": "",
+        "overlay_url_text_1": "",
+        "overlay_url_1": "",
+        "overlay_url_text_2": "",
+        "overlay_url_2": "",
+        "overlay_url_style": "link_style",
+        "overlay_position_x": 50,
+        "overlay_position_y": 70,
+        "color_label_background": "#ffffff",
+        "color_label_text": "#333333",
+        "show_chevron": true,
+        "product_id_1": "",
+        "chevron_position_1": "right",
+        "label_position_x_1": 20,
+        "label_position_y_1": 30,
+        "product_id_2": "",
+        "chevron_position_2": "right",
+        "label_position_x_2": 80,
+        "label_position_y_2": 50
+      }
+    },
+    "full_width_image_section_9jLeGj": {
+      "type": "full-width-image-section",
+      "custom_css": [
+        "@media screen and (min-width: 750px) {{display: none; }}"
+      ],
+      "name": "Full width image",
+      "settings": {
+        "image": "shopify://shop_images/2_1d773f2c-6f89-401a-a650-e0592cc886fd.png",
+        "image_link": "shopify://collections/all",
+        "color_overlay_background": "#ffffff",
+        "color_overlay_text": "#333333",
+        "overlay_title": "",
+        "overlay_text": "",
+        "overlay_url_text_1": "",
+        "overlay_url_1": "",
+        "overlay_url_text_2": "",
+        "overlay_url_2": "",
+        "overlay_url_style": "button_1",
+        "overlay_position_x": 50,
+        "overlay_position_y": 70,
+        "color_label_background": "#ffffff",
+        "color_label_text": "#333333",
+        "show_chevron": true,
+        "product_id_1": "",
+        "chevron_position_1": "right",
+        "label_position_x_1": 20,
+        "label_position_y_1": 30,
+        "product_id_2": "",
+        "chevron_position_2": "right",
+        "label_position_x_2": 80,
+        "label_position_y_2": 50
+      }
+    },
+    "eq_collection_banner_9rRV9V": {
+      "type": "eq-collection-banner",
+      "disabled": true,
+      "name": "EQ Collection Banner",
+      "settings": {
+        "review_line": "<p>Review</p>"
+      }
+    },
+    "rich_text_rTh7jw": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "title": "What you wear matters.",
+        "text": "<p>The wrong clothing can cause irritation, trap allergens and trigger flare ups.</p><p> </p><h3><strong>How does Eczema Clothing help?  </strong></h3><p>Breaks the Itch-Scratch Cycle , <strong>Soothes sore skin, </strong>Helps you <strong>sleep better </strong>and Gives you<strong> comfort and confidence,</strong> day and night.</p><p> </p><h3><strong>How does it do this? </strong></h3><p><strong>No itchy inside labels</strong> or <strong>scratchy fastenings</strong> <br/><strong>No nasty chemicals </strong>– all our clothing is made from <strong>organic cotton </strong>and we use<strong> Oeko-tex approved dyes </strong><br/><strong>Allergy UK approved</strong> in-house range<br/><strong>Washable at 60 degrees</strong> which removes dustmites and allergens</p><p><strong>Designed to break the itch-scratch cycle and help your skin heal naturally.</strong></p>",
+        "button_label": "",
+        "button_link": "",
+        "section_url_style": "button_1",
+        "enlarge_text": false,
+        "full_width": false,
+        "color_bg": "#fafafa",
+        "color_title": "#333333",
+        "color_text": "#333333"
+      }
+    },
+    "featured_collection_FpfWaf": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "title": "Our Best Sellers",
+        "link_text": "Shop now",
+        "collection": "bsaci-bestseller-collection",
+        "show_vendor": false,
+        "enable_carousel": false,
+        "grid": 4,
+        "row_count": 2
+      }
+    },
+    "image_with_text_FgVCbq": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image": "shopify://shop_images/Relief_for_Hands_That_Need_a_Break_685_x_685_px_2.png",
+        "image_link": "shopify://collections/all",
+        "image_size": "0",
+        "image_position": "left",
+        "title": "Shop Our Eczema Friendly Range",
+        "text": "<p>Try our Allergy UK approved range of clothing and make the most of our top skin care offers with our 15% off BSACI offer.</p><p>Code: BSA15</p><p>New to Eczema Clothing? Why not take a look at our starter packs - offering over 30% off items bought separately. </p><p><a href=\"/collections/eczema-clothing-starter-packs\" target=\"_blank\" title=\"Eczema Clothing Starter Packs\">Shop Starter Packs</a></p>",
+        "button_label": "Shop Now",
+        "button_link": "shopify://collections/all",
+        "url_style": "button_1",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#333333"
+      }
+    },
+    "eq_09_customer_review_MRiD6D": {
+      "type": "eq-09-customer-review",
+      "blocks": {
+        "review_dHFHaK": {
+          "type": "review",
+          "settings": {
+            "reviewer_heading": "",
+            "reviewer_comment": "",
+            "reviewer_name": "",
+            "reviewer_verified_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "review_dHFHaK"
+      ],
+      "disabled": true,
+      "name": "EQ 09 Customer Review",
+      "settings": {
+        "review_line": "<p>4.6/5 average rating from over 2000+ reviews</p>",
+        "heading": "Join Our Happy Customers",
+        "text": "<p>Approved by Allergy UK</p>",
+        "button_text": "shop now",
+        "button_link": "shopify://collections/all",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "eq_04_shop_by_category_VpRFHF": {
+      "type": "eq-04-shop-by-category",
+      "blocks": {
+        "category_YTRKEn": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/shop-by-category2.jpg",
+            "category_name": "Women",
+            "category_link": "shopify://collections/womens-cotton-clothing"
+          }
+        },
+        "category_YC7x7q": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/shop-by-category1.jpg",
+            "category_name": "Men",
+            "category_link": "shopify://collections/men"
+          }
+        },
+        "category_PmTA98": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/shop-by-category8.jpg",
+            "category_name": "Kids",
+            "category_link": "shopify://collections/kids"
+          }
+        },
+        "category_9zTgVz": {
+          "type": "category",
+          "settings": {
+            "image": "shopify://shop_images/shop-by-category4.jpg",
+            "category_name": "Skincare",
+            "category_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_YTRKEn",
+        "category_YC7x7q",
+        "category_PmTA98",
+        "category_9zTgVz"
+      ],
+      "name": "EQ 04 Shop By Category",
+      "settings": {
+        "sec_heading": "Shop By Category",
+        "text": "",
+        "button_text": "shop now",
+        "button_link": "",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "rich_text_dFGp76": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "title": "Clothing for Sensitive and Itchy Skin",
+        "text": "<p>We guess you’ve been looking for solutions to itchy skin for a while? Welcome to Eczema Clothing. </p><p>Our small UK team has over 40 years of experience with eczema and allergies, so we understand the challenges of itchy sore skin, sleepless nights, and stressful days.<br/><br/>We don’t pretend to have found a cure – but we can help you live a more comfortable life. And we know our clothing works because we’ve walked the walk you’re on now. So, let’s walk a little further, together.</p>",
+        "button_label": "Our Story >",
+        "button_link": "shopify://pages/our-story",
+        "section_url_style": "button_1",
+        "enlarge_text": false,
+        "full_width": false,
+        "color_bg": "#fafafa",
+        "color_title": "#333333",
+        "color_text": "#333333"
+      }
+    },
+    "featured_collection_cCFYez": {
+      "type": "featured-collection",
+      "disabled": true,
+      "name": "Featured collection",
+      "settings": {
+        "title": "Save 30% on Eczema Clothing Starter Packs",
+        "link_text": "Shop now",
+        "collection": "eczema-clothing-starter-packs",
+        "show_vendor": false,
+        "enable_carousel": true,
+        "grid": 4,
+        "row_count": 1
+      }
+    }
+  },
+  "order": [
+    "main",
+    "full_width_image_section_mtGC6Y",
+    "full_width_image_section_9jLeGj",
+    "eq_collection_banner_9rRV9V",
+    "rich_text_rTh7jw",
+    "featured_collection_FpfWaf",
+    "image_with_text_FgVCbq",
+    "eq_09_customer_review_MRiD6D",
+    "eq_04_shop_by_category_VpRFHF",
+    "rich_text_dFGp76",
+    "featured_collection_cCFYez"
+  ]
+}

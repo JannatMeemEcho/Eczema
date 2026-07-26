@@ -1,0 +1,142 @@
+/* collection-banner css start here */
+
+.collection-banner{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 38px 0;
+    background-color: var(--color-secondary);
+    position: relative;
+    z-index: 1;
+}
+.collection-banner__shape-left{
+    position: absolute;
+    left: 0;
+    top: 0;
+    max-width: 50px;
+    width: 100%;
+    height: auto;
+    z-index: -1;
+}
+.collection-banner__border-left{
+    position: absolute;
+    left: 0;
+    top: 0;
+    max-width: 96px;
+    width: 100%;
+    height: auto;
+    z-index: -1;
+}
+.collection-banner__shape-right{
+    position: absolute;
+    right: 0;
+    top: 0;
+    max-width: 200px;
+    width: 100%;
+    height: auto;
+    z-index: -1;
+}
+.collection-banner__wrap{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* max-width: 636px; */
+    max-width: 100%;
+    margin: 0 auto;
+}
+.collection-banner__wrap .review{
+    justify-content: center;
+    margin-bottom: 14px;
+}
+.collection-banner__wrap h1{
+    font-family: var(--font-primary);
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    color: var(--color-primary);
+    text-transform: capitalize;
+}
+.collection-banner__wrap > p{
+    font-family: var(--font-theme);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.5;
+    text-align: center;
+    color: var(--color-primary);
+    padding: 0 10px;
+    margin-top: 12px;
+}
+.collection-banner__wrap > p a{
+    color: inherit;
+    text-decoration: underline;
+    vertical-align: baseline;
+}
+.collection-banner__mobile{
+    display: none;
+}
+@media only screen and (max-width: 1500px) and (min-width: 992px) {
+    .collection-banner{
+        padding: 2.533vw 0;
+    }
+    .collection-banner__shape-left{
+        max-width: 3.333vw;
+    }
+    .collection-banner__border-left{
+        max-width: 6.400vw;
+    }
+    .collection-banner__shape-right{
+        max-width: 13.333vw;
+    }
+    .collection-banner__wrap{
+        max-width: 42.400vw;
+    }
+    .collection-banner__wrap .review{
+        margin-bottom: 0.933vw;
+    }
+    .collection-banner__wrap h1{
+        font-size: 4.267vw;
+    }
+    .collection-banner__wrap > p{
+        font-size: 1.200vw;
+        padding: 0 0.667vw;
+        margin-top: 0.800vw;
+    }
+}
+@media only screen and (max-width: 767px) {
+    .collection-banner__desk{
+        display: none;
+    }
+    .collection-banner__mobile{
+        display: block;
+    }
+    .collection-banner{
+        padding: 40px 0;
+    }
+    .collection-banner__wrap .review {
+        justify-content: center;
+        margin-bottom: 4px;
+    }
+    .collection-banner__wrap h1{
+        font-size: 29px;
+    }
+    .collection-banner__wrap > p{
+        font-size: 12px;
+        padding: 0 26px;
+        margin-top: 10px;
+    }
+    .collection-banner__shape-left {
+        max-width: 37px;
+    }
+    .collection-banner__border-left{
+        max-width: 83px;
+    }
+    .collection-banner__shape-right{
+        max-width: 61px;
+        top: auto;
+        bottom: 0;
+    }
+}
+/* collection-banner css end here */

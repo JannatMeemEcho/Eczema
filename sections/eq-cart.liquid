@@ -1,0 +1,422 @@
+{{ 'eq-cart.css' | asset_url | stylesheet_tag }}
+
+<section class="eq-cart {% if cart.item_count == 0 %} eq-cart-page-empty {% endif %}">
+    <form action="{{ routes.cart_url }}" class="cartpage" method="post" novalidate>
+    <div class="eq-cart__top" id="cw-cartpage">
+        <div class="cus-container">
+            {% if cart.item_count == 0 %}
+           
+            <div class="eq-cart__head" >
+                <div class="eq-cart__head-icon">
+                    <svg width="18" height="22" viewBox="0 0 18 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M6.47949 5.04183C6.47949 3.64961 7.60809 2.521 9.00033 2.521C10.3926 2.521 11.5212 3.64961 11.5212 5.04183V5.72949H6.47949V5.04183ZM5.10449 7.10449V8.25016C5.10449 8.62986 5.4123 8.93766 5.79199 8.93766C6.17168 8.93766 6.47949 8.62986 6.47949 8.25016V7.10449H11.5212V8.25016C11.5212 8.62986 11.829 8.93766 12.2087 8.93766C12.5883 8.93766 12.8962 8.62986 12.8962 8.25016V7.10449H15.417C15.5436 7.10449 15.6462 7.20709 15.6462 7.33366V19.2503C15.6462 19.3769 15.5436 19.4795 15.417 19.4795H2.58366C2.45709 19.4795 2.35449 19.3769 2.35449 19.2503V7.33366C2.35449 7.20709 2.45709 7.10449 2.58366 7.10449H5.10449ZM5.10449 5.72949V5.04183C5.10449 2.89022 6.84872 1.146 9.00033 1.146C11.1519 1.146 12.8962 2.89022 12.8962 5.04183V5.72949H15.417C16.3029 5.72949 17.0212 6.4477 17.0212 7.33366V19.2503C17.0212 20.1363 16.3029 20.8545 15.417 20.8545H2.58366C1.6977 20.8545 0.979492 20.1363 0.979492 19.2503V7.33366C0.979492 6.4477 1.6977 5.72949 2.58366 5.72949H5.10449Z"
+                            fill="#0B1E4C" />
+                        <path
+                            d="M11.5212 5.72949V6.22949H12.0212V5.72949H11.5212ZM6.47949 5.72949H5.97949V6.22949H6.47949V5.72949ZM5.10449 7.10449H5.60449V6.60449H5.10449V7.10449ZM6.47949 7.10449V6.60449H5.97949V7.10449H6.47949ZM11.5212 7.10449H12.0212V6.60449H11.5212V7.10449ZM12.8962 7.10449V6.60449H12.3962V7.10449H12.8962ZM5.10449 5.72949V6.22949H5.60449V5.72949H5.10449ZM12.8962 5.72949H12.3962V6.22949H12.8962V5.72949ZM9.00033 2.021C7.33195 2.021 5.97949 3.37347 5.97949 5.04183H6.97949C6.97949 3.92575 7.88424 3.021 9.00033 3.021V2.021ZM12.0212 5.04183C12.0212 3.37347 10.6687 2.021 9.00033 2.021V3.021C10.1164 3.021 11.0212 3.92575 11.0212 5.04183H12.0212ZM12.0212 5.72949V5.04183H11.0212V5.72949H12.0212ZM6.47949 6.22949H11.5212V5.22949H6.47949V6.22949ZM5.97949 5.04183V5.72949H6.97949V5.04183H5.97949ZM5.60449 8.25016V7.10449H4.60449V8.25016H5.60449ZM5.79199 8.43766C5.68844 8.43766 5.60449 8.35371 5.60449 8.25016H4.60449C4.60449 8.906 5.13616 9.43766 5.79199 9.43766V8.43766ZM5.97949 8.25016C5.97949 8.35371 5.89554 8.43766 5.79199 8.43766V9.43766C6.44783 9.43766 6.97949 8.906 6.97949 8.25016H5.97949ZM5.97949 7.10449V8.25016H6.97949V7.10449H5.97949ZM11.5212 6.60449H6.47949V7.60449H11.5212V6.60449ZM12.0212 8.25016V7.10449H11.0212V8.25016H12.0212ZM12.2087 8.43766C12.1051 8.43766 12.0212 8.35371 12.0212 8.25016H11.0212C11.0212 8.906 11.5528 9.43766 12.2087 9.43766V8.43766ZM12.3962 8.25016C12.3962 8.35371 12.3122 8.43766 12.2087 8.43766V9.43766C12.8645 9.43766 13.3962 8.906 13.3962 8.25016H12.3962ZM12.3962 7.10449V8.25016H13.3962V7.10449H12.3962ZM15.417 6.60449H12.8962V7.60449H15.417V6.60449ZM16.1462 7.33366C16.1462 6.93099 15.8198 6.60449 15.417 6.60449V7.60449C15.2674 7.60449 15.1462 7.4832 15.1462 7.33366H16.1462ZM16.1462 19.2503V7.33366H15.1462V19.2503H16.1462ZM15.417 19.9795C15.8197 19.9795 16.1462 19.6531 16.1462 19.2503H15.1462C15.1462 19.1008 15.2674 18.9795 15.417 18.9795V19.9795ZM2.58366 19.9795H15.417V18.9795H2.58366V19.9795ZM1.85449 19.2503C1.85449 19.6531 2.18099 19.9795 2.58366 19.9795V18.9795C2.7332 18.9795 2.85449 19.1007 2.85449 19.2503H1.85449ZM1.85449 7.33366V19.2503H2.85449V7.33366H1.85449ZM2.58366 6.60449C2.18095 6.60449 1.85449 6.93095 1.85449 7.33366H2.85449C2.85449 7.48324 2.73324 7.60449 2.58366 7.60449V6.60449ZM5.10449 6.60449H2.58366V7.60449H5.10449V6.60449ZM5.60449 5.72949V5.04183H4.60449V5.72949H5.60449ZM5.60449 5.04183C5.60449 3.16636 7.12486 1.646 9.00033 1.646V0.645996C6.57257 0.645996 4.60449 2.61408 4.60449 5.04183H5.60449ZM9.00033 1.646C10.8758 1.646 12.3962 3.16636 12.3962 5.04183H13.3962C13.3962 2.61408 11.4281 0.645996 9.00033 0.645996V1.646ZM12.3962 5.04183V5.72949H13.3962V5.04183H12.3962ZM12.8962 6.22949H15.417V5.22949H12.8962V6.22949ZM15.417 6.22949C16.0268 6.22949 16.5212 6.72384 16.5212 7.33366H17.5212C17.5212 6.17156 16.5791 5.22949 15.417 5.22949V6.22949ZM16.5212 7.33366V19.2503H17.5212V7.33366H16.5212ZM16.5212 19.2503C16.5212 19.8601 16.0268 20.3545 15.417 20.3545V21.3545C16.5791 21.3545 17.5212 20.4124 17.5212 19.2503H16.5212ZM15.417 20.3545H2.58366V21.3545H15.417V20.3545ZM2.58366 20.3545C1.97384 20.3545 1.47949 19.8601 1.47949 19.2503H0.479492C0.479492 20.4124 1.42156 21.3545 2.58366 21.3545V20.3545ZM1.47949 19.2503V7.33366H0.479492V19.2503H1.47949ZM1.47949 7.33366C1.47949 6.72384 1.97384 6.22949 2.58366 6.22949V5.22949C1.42156 5.22949 0.479492 6.17156 0.479492 7.33366H1.47949ZM2.58366 6.22949H5.10449V5.22949H2.58366V6.22949Z"
+                            fill="#0B1E4C" />
+                    </svg>
+                </div>
+                <h2>Your Cart Is Empty</h2>
+                
+            </div>
+            <p>Please add one or more items to your cart before continuing to our secure checkout.</p>
+            {% else %}
+            <div class="eq-cart__head">
+                <div class="eq-cart__head-icon">
+                    <svg width="18" height="22" viewBox="0 0 18 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M6.47949 5.04183C6.47949 3.64961 7.60809 2.521 9.00033 2.521C10.3926 2.521 11.5212 3.64961 11.5212 5.04183V5.72949H6.47949V5.04183ZM5.10449 7.10449V8.25016C5.10449 8.62986 5.4123 8.93766 5.79199 8.93766C6.17168 8.93766 6.47949 8.62986 6.47949 8.25016V7.10449H11.5212V8.25016C11.5212 8.62986 11.829 8.93766 12.2087 8.93766C12.5883 8.93766 12.8962 8.62986 12.8962 8.25016V7.10449H15.417C15.5436 7.10449 15.6462 7.20709 15.6462 7.33366V19.2503C15.6462 19.3769 15.5436 19.4795 15.417 19.4795H2.58366C2.45709 19.4795 2.35449 19.3769 2.35449 19.2503V7.33366C2.35449 7.20709 2.45709 7.10449 2.58366 7.10449H5.10449ZM5.10449 5.72949V5.04183C5.10449 2.89022 6.84872 1.146 9.00033 1.146C11.1519 1.146 12.8962 2.89022 12.8962 5.04183V5.72949H15.417C16.3029 5.72949 17.0212 6.4477 17.0212 7.33366V19.2503C17.0212 20.1363 16.3029 20.8545 15.417 20.8545H2.58366C1.6977 20.8545 0.979492 20.1363 0.979492 19.2503V7.33366C0.979492 6.4477 1.6977 5.72949 2.58366 5.72949H5.10449Z"
+                            fill="#0B1E4C" />
+                        <path
+                            d="M11.5212 5.72949V6.22949H12.0212V5.72949H11.5212ZM6.47949 5.72949H5.97949V6.22949H6.47949V5.72949ZM5.10449 7.10449H5.60449V6.60449H5.10449V7.10449ZM6.47949 7.10449V6.60449H5.97949V7.10449H6.47949ZM11.5212 7.10449H12.0212V6.60449H11.5212V7.10449ZM12.8962 7.10449V6.60449H12.3962V7.10449H12.8962ZM5.10449 5.72949V6.22949H5.60449V5.72949H5.10449ZM12.8962 5.72949H12.3962V6.22949H12.8962V5.72949ZM9.00033 2.021C7.33195 2.021 5.97949 3.37347 5.97949 5.04183H6.97949C6.97949 3.92575 7.88424 3.021 9.00033 3.021V2.021ZM12.0212 5.04183C12.0212 3.37347 10.6687 2.021 9.00033 2.021V3.021C10.1164 3.021 11.0212 3.92575 11.0212 5.04183H12.0212ZM12.0212 5.72949V5.04183H11.0212V5.72949H12.0212ZM6.47949 6.22949H11.5212V5.22949H6.47949V6.22949ZM5.97949 5.04183V5.72949H6.97949V5.04183H5.97949ZM5.60449 8.25016V7.10449H4.60449V8.25016H5.60449ZM5.79199 8.43766C5.68844 8.43766 5.60449 8.35371 5.60449 8.25016H4.60449C4.60449 8.906 5.13616 9.43766 5.79199 9.43766V8.43766ZM5.97949 8.25016C5.97949 8.35371 5.89554 8.43766 5.79199 8.43766V9.43766C6.44783 9.43766 6.97949 8.906 6.97949 8.25016H5.97949ZM5.97949 7.10449V8.25016H6.97949V7.10449H5.97949ZM11.5212 6.60449H6.47949V7.60449H11.5212V6.60449ZM12.0212 8.25016V7.10449H11.0212V8.25016H12.0212ZM12.2087 8.43766C12.1051 8.43766 12.0212 8.35371 12.0212 8.25016H11.0212C11.0212 8.906 11.5528 9.43766 12.2087 9.43766V8.43766ZM12.3962 8.25016C12.3962 8.35371 12.3122 8.43766 12.2087 8.43766V9.43766C12.8645 9.43766 13.3962 8.906 13.3962 8.25016H12.3962ZM12.3962 7.10449V8.25016H13.3962V7.10449H12.3962ZM15.417 6.60449H12.8962V7.60449H15.417V6.60449ZM16.1462 7.33366C16.1462 6.93099 15.8198 6.60449 15.417 6.60449V7.60449C15.2674 7.60449 15.1462 7.4832 15.1462 7.33366H16.1462ZM16.1462 19.2503V7.33366H15.1462V19.2503H16.1462ZM15.417 19.9795C15.8197 19.9795 16.1462 19.6531 16.1462 19.2503H15.1462C15.1462 19.1008 15.2674 18.9795 15.417 18.9795V19.9795ZM2.58366 19.9795H15.417V18.9795H2.58366V19.9795ZM1.85449 19.2503C1.85449 19.6531 2.18099 19.9795 2.58366 19.9795V18.9795C2.7332 18.9795 2.85449 19.1007 2.85449 19.2503H1.85449ZM1.85449 7.33366V19.2503H2.85449V7.33366H1.85449ZM2.58366 6.60449C2.18095 6.60449 1.85449 6.93095 1.85449 7.33366H2.85449C2.85449 7.48324 2.73324 7.60449 2.58366 7.60449V6.60449ZM5.10449 6.60449H2.58366V7.60449H5.10449V6.60449ZM5.60449 5.72949V5.04183H4.60449V5.72949H5.60449ZM5.60449 5.04183C5.60449 3.16636 7.12486 1.646 9.00033 1.646V0.645996C6.57257 0.645996 4.60449 2.61408 4.60449 5.04183H5.60449ZM9.00033 1.646C10.8758 1.646 12.3962 3.16636 12.3962 5.04183H13.3962C13.3962 2.61408 11.4281 0.645996 9.00033 0.645996V1.646ZM12.3962 5.04183V5.72949H13.3962V5.04183H12.3962ZM12.8962 6.22949H15.417V5.22949H12.8962V6.22949ZM15.417 6.22949C16.0268 6.22949 16.5212 6.72384 16.5212 7.33366H17.5212C17.5212 6.17156 16.5791 5.22949 15.417 5.22949V6.22949ZM16.5212 7.33366V19.2503H17.5212V7.33366H16.5212ZM16.5212 19.2503C16.5212 19.8601 16.0268 20.3545 15.417 20.3545V21.3545C16.5791 21.3545 17.5212 20.4124 17.5212 19.2503H16.5212ZM15.417 20.3545H2.58366V21.3545H15.417V20.3545ZM2.58366 20.3545C1.97384 20.3545 1.47949 19.8601 1.47949 19.2503H0.479492C0.479492 20.4124 1.42156 21.3545 2.58366 21.3545V20.3545ZM1.47949 19.2503V7.33366H0.479492V19.2503H1.47949ZM1.47949 7.33366C1.47949 6.72384 1.97384 6.22949 2.58366 6.22949V5.22949C1.42156 5.22949 0.479492 6.17156 0.479492 7.33366H1.47949ZM2.58366 6.22949H5.10449V5.22949H2.58366V6.22949Z"
+                            fill="#0B1E4C" />
+                    </svg>
+                </div>
+                <h2>Your Cart <span>({{cart.item_count}} {% if cart.item_count > 1 %}Items {% else %} Item {% endif %})</span></h2>
+            </div>
+       
+            {% endif %}
+            {% if cart.item_count > 0 %}
+            <div class="eq-cart__top-wrap">
+                <div class="eq-cart__top-left" >
+                    {% if section.settings.step1_text != '' or section.settings.step1_number != '' or section.settings.step2_text != '' or section.settings.step2_number != '' or section.settings.step3_text != '' or section.settings.step3_number != '' %}
+                    <div class="eq-cart__step">
+                        {% if section.settings.step1_text != '' or section.settings.step1_number != '' %}
+                        <div class="eq-cart__step-box active">
+                            <div class="number">{{ section.settings.step1_number }}</div>
+                            <p>{{ section.settings.step1_text }}</p>
+                        </div>
+                        <hr>
+                        {% endif %}
+                        {% if section.settings.step2_text != '' or section.settings.step2_number != '' %}
+                        <div class="eq-cart__step-box">
+                            <div class="number">{{ section.settings.step2_number }}</div>
+                            <p>{{ section.settings.step2_text }}</p>
+                        </div>
+                        <hr>
+                        {% endif %}
+                        {% if section.settings.step3_text != '' or section.settings.step3_number != '' %}
+                        <div class="eq-cart__step-box">
+                            <div class="number">{{ section.settings.step3_number }}</div>
+                            <p>{{ section.settings.step3_text }}</p>
+                        </div>
+                        {% endif %}
+                    </div>
+                    {% endif %}
+                    <div class="eq-cart__product">
+                        {% for item in cart.items %}
+                        <div class="box">
+                            <div class="box__img">
+                                <a href="{{item.url}}" class="img-wrap">
+                                    <img data-src="{{ item.image | img_url: 'master' }}" alt="Cart Product Img" class="lazyload">
+                                </a>
+                            </div>
+                            <div class="box__text">
+                                <a href="{{item.url}}" class="eq-product-name">{{ item.product.title }}</a>
+                                <div class="box__text-wrap">
+                                    {% if item.product.has_only_default_variant == false %}
+                                    {% for option in item.options_with_values %}
+                                    {% if option.name == 'color' or option.name == 'Colour' %}
+                                    {% assign valueImage = option.value | handle | append: '.png' %}
+                                    <div class="box__text-color">
+                                        <h4>{{ option.name }}:<span>{{ option.value }}</span></h4>
+                                        <div class="box__text-color-circle" style="background-image: url({{ valueImage | file_img_url: 'master' }});">
+                                            <svg width="7" height="6" viewBox="0 0 7 6" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M0.603516 2.8303L2.41911 4.6459L6.05671 1.01471" stroke="white"
+                                                    stroke-width="0.962329" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                            </svg> 
+                                        </div>
+                                    </div>
+                                    {% else %}
+                                    <div class="box__text-size">
+                                        <h4>{{ option.name }}:</h4>
+                                        <span>{{ option.value }}</span>
+                                    </div>
+                                    {% endif %}
+                                    {% endfor %}
+                                    {% endif %}
+                                </div>
+                                <div class="box__text-price">
+                                    <p>
+                                        {% if item.variant.compare_at_price > item.variant.price %}
+                                        <del>{{ item.variant.compare_at_price | money }}</del>
+                                        {% endif %}
+                                        {{item.price | money}}
+                                    </p>
+                                    {% if item.variant.compare_at_price > item.variant.price %}
+                                    {% assign savePrice = item.variant.compare_at_price | minus: item.variant.price %}
+                                    <label>Save {{savePrice | money}}</label>
+                                    {% endif %}
+                                </div>
+                                <div class="box__text-counter js_par_qty" data-key="{{ item.key }}">
+                                    <span class="down js_cart-page_minus" onclick="decreaseCount(event, this)" data-quantity="{{item.quantity}}">-</span>
+                                    <input type="text" value="{{item.quantity}}">
+                                    <span class="up js_cart-page_plus" onclick="increaseCount(event, this)" data-quantity="{{item.quantity}}">+</span>
+                                </div>
+                            </div>
+                        </div>
+                      
+                        {% endfor %}
+                    </div>
+                </div>
+                {% if cart.item_count > 0 %}
+                {% assign total_savings = 0 %}
+                {% assign original_total = 0 %}
+                {% for item in cart.items %}
+                    {% if item.variant.compare_at_price %}
+                      {% assign item_savings = item.variant.compare_at_price | minus: item.price %}
+                      {% assign item_total_savings = item_savings | times: item.quantity %}
+                      {% assign total_savings = total_savings | plus: item_total_savings %}
+                      {% assign item_original_price = item.variant.compare_at_price | times: item.quantity %}
+                      {% assign original_total = original_total | plus: item_original_price %}
+                    {% else %}
+                      {% assign item_original_price = item.price | times: item.quantity %}
+                      {% assign original_total = original_total | plus: item_original_price %}
+                    {% endif %}
+                  {% endfor %}
+                <div class="eq-cart__top-right" >
+                    <h3>Order Summary</h3>
+                    <div class="eq-cart__top-right-total">
+                        <div class="total">
+                            <p>Subtotal</p>
+                            {% if total_savings > 0 %}
+                                <strong>{{ original_total | money }}</strong>
+                            {% else %}
+                                <strong>{{ cart.original_total_price | money }}</strong>
+                            {% endif %}
+                        </div>
+                        {% if total_savings > 0 %}
+                        <div class="total total--you-save">
+                            <p>You Save</p>
+                            <strong>{{ total_savings | money }}</strong>
+                        </div>
+                        {% endif %}
+                        <div class="total total--final">
+                            <p>Total</p>
+                            <strong>{{ cart.total_price | money }}</strong>
+                        </div>
+                    </div>
+                    {% if localization.country.iso_code == 'US' and section.settings.us_import_info_checkbox %}
+                        <div class="eq-side-cart__bottom-us-import-info">
+                            <label><input type="checkbox" name="us_import_info" id="us_import_info"><p>{{ section.settings.us_import_info }}</p></label>
+                        </div>
+                    {% endif %}
+                    <div class="eq-cart__top-right-checkout">
+                        <a href="/checkout" class="button-primary">Checkout Now</a>
+                        {% if section.settings.secure_text != '' %}
+                        <p><svg width="11" height="16" viewBox="0 0 11 16" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.3005 6.0381V4.2756C9.29908 3.32268 8.91991 2.40919 8.24609 1.73537C7.57227 1.06155 6.65878 0.682379 5.70586 0.680962H5.39514C4.44222 0.682379 3.52873 1.06155 2.85491 1.73537C2.18109 2.40919 1.80192 3.32268 1.8005 4.2756V6.0381C1.37426 6.0381 0.965478 6.20743 0.664081 6.50883C0.362683 6.81022 0.193359 7.21901 0.193359 7.64525V12.6274C0.194776 13.4368 0.516945 14.2127 1.08929 14.785C1.66164 15.3574 2.43751 15.6795 3.24693 15.681H7.85407C8.6635 15.6795 9.43936 15.3574 10.0117 14.785C10.5841 14.2127 10.9062 13.4368 10.9076 12.6274V7.64525C10.9076 7.21901 10.7383 6.81022 10.4369 6.50883C10.1355 6.20743 9.72674 6.0381 9.3005 6.0381ZM2.87193 4.2756C2.87193 3.60641 3.13777 2.96462 3.61096 2.49142C4.08416 2.01823 4.72595 1.75239 5.39514 1.75239H5.70586C6.37506 1.75239 7.01685 2.01823 7.49004 2.49142C7.96324 2.96462 8.22907 3.60641 8.22907 4.2756V6.0381H2.87193V4.2756ZM9.83622 12.6274C9.83622 13.1531 9.62738 13.6573 9.25566 14.029C8.88394 14.4007 8.37977 14.6095 7.85407 14.6095H3.24693C2.72123 14.6095 2.21707 14.4007 1.84534 14.029C1.47362 13.6573 1.26479 13.1531 1.26479 12.6274V7.64525C1.26479 7.50317 1.32123 7.36691 1.4217 7.26644C1.52216 7.16597 1.65842 7.10953 1.8005 7.10953H9.3005C9.44258 7.10953 9.57884 7.16597 9.67931 7.26644C9.77978 7.36691 9.83622 7.50317 9.83622 7.64525V12.6274Z"
+                                    fill="#002147"></path>
+                                <path
+                                    d="M6.08664 10.7092V12.4664C6.08664 12.6085 6.03019 12.7447 5.92973 12.8452C5.82926 12.9457 5.693 13.0021 5.55092 13.0021C5.40884 13.0021 5.27258 12.9457 5.17211 12.8452C5.07165 12.7447 5.01521 12.6085 5.01521 12.4664V10.7092C4.81095 10.5913 4.65131 10.4093 4.56105 10.1914C4.47079 9.97347 4.45496 9.73187 4.516 9.50404C4.57705 9.27622 4.71156 9.07491 4.89868 8.93133C5.0858 8.78775 5.31506 8.70992 5.55092 8.70992C5.78678 8.70992 6.01605 8.78775 6.20317 8.93133C6.39028 9.07491 6.5248 9.27622 6.58584 9.50404C6.64689 9.73187 6.63105 9.97347 6.54079 10.1914C6.45053 10.4093 6.29089 10.5913 6.08664 10.7092Z"
+                                    fill="#002147"></path>
+                            </svg>
+                            {{ section.settings.secure_text }}
+                        </p>
+                        {% endif %}
+                        <ul class="eq-payment-icon">
+                            {% if settings.visa_icon != blank %}
+                            <li><img src="{{ settings.visa_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                            {% endif %}
+                            {% if settings.shop_pay_icon != blank %}
+                            <li><img src="{{ settings.shop_pay_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                            {% endif %}
+                            {% if settings.paypal_icon != blank %}
+                            <li><img src="{{ settings.paypal_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                            {% endif %}
+                            {% if settings.mastercard_icon != blank %}
+                            <li><img src="{{ settings.mastercard_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                            {% endif %}
+                            {% if settings.discover_icon != blank %}
+                            <li><img src="{{ settings.discover_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                            {% endif %}
+                            {% if settings.diners_club_icon != blank %}
+                            <li><img src="{{ settings.diners_club_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                            {% endif %}
+                            {% if settings.apple_pay_icon != blank %}
+                            <li><img src="{{ settings.apple_pay_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                            {% endif %}
+                        </ul>
+                    </div>
+                    {% if section.settings.estimated_delivery != '' %}
+                    <div class="estimated-delivery">
+                        <figure>
+                            <img src="//eczemaclothing.com/cdn/shop/files/estimated-delivery-icon.png?v=11233315611614873155" alt="Estimated Delivery Icon">
+                        </figure>
+                        <p>{{ section.settings.estimated_delivery }}</p>
+                    </div>
+                    {% endif %}
+                </div>
+                {% endif %}
+            </div>
+           
+            {% endif %}
+        </div>
+    </div>
+    <div class="eq-cart__bottom" id="cart-bottom-upsell-cart">
+        <div class="cus-container">
+            {% if cart.item_count > 0 %}
+            <h3 class="js_recommentded">Recommended For You</h3>
+            {% endif %}
+            <div class="eq-cart-recommended">
+                {% for block in section.blocks %}
+                {% if block.type == 'upsell-product' %}
+                {% for item in cart.items %}
+                {% assign upsell_product_array = upsell_product_array | append:item.id | append:',' %}
+                {% endfor %}
+                {% unless upsell_product_array contains block.settings.product.selected_or_first_available_variant.id %} 
+                {% if block.settings.product != blank %}
+                <div class="box js_cart_parent">
+                    <select name="id" class="js-select js_product_var_change actual-variantss" style="display:none;">
+                        {% for variant in block.settings.product.variants %}
+                          {% assign discount = variant.compare_at_price | minus: variant.price | times: 100.0 | divided_by: variant.compare_at_price | money_without_currency | replace: "0," %}
+                            <option
+                            data-qty-service="{{variant.inventory_policy}}"
+                            data-qty="{% if variant.inventory_policy == 'continue' %}3 {% elsif variant.inventory_quantity < 3 and variant.inventory_quantity > 0 and variant.inventory_policy == 'deny' %}{{variant.inventory_quantity}} {% elsif variant.inventory_quantity == 0 and variant.inventory_policy == 'deny' %}3 {% elsif variant.inventory_quantity > 3 and variant.inventory_policy == 'deny' %} 3{% elsif variant.inventory_quantity < 0 and variant.inventory_policy == 'deny' %}3 {% endif %}"
+                            test="{{variant.inventory_management}}"
+                            data-option1="{{variant.option1 | handle}}" 
+                            data-option2="{{variant.option2 | handle}}" 
+                            data-option3="{{variant.option3 | handle}}" 
+                            data-save="{% if  variant.compare_at_price >  variant.price %}{{ variant.compare_at_price | minus:variant.price | times:100 | divided_by:variant.compare_at_price }}%{% endif %}" 
+                            data-available="{{ variant.available }}" 
+                            {% if variant.id == block.settings.product.selected_or_first_available_variant.id %}selected{% endif %} value="{{ variant.id }}" 
+                            {% if variant.image != blank %}
+                            data-image="{{ variant.image | img_url: 'master' }}" 
+                            {% endif %}
+                            data-price="{{ variant.price | money }}" 
+                            data-compareat-price="{{ variant.compare_at_price | money }}" 
+                            data-discount="{{ discount }}">{{ variant.title }}
+                          </option>
+                        {% endfor %}
+                    </select>
+                    <div class="box__img">
+                        <a href="{{ block.settings.product.url }}" class="img-wrap">
+                            <img data-src="{{ block.settings.product.selected_or_first_available_variant.featured_image | img_url:'master' }}" alt="Cart Product Img" class="lazyload js_variant_img">
+                        </a>
+                    </div>
+                    <div class="box__text">
+                        <a href="{{ block.settings.product.url }}" class="eq-product-name">{{ block.settings.product.title }}</a>
+                        <div class="box__text-wrap">
+                            {% for product_option in block.settings.product.options_with_values %}
+                            {% assign product_option_index = forloop.index %}
+                                {% assign current_product_option_index = forloop.index %}
+                                <div class="upsell_selection" data-option-{{current_product_option_index}}>
+                                  <label>{{product_option.name}}:  </label>
+                                  <select class="variant_select">
+                                    {% for value in product_option.values %}
+                                    <option data-option-{{current_product_option_index}}-input  id="{{ section.id }}-{{ option_name_in_small | handleize }}-{{ value | handleize }}" name="option-{{option_name_in_small}}" value="{{ value | handle }}"   form="product-form-{{ section.id }}"   {% if cart.item_count > 0 %} {%- for item in cart.items -%}{{cart.item_count}}  {% assign product_collections = item.product.collections | map: 'title' %}{% if product_collections contains pro_collection.title %}{%- for option in item.options_with_values -%}{% if option.value == value %}selected="selected" {%  elsif product_option.selected_value == value %}selected="selected"{% endif %}{% endfor %}{% endif %} {% endfor %}{% elsif product_option.selected_value == value %} selected {% endif %} data-product-page-select>{{value}}</option>
+                                    {% endfor %}
+                                  </select>
+                              </div>
+                            {% endfor %}
+                        </div>
+                        <div class="box__text-price js_cart_price">
+                            <p>
+                                {% if product.selected_or_first_available_variant.compare_at_pric > product.selected_or_first_available_variant.price %}
+                                <del>{{ block.settings.product.selected_or_first_available_variant.compare_at_price | money }}</del>
+                                {% endif %}
+                                <span> {{ block.settings.product.selected_or_first_available_variant.price | money }}</span>
+                            </p>
+    
+                             {% if block.settings.product.selected_or_first_available_variant.compare_at_price > block.settings.product.selected_or_first_available_variant.price %}
+                                <label>Save {{ block.settings.product.selected_or_first_available_variant.compare_at_price | minus: block.settings.product.selected_or_first_available_variant.price | money }}</label>
+                                {% endif %}
+                        </div>
+                        <div class="box__text-counter">
+                            <span class="down" onclick="decreaseCount(event, this)">-</span>
+                            <input type="text" class="upsellqty" value="1">
+                            <span class="up" onclick="increaseCount(event, this)">+</span>
+                        </div>
+                    </div>
+                    <div class="box__btn eq-drawer-upsell">
+                        
+                        <div class="box__btn-add-to-cart">
+                            <button type="button" class=" eq-cart-btn eq-cart-upsell">
+                                <img src="{{ 'eq-add-cart-icon.png' | file_img_url: 'master' }}" alt="Add To Cart Icon" />
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                {% endif %}
+                {% endunless %}
+                {% endif %}
+                {% endfor %}
+            </div>
+            <div class="eq-cart-empty-btn">
+                <a href="{{ routes.root_url }}" class="button-primary">{{ 'cart.general.continue_browsing' | t }}</a>
+            </div>
+        </div>
+    </div>
+    </form>
+</section>
+
+{% schema %}
+{
+   "name":"EQ Cart",
+   "settings":[
+    {
+        "type": "textarea",
+        "id": "secure_text",
+        "label": "Secure Text",
+        "default": "Safe & secure checkout"
+    },
+    {
+        "type": "textarea",
+        "id": "estimated_delivery",
+        "label": "Estimated Delivery Text",
+        "default": "Estimated delivery within <b>2-3 days</b>"
+    },
+    {
+         "type":"header",
+         "content":"US Import Info"
+    },
+    {
+         "type":"checkbox",
+         "id":"us_import_info_checkbox",
+         "label":"Show US Import Info"
+     },
+    {
+       "type":"text",
+       "id":"us_import_info",
+       "label":"US Import Info"
+    },
+    {
+        "type": "header",
+        "content": "Step 1"
+    },
+    {
+        "type": "text",
+        "id": "step1_number",
+        "label": "Step Number"
+    },
+    {
+        "type": "text",
+        "id": "step1_text",
+        "label": "Step Text"
+    },
+    {
+        "type": "header",
+        "content": "Step 2"
+    },
+    {
+        "type": "text",
+        "id": "step2_number",
+        "label": "Step Number"
+    },
+    {
+        "type": "text",
+        "id": "step2_text",
+        "label": "Step Text"
+    },
+    {
+        "type": "header",
+        "content": "Step 3"
+    },
+    {
+        "type": "text",
+        "id": "step3_number",
+        "label": "Step Number"
+    },
+    {
+        "type": "text",
+        "id": "step3_text",
+        "label": "Step Text"
+    }
+   ],
+   "blocks":[
+      {
+         "type":"usp",
+         "name":"USP",
+         "settings":[
+            {
+               "type":"image_picker",
+               "id":"image",
+               "label":"Image"
+            },
+            {
+                "type":"textarea",
+                "id":"text",
+                "label":"Text"
+             }
+         ]
+      },
+     {
+        "type":"upsell-product",
+        "name":"upsell Product",
+        "settings":[
+           {
+              "type":"product",
+              "id":"product",
+              "label":"product"
+           }
+        ]
+     }
+   ]
+   
+}
+{% endschema %}

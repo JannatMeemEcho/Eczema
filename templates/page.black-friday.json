@@ -1,0 +1,314 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "default-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "eq_banner_carousel_4HjHLC": {
+      "type": "eq-banner-carousel",
+      "blocks": {
+        "image_JMMnkx": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/3308_-_Black_Friday_2024_Refund_Raffle_Weba_Banner_1.jpg",
+            "image_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_JMMnkx"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".desktop-only {display: block;}",
+        "@media screen and (max-width: 749px) {.desktop-only {display: none !important; }}"
+      ],
+      "name": "EQ Banner Carousel",
+      "settings": {}
+    },
+    "rich_text_FLTXFg": {
+      "type": "rich-text",
+      "disabled": true,
+      "name": "Rich text",
+      "settings": {
+        "title": "The Black Friday Refund Raffle",
+        "text": "<p>This weekend only, your order could be the one we refund in full.<br/><br/>We’re choosing <strong>one order per day</strong> from Friday to Sunday — no codes, no forms.<br/><br/>Just place an order and you’re entered.</p><p>Winners will be announced on Wednesday.</p>",
+        "button_label": "Shop All",
+        "button_link": "https://eczemaclothing.com/collections/all?sort=best-selling",
+        "section_url_style": "button_1",
+        "enlarge_text": true,
+        "full_width": false,
+        "color_bg": "#fafafa",
+        "color_title": "#0b1e4c",
+        "color_text": "#0b1e4c"
+      }
+    },
+    "eq_banner_carousel_LnwPcm": {
+      "type": "eq-banner-carousel",
+      "blocks": {
+        "image_rxyVRU": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Web_Banners_-_Black_Friday_3.png",
+            "image_url": ""
+          }
+        },
+        "image_HpHfRz": {
+          "type": "image",
+          "settings": {
+            "image_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_rxyVRU",
+        "image_HpHfRz"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "name": "EQ Banner Carousel",
+      "settings": {}
+    },
+    "176364665196f8f1b7": {
+      "type": "apps",
+      "blocks": {
+        "essential_countdown_timer_app_block_G3xqPd": {
+          "type": "shopify://apps/essential-countdown-timer/blocks/app-block/722378e8-5a70-4eae-aa89-9e44e8e9f6de",
+          "settings": {
+            "id": "cmi7hnh8l00emyi2xr69m0spw"
+          }
+        }
+      },
+      "block_order": [
+        "essential_countdown_timer_app_block_G3xqPd"
+      ],
+      "settings": {}
+    },
+    "page_sections_belmonds_template_Jjgn3N": {
+      "type": "page-sections-belmonds-template",
+      "blocks": {
+        "image_with_text_htBAT8": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/Black_Friday_Square_6.png",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "center",
+            "title": "Exclusive, Limited-Time Bundle Offers",
+            "text": "<p>Discover soothing, breathable comfort at our best prices of the year.<br/><br/>Until Monday midnight (GMT) we're offering 3 <strong>Black Friday Comfort Bundles</strong> to bring together our most-loved eczema-friendly essentials . They have been thoughtfully paired to help you sleep easier, scratch less, and feel calmer in your skin.</p><p>Crafted in 100% organic cotton, tag-free and irritation-free, each bundle is designed for relief, softness, and everyday comfort.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_htBAT8"
+      ],
+      "name": "Belmonds",
+      "settings": {
+        "show_title": true
+      }
+    },
+    "page_sections_belmonds_template_NYThXk": {
+      "type": "page-sections-belmonds-template",
+      "blocks": {
+        "richtext_tXraPz": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "title": "Exclusive, Limited-Time Bundle Offers - up to 43% off!",
+            "text": "<p>Discover soothing, breathable comfort at our best prices of the year.<br/><br/>Our <strong>Black Friday Comfort Bundles</strong> bring together our most-loved eczema-friendly essentials . They have been thoughtfully paired to help you sleep easier, scratch less, and feel calmer in your skin.</p><p>Crafted in 100% organic cotton, tag-free and irritation-free, each bundle is designed for relief, softness, and everyday comfort.</p>",
+            "richtext_background_colour": "#ffffff",
+            "richtext_text_colour": "#0b1e4d",
+            "align": "center"
+          }
+        },
+        "richtext_dKTzmp": {
+          "type": "richtext",
+          "settings": {
+            "title": "Adult Sleep Better Bundle",
+            "text": "<p>Ease into rest with our bestselling mitten tops, paired with soft breathable cotton bottoms for deeper, calmer sleep.</p><p>Choose from open hand or closed hand scratch mitten top. Choose your favourite colour/design and select your size below.</p><p><em>“Sleep easier. Scratch less. Feel better.”</em><br/></p>",
+            "richtext_background_colour": "#f2f2f2",
+            "richtext_text_colour": "#333333",
+            "align": "center"
+          }
+        },
+        "custom_html_mwEKwh": {
+          "type": "custom-html",
+          "disabled": true,
+          "settings": {
+            "custom_html": "<div class=\"bundler-target-element\" data-bndlr-ccid=\"fhu1\"></div>"
+          }
+        },
+        "custom_html_zjmRC9": {
+          "type": "custom-html",
+          "disabled": true,
+          "settings": {
+            "custom_html": "<div class=\"bundler-target-element\" data-bndlr-ccid=\"fhu1\"></div>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_tXraPz",
+        "richtext_dKTzmp",
+        "custom_html_mwEKwh",
+        "custom_html_zjmRC9"
+      ],
+      "name": "Belmonds",
+      "settings": {
+        "show_title": true
+      }
+    },
+    "1764315085a6821bf8": {
+      "type": "apps",
+      "blocks": {
+        "bundler_custom_bundle_FgkLz7": {
+          "type": "shopify://apps/bundler/blocks/custom-bundle/7a6ae1b8-3b16-449b-8429-8bb89a62c664",
+          "settings": {
+            "shortcode": "fhu1"
+          }
+        },
+        "bundler_custom_bundle_r8CfeP": {
+          "type": "shopify://apps/bundler/blocks/custom-bundle/7a6ae1b8-3b16-449b-8429-8bb89a62c664",
+          "settings": {
+            "shortcode": "fhu2"
+          }
+        }
+      },
+      "block_order": [
+        "bundler_custom_bundle_FgkLz7",
+        "bundler_custom_bundle_r8CfeP"
+      ],
+      "settings": {}
+    },
+    "page_sections_belmonds_template_WXmCGN": {
+      "type": "page-sections-belmonds-template",
+      "blocks": {
+        "richtext_4LfP4W": {
+          "type": "richtext",
+          "settings": {
+            "title": "Adult Night & Day Comfort Set",
+            "text": "<p>Cozy during the night, soothing during the day.</p><p>This bundle brings you head-to-toe comfort with our PJ set and scratch-mitten cardigan.<br/><br/><em>“Calmer nights, happier days.”</em></p>",
+            "richtext_background_colour": "#f2f2f2",
+            "richtext_text_colour": "#333333",
+            "align": "center"
+          }
+        },
+        "custom_html_MUbYmF": {
+          "type": "custom-html",
+          "settings": {
+            "custom_html": "<div class=\"bundler-target-element\" data-bndlr-ccid=\"ff9n\"></div>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_4LfP4W",
+        "custom_html_MUbYmF"
+      ],
+      "name": "Belmonds",
+      "settings": {
+        "show_title": true
+      }
+    },
+    "page_sections_belmonds_template_6W3kjG": {
+      "type": "page-sections-belmonds-template",
+      "blocks": {
+        "richtext_LQND6P": {
+          "type": "richtext",
+          "settings": {
+            "title": "Kids 'Round the Clock Relief Set",
+            "text": "<p>Gentle support for sensitive skin, day and night. This bundle keeps little ones calm, comfy and covered — from sleep time to school time.</p><p><em>“Comfort that lasts.”</em></p>",
+            "richtext_background_colour": "#f2f2f2",
+            "richtext_text_colour": "#333333",
+            "align": "center"
+          }
+        },
+        "custom_html_zdzK4j": {
+          "type": "custom-html",
+          "settings": {
+            "custom_html": "<div class=\"bundler-target-element\" data-bndlr-ccid=\"fh9t\"></div>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_LQND6P",
+        "custom_html_zdzK4j"
+      ],
+      "name": "Belmonds",
+      "settings": {
+        "show_title": true
+      }
+    },
+    "featured_collection_cCFYez": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "New Arrivals & Bestsellers",
+        "link_text": "Shop Our In-House Range",
+        "collection": "best-sellers-and-new-arrivals",
+        "show_vendor": false,
+        "enable_carousel": true,
+        "grid": 4,
+        "row_count": 1
+      }
+    },
+    "17634731615a330714": {
+      "type": "apps",
+      "blocks": {
+        "lipscore_reviews_lipscore_product_reviewlist_LyTNEE": {
+          "type": "shopify://apps/lipscore-reviews/blocks/lipscore-product-reviewlist/e89bfb0c-cc26-450f-9297-cec873403986",
+          "settings": {
+            "use_variant_values": false,
+            "use_all_variant_skus": false,
+            "reviews_per_page": 5
+          }
+        }
+      },
+      "block_order": [
+        "lipscore_reviews_lipscore_product_reviewlist_LyTNEE"
+      ],
+      "settings": {}
+    },
+    "featured_collection_9V9VTq": {
+      "type": "featured-collection",
+      "disabled": true,
+      "name": "Featured collection",
+      "settings": {
+        "title": "New Arrivals & Bestsellers",
+        "link_text": "Shop now",
+        "collection": "best-sellers-and-new-arrivals",
+        "show_vendor": false,
+        "enable_carousel": false,
+        "grid": 4,
+        "row_count": 1
+      }
+    }
+  },
+  "order": [
+    "main",
+    "eq_banner_carousel_4HjHLC",
+    "rich_text_FLTXFg",
+    "eq_banner_carousel_LnwPcm",
+    "176364665196f8f1b7",
+    "page_sections_belmonds_template_Jjgn3N",
+    "page_sections_belmonds_template_NYThXk",
+    "1764315085a6821bf8",
+    "page_sections_belmonds_template_WXmCGN",
+    "page_sections_belmonds_template_6W3kjG",
+    "featured_collection_cCFYez",
+    "17634731615a330714",
+    "featured_collection_9V9VTq"
+  ]
+}

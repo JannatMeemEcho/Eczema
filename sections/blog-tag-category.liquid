@@ -1,0 +1,107 @@
+{{ 'blog-tag-category.css' | asset_url | stylesheet_tag }} 
+{% assign tag_to_match = section.settings.tag_name %}
+
+{% assign matched_article_strings = '' %}
+
+{% for article in blog.articles %}
+  {% if article.tags contains tag_to_match %}
+    {% capture article_line %}
+      {{ article.published_at | date: "%s" }}###{{ article.title }}###{{ article.url }}###{{ article.image | img_url: 'master' }}###{{ article.published_at | date: "%B %d, %Y" }}||
+    {% endcapture %}
+    {% assign matched_article_strings = matched_article_strings | append: article_line %}
+  {% endif %}
+{% endfor %}
+
+{% assign article_array = matched_article_strings | split: '||' | sort | reverse %}
+
+{% assign rows = section.settings.rows | default: 1 %}
+{% assign per_row = 3 %}
+{% assign total_to_show = rows | times: per_row %}
+
+<section class="blog-tag-category">
+  <div class="cus-container">
+    <div class="blog-tag-category__wrap">
+      <div class="blog-tag-category__title-wrap">
+        <div class="blog-tag-category__title">
+          <h2>{{ section.settings.heading }}</h2>
+          {{ section.settings.text }}
+        </div>
+        {% if section.settings.button_text != '' %}
+          <a href="{{ blog.handle }}/tagged/{{ section.settings.tag_name | handle }}" class="btn-text-link">
+            {{- section.settings.button_text }} >
+          </a>
+        {% endif %}
+      </div>
+
+      <div class="blog-tag-category__content">
+        {% for item in article_array limit: total_to_show %}
+          {% if item != blank %}
+            {% assign parts = item | split: '###' %}
+            {% assign article_title = parts[1] %}
+            {% assign article_url = parts[2] %}
+            {% assign article_image = parts[3] %}
+            {% assign article_date = parts[4] %}
+
+            <div class="blog-tag-category__box">
+              <a href="{{ article_url }}" class="blog-tag-category__box-img">
+                <img data-src="{{ article_image }}" width="414" height="341" class="lazyload" alt="{{ article_title | escape }}">
+              </a>
+              <div class="blog-tag-category__box-desc">
+                <a href="{{ article_url }}" class="article-title">{{ article_title }}</a>
+                <span>{{ article_date }}</span>
+              </div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+
+      <div class="blog-tag-category__btn-wrap">
+        <a href="{{ blog.handle }}/tagged/{{ section.settings.tag_name | handle }}" class="blog-tag-category__btn">
+          {{- section.settings.button_text }} >
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "EQ Blog Tag Category",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text"
+    },
+    {
+      "type": "text",
+      "id": "tag_name",
+      "label": "Tag Name"
+    },
+    {
+      "type": "range",
+      "id": "rows",
+      "label": "Rows to show (3 per row)",
+      "min": 1,
+      "max": 3,
+      "step": 1,
+      "default": 1
+    }
+  ],
+  "presets": [
+    {
+      "name": "EQ Blog Tag Category"
+    }
+  ]
+}
+{% endschema %}

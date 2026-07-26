@@ -1,0 +1,105 @@
+<!-- eq-img-content section start  -->
+{{ 'eq-img-content.css' | asset_url | stylesheet_tag }}
+
+<section class="eq-img-content">
+    <div class="cus-container">
+        <div class="eq-img-content__title">
+            <h2>{{ section.settings.heading }}</h2>
+        </div>
+        <div class="eq-img-content__wrap">
+            {% for block in section.blocks %}
+            {% for tag in product.tags %}
+            {% assign current_tag = tag | downcase %}
+            {% assign blockData = block.settings.tag_name | downcase %}  
+            {% if current_tag == blockData %}
+            {% if block.settings.image != blank or block.settings.heading != '' or block.settings.text != '' %}
+            <div class="eq-img-content__wrap-box">
+                <div class="eq-img-content__wrap-box-left">
+                    {% if block.settings.image != blank %}
+                    <figure>
+                        <img data-src="{{ block.settings.image | img_url: 'master' }}" alt="Img Content Img"
+                            class="lazyload">
+                    </figure>
+                    {% endif %}
+                </div>
+                <div class="eq-img-content__wrap-box-right">
+                    <div class="title">
+                        {% if block.settings.icon != blank %}
+                        <div class="icon">
+                            <figure>
+                                <img data-src="{{ block.settings.icon | img_url: 'master' }}"
+                                    alt="Img Content Icon" class="lazyload">
+                            </figure>
+                        </div>
+                        {% endif %}
+                        <h3>{{ block.settings.heading }}</h3>
+                    </div>
+                    <div class="description">
+                        {{ block.settings.text }}
+                    </div>
+                </div>
+            </div>
+            {% endif %}
+            {% endif %}
+            {% endfor %}
+            {% endfor %}
+        </div>
+    </div>
+</section>
+<!-- eq-img-content section END  -->
+
+
+{% schema %}
+{
+    "name":"Made With Care",
+    "settings":[
+        {
+            "type": "textarea",
+            "id": "heading",
+            "label": "Heading",
+            "default": "Made With Care For Your Comfort"
+        }
+    ],
+    "blocks":[
+       {
+          "type":"image-with-text",
+          "name":"Image With Text",
+          "settings":[
+             {
+                "type": "text",
+                "id": "tag_name",
+                "label": "Tag Name"
+             }, 
+             {
+                "type":"image_picker",
+                "id":"image",
+                "label":"Main Image"
+             },
+             {
+                "type":"image_picker",
+                "id":"icon",
+                "label":"Icon"
+             },
+             {
+                "type": "textarea",
+                "id": "heading",
+                "label": "Heading"
+             },
+             {
+                "type": "richtext",
+                "id": "text",
+                "label": "Text"
+             }
+          ]
+       }
+    ],
+    "presets":[
+       {
+          "name":"Made With Care",
+          "settings":{
+             
+          }
+       }
+    ]
+ }
+{% endschema %}

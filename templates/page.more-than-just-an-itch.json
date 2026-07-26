@@ -1,0 +1,234 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "default-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "full_width_image_section_76LGcY": {
+      "type": "full-width-image-section",
+      "disabled": true,
+      "name": "Full width image",
+      "settings": {
+        "image_link": "",
+        "color_overlay_background": "#ffffff",
+        "color_overlay_text": "#333333",
+        "overlay_title": "Full width image",
+        "overlay_text": "Show off your images, display a promotion with product links",
+        "overlay_url_text_1": "",
+        "overlay_url_1": "",
+        "overlay_url_text_2": "",
+        "overlay_url_2": "",
+        "overlay_url_style": "button_1",
+        "overlay_position_x": 50,
+        "overlay_position_y": 70,
+        "color_label_background": "#ffffff",
+        "color_label_text": "#333333",
+        "show_chevron": true,
+        "product_id_1": "",
+        "chevron_position_1": "right",
+        "label_position_x_1": 20,
+        "label_position_y_1": 30,
+        "product_id_2": "",
+        "chevron_position_2": "right",
+        "label_position_x_2": 80,
+        "label_position_y_2": 50
+      }
+    },
+    "eq_02_banner_r3A6VE": {
+      "type": "eq-02-banner",
+      "blocks": {
+        "features_Bb6YnX": {
+          "type": "features",
+          "settings": {
+            "features": "<p>Know Your Triggers</p>"
+          }
+        },
+        "features_eVDVRD": {
+          "type": "features",
+          "settings": {
+            "features": ""
+          }
+        },
+        "features_FbxV9p": {
+          "type": "features",
+          "settings": {
+            "features": "<p>Track Your Symptoms</p>"
+          }
+        },
+        "features_MMpzKp": {
+          "type": "features",
+          "settings": {
+            "features": "<p>Manage Flare Ups Confidently</p>"
+          }
+        },
+        "features_6bLyKt": {
+          "type": "features",
+          "settings": {
+            "features": "<p>Explore Holistic Eczema Recommendations</p>"
+          }
+        }
+      },
+      "block_order": [
+        "features_Bb6YnX",
+        "features_eVDVRD",
+        "features_FbxV9p",
+        "features_MMpzKp",
+        "features_6bLyKt"
+      ],
+      "name": "EQ 02 Banenr",
+      "settings": {
+        "list-style": "tick",
+        "review_line": "",
+        "banner_image": "shopify://shop_images/Screenshot_2026-06-23_at_09.31.27.png",
+        "sec_heading": "The Eczema 101 Guide - Summer 2026 Edition",
+        "subheading": "<p>Taking back control over your skin.</p>",
+        "button_text": "Get Your Free Guide",
+        "button_link": "#signup-form",
+        "button_bottom_text": "",
+        "reviewer_text": "“This booklet is utterly superb. It is full of wonderful day-to-day practical tips, which I know are going to be incredibly helpful to a large number of people suffering with Eczema.\"",
+        "reviewer_name": "George Moncrieff",
+        "reviewer_verified_text": "Ex GP & past Chair Dermatology Council for England"
+      }
+    },
+    "logo_list_i3h3yd": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_W7fxEB": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/1_97d473b3-1577-41b9-ad3b-6724127faa6a.png",
+            "image_width": 200,
+            "link": "",
+            "title": "Steps for managing flare-ups"
+          }
+        },
+        "logo_jMHkbT": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/2_c8ce0076-4d0b-4564-9f25-ca4452821f25.png",
+            "image_width": 200,
+            "link": "",
+            "title": "Daily triggers and how to avoid them"
+          }
+        },
+        "logo_PfkAdy": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/3_647c8a66-aa51-40a1-86a2-a311f771c14f.png",
+            "image_width": 200,
+            "link": "",
+            "title": "Moisturising & washing dos and don'ts"
+          }
+        },
+        "logo_Fhqehg": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/4_679e9e25-f92f-41eb-b0f8-a4b058c52495.jpg",
+            "image_width": 200,
+            "link": "",
+            "title": "Mental health support & advice"
+          }
+        },
+        "logo_qXgPcY": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/5_cd802202-8285-4a9b-ba89-d1e1deb77bc5.png",
+            "image_width": 200,
+            "link": "",
+            "title": "Why clothing matters more thank you think"
+          }
+        }
+      },
+      "block_order": [
+        "logo_W7fxEB",
+        "logo_jMHkbT",
+        "logo_PfkAdy",
+        "logo_Fhqehg",
+        "logo_qXgPcY"
+      ],
+      "disabled": true,
+      "name": "Logo list",
+      "settings": {
+        "title": "Whats included?",
+        "color_bg": "#ffffff",
+        "color_title": "#333333",
+        "color_text": "#333333",
+        "image_opacity": 75
+      }
+    },
+    "image_with_text_H8Q7EQ": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image": "shopify://shop_images/Untitled_design_d315d9c9-bca9-42a7-8fa0-5cb70c5f5127.jpg",
+        "image_link": "shopify://collections/cotton-comfort",
+        "image_size": "60",
+        "image_position": "left",
+        "title": "Struggling with eczema? You're not alone.",
+        "text": "<p>Here at Eczema Clothing, we have been through it too. We know what it's like to feel like every day is a battle with you or your childs skin. That's why we have created this guide.  </p><p>Originally launched for <strong>National Eczema Week 2025. And updated for Allergy Week in June 2026 with a Summer Edition.</strong></p><p><strong>Download our </strong><em><strong>free</strong></em><strong>  updated guide </strong><em><strong>Eczema 101</strong></em></p><p>A real-life toolkit of skin-kind advice, practical tips, and lived experience to help you feel more comfortable, every day.</p>",
+        "button_label": "Join the community & get your free copy.",
+        "button_link": "#signup-form",
+        "url_style": "button_1",
+        "text_alignment": "center",
+        "color_bg": "#f5e7da",
+        "color_text": "#333333"
+      }
+    },
+    "17574935980ed3d43a": {
+      "type": "apps",
+      "blocks": {
+        "klaviyo_email_marketing_sms_form_embed_block_enY4KV": {
+          "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/form-embed-block/2632fe16-c075-4321-a88b-50b567f42507",
+          "settings": {
+            "formId": "VvsQQa"
+          }
+        }
+      },
+      "block_order": [
+        "klaviyo_email_marketing_sms_form_embed_block_enY4KV"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "custom_html_section_DQwXn4": {
+      "type": "custom-html-section",
+      "custom_css": [],
+      "name": "Custom HTML",
+      "settings": {
+        "custom_html": "<div class=\"klaviyo-form-VvsQQa\">\n<section id=\"signup-form\">\n</section>\n</div>"
+      }
+    },
+    "eq_hp_review_hzcCcD": {
+      "type": "eq-hp-review",
+      "name": "EQ App Review Slider",
+      "settings": {
+        "review_line": "<p>Rated <strong>4.57 </strong>based on <strong>2,400+ </strong>reviews</p>",
+        "heading": "What Our Customers Are Saying",
+        "text": "<p>Read the latest reviews from our happy customers.</p>",
+        "button_text": "shop now",
+        "button_link": "shopify://collections/best-sellers-and-new-arrivals",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "full_width_image_section_76LGcY",
+    "eq_02_banner_r3A6VE",
+    "logo_list_i3h3yd",
+    "image_with_text_H8Q7EQ",
+    "17574935980ed3d43a",
+    "custom_html_section_DQwXn4",
+    "eq_hp_review_hzcCcD"
+  ]
+}

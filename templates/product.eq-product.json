@@ -1,0 +1,608 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "layout": "eq-theme",
+  "sections": {
+    "eq_01_usp_zVF6BK": {
+      "type": "eq-01-usp",
+      "blocks": {
+        "image_with_text_84TAFX": {
+          "type": "image-with-text",
+          "settings": {
+            "logo": "shopify://shop_images/icon-usp1.svg",
+            "text": "28-Day Returns"
+          }
+        },
+        "image_with_text_7tKxQB": {
+          "type": "image-with-text",
+          "settings": {
+            "logo": "shopify://shop_images/icon-usp2.svg",
+            "text": "Fast Shipping Worldwide"
+          }
+        },
+        "image_with_text_c8EECX": {
+          "type": "image-with-text",
+          "settings": {
+            "logo": "shopify://shop_images/icon-usp3.svg",
+            "text": "1000+ 5 Star Reviews"
+          }
+        },
+        "image_with_text_PBDFtg": {
+          "type": "image-with-text",
+          "settings": {
+            "logo": "shopify://shop_images/icon-usp4.svg",
+            "text": "40+ Years Experience"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_84TAFX",
+        "image_with_text_7tKxQB",
+        "image_with_text_c8EECX",
+        "image_with_text_PBDFtg"
+      ],
+      "settings": {}
+    },
+    "eq_01_product_template_nTVwVh": {
+      "type": "eq-01-product-template",
+      "blocks": {
+        "logo_with_text_FmcJJ8": {
+          "type": "logo-with-text",
+          "settings": {
+            "tag_name": "usp: 100% organic cotton",
+            "logo": "shopify://shop_images/our-clothes-image1.png",
+            "text": "100% Organic Cotton"
+          }
+        },
+        "logo_with_text_8NPnLw": {
+          "type": "logo-with-text",
+          "settings": {
+            "tag_name": "usp: 98% organic cotton",
+            "logo": "shopify://shop_images/1851_-_Website_Icons_98_Organic_Cotton.jpg",
+            "text": "98% Organic Cotton"
+          }
+        },
+        "logo_with_text_bmbMbA": {
+          "type": "logo-with-text",
+          "settings": {
+            "tag_name": "usp: washable at 60 degree",
+            "logo": "shopify://shop_images/1851_-_Website_Icons_Wash_at_60_degrees.jpg",
+            "text": "Washable At 60°"
+          }
+        },
+        "logo_with_text_xLfUgT": {
+          "type": "logo-with-text",
+          "settings": {
+            "tag_name": "usp: latex free",
+            "logo": "shopify://shop_images/1851_-_Website_Icons_Latex_Free.jpg",
+            "text": "Latex Free"
+          }
+        },
+        "logo_with_text_ni94LN": {
+          "type": "logo-with-text",
+          "settings": {
+            "tag_name": "usp: no internal label",
+            "logo": "shopify://shop_images/1851_-_Website_Icons_Label_Free.jpg",
+            "text": "No Internal Label"
+          }
+        },
+        "logo_with_text_MVeWFy": {
+          "type": "logo-with-text",
+          "settings": {
+            "tag_name": "usp: Helps You Sleep",
+            "logo": "shopify://shop_images/new_aids_sleep.jpg",
+            "text": "Aids Sleep"
+          }
+        },
+        "logo_with_text_U3JYHB": {
+          "type": "logo-with-text",
+          "settings": {
+            "tag_name": "usp: flat seams",
+            "logo": "shopify://shop_images/1851_-_Website_Icons_Flat_Seams.jpg",
+            "text": "Flat Seams"
+          }
+        },
+        "logo_with_text_bNtdjc": {
+          "type": "logo-with-text",
+          "settings": {
+            "tag_name": "usp: ultra soft",
+            "logo": "shopify://shop_images/new-ultra-soft-icon.webp",
+            "text": "Ultra Soft"
+          }
+        }
+      },
+      "block_order": [
+        "logo_with_text_FmcJJ8",
+        "logo_with_text_8NPnLw",
+        "logo_with_text_bmbMbA",
+        "logo_with_text_xLfUgT",
+        "logo_with_text_ni94LN",
+        "logo_with_text_MVeWFy",
+        "logo_with_text_U3JYHB",
+        "logo_with_text_bNtdjc"
+      ],
+      "settings": {
+        "variant_qty": "10",
+        "short_desc": "Our bestselling Adult Eczema Scratch Mitten T is designed to help break the scratch-itch cycle, reduce itching and help you sleep better at night.",
+        "offer_text": "<p>Get <strong><a href=\"#bundler-target-element\" class=\"scrollTo\">10% off*</a></strong> when you buy two or more items from this range.</p>",
+        "offer_percentage": "",
+        "offer_text2": "",
+        "offer_text_link": "See below",
+        "offer_url": "#bundler-target-element",
+        "terms_text": "",
+        "icon": "shopify://shop_images/estimated-delivery-icon.png",
+        "delivery_text": "Estimated UK delivery within 2-3 days",
+        "secure_text": "Safe & secure checkout",
+        "tab1_title": "Why It's Great",
+        "tab2_title": "Product Information",
+        "tab3_title": "Shipping & Returns",
+        "fl-shipping-info": "<p>UK delivery - Free shipping for orders over £60. £4.75 for orders under £60. 24hr delivery (working days only so if order on Fri will be delivered on a Mon) available for orders placed before midday for £9.75.</p><p>Overseas delivery - this varies by region so for details please click <a href=\"https://eczemaclothing.com/pages/delivery-and-returns\">here</a></p><p>Returns - we accept returns sent back within 28 days of ordering and in resalable condition (incl original packaging) for either a full refund of the value of the goods or an exchange.  See <a href=\"https://eczemaclothing.com/pages/delivery-and-returns\">here</a> for further details. </p>",
+        "fl-shipping-info-outfitter": "<p>This is directly fulfilled by our suppliers, Eco Outfitters, so will arrive separately from any other brand items.<br/><br/>UK delivery - Free shipping for orders over £60. £4.75 for orders under £60.<br/><br/>Overseas delivery and 24hr UK delivery are NOT available for Eco outfitter garments.<br/><br/>Returns - please send returns back to our supplier using the form provided. We accept returns sent <strong>within 28 days</strong> of ordering and in resalable condition (incl original packaging) for either a full refund of the value of the goods or an exchange. See <a href=\"/pages/delivery-and-returns\" title=\"Shipping & Returns\">here</a> for further details.</p>",
+        "fl-shipping-uk-delivery": "<p><strong>UK delivery</strong> - Free shipping for orders over £60. £4.75 for orders under £60. 24hr delivery (working days only so if order on Fri will be delivered on a Mon) available for orders placed before midday for £9.75.</p><p><br/><strong>Overseas delivery</strong> – NOT AVAILABLE for this item</p><p><br/><strong>Returns</strong> - we accept returns sent back within 28 days of ordering and in resalable condition (incl original packaging) for either a full refund of the value of the goods or an exchange.  </p>",
+        "reviewer_text": "“These cotton arm sleeves have proved to be a great relief when worn under cardigans and coats. Will certainly be visiting this site again.”",
+        "reviewer_name": "Elizabeth Adamson",
+        "reviewer_verified_text": "Verified Customer",
+        "logo1": "shopify://shop_images/Group_1484580313.svg",
+        "text1": "100% Organic Cotton",
+        "logo2": "shopify://shop_images/new_aids_sleep.jpg",
+        "text2": "98% Organic Cotton",
+        "logo3": "shopify://shop_images/Group_1484580314.svg",
+        "text3": "Washable At 60°",
+        "logo4": "shopify://shop_images/Group_1484580315.svg",
+        "text4": "Latex Free",
+        "logo5": "shopify://shop_images/Group_1484580313_1.svg",
+        "text5": "No Internal Label",
+        "logo6": "shopify://shop_images/new_aids_sleep.jpg",
+        "text6": "Aids Sleep",
+        "logo7": "shopify://shop_images/Group_1484580315_1.svg",
+        "text7": "Flat Seams",
+        "logo8": "shopify://shop_images/new-ultra-soft-icon.webp",
+        "text8": "Ultra Soft"
+      }
+    },
+    "eq_05_how_it_work_UDDgi8": {
+      "type": "eq-05-how-it-work",
+      "blocks": {
+        "step_4TPCaY": {
+          "type": "step",
+          "settings": {
+            "image": "shopify://shop_images/new-step-3.png",
+            "heading": "<b>Find Clothes That Will</b> Help You",
+            "text": "<p>Itch less and sleep better with our range of super soft, soothing clothing.</p>"
+          }
+        },
+        "step_UUyUnr": {
+          "type": "step",
+          "settings": {
+            "image": "shopify://shop_images/new-step-2.png",
+            "heading": "<b>Get Fast and</b> Secure Delivery",
+            "text": "<p>Our UK-tracked deliveries usually take between 2-3 days to reach your door. Orders over £60 get free delivery in the UK.</p>"
+          }
+        },
+        "step_xQkCyR": {
+          "type": "step",
+          "settings": {
+            "image": "shopify://shop_images/how-it-work-3.png",
+            "heading": "<b>Enjoy A New Level</b> of Comfort",
+            "text": "<p>And join our community who've given us over 1000 + 5-star reviews.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "step_4TPCaY",
+        "step_UUyUnr",
+        "step_xQkCyR"
+      ],
+      "settings": {
+        "sec_heading": "Here’s How It Works In 3 Simple Steps",
+        "preheading": "",
+        "top_shape_image": "shopify://shop_images/how-it-works-top-shape.svg",
+        "bottom_shape_image": "shopify://shop_images/how-it-works-bottom-shape.svg"
+      }
+    },
+    "eq_02_your_comfort_h9BxBR": {
+      "type": "eq-02-your-comfort",
+      "blocks": {
+        "image_with_text_mBWD6M": {
+          "type": "image-with-text",
+          "settings": {
+            "tag_name": "usp: 100% Organic Cotton",
+            "image": "shopify://shop_images/tried-and-tested-olive.jpg",
+            "heading": "Tried & Tested",
+            "text": "<p>We search far and wide and test every item personally to bring you the very best at Eczema Clothing. And if we can’t find it, we make it ourselves!</p>"
+          }
+        },
+        "image_with_text_TRhcAP": {
+          "type": "image-with-text",
+          "settings": {
+            "tag_name": "usp: 100% Organic Cotton",
+            "image": "shopify://shop_images/allergy-uk-logo.jpg",
+            "icon": "shopify://shop_images/eq-img-content-icon2.png",
+            "heading": "Allergy UK",
+            "text": "<p>Our entire Cotton Comfort range has been scientifically assessed and approved by qualified dermatologists on behalf of Allergy UK.</p>"
+          }
+        },
+        "image_with_text_MaBDAw": {
+          "type": "image-with-text",
+          "settings": {
+            "tag_name": "usp: aids sleep",
+            "image": "shopify://shop_images/1851_-_Website_Icons_Aids_Sleep.jpg",
+            "heading": "Helps You Sleep",
+            "text": "<p>Less itching, scratching, rubbing and chafing means more sleep and less damage - letting sensitive skin recover and heal.</p>"
+          }
+        },
+        "image_with_text_KdDdWY": {
+          "type": "image-with-text",
+          "settings": {
+            "tag_name": "100% Organic Cotton",
+            "image": "shopify://shop_images/eq-new-img-content-icon3.png",
+            "heading": "Breaks the Itch / Scratch Cycle",
+            "text": "<p>Our pioneering Cotton Comfort registered designs break the itch / scratch cycle as the soft breathable fabric, flat seams and lack of labels reduce irritation and the clever double-layered integral mittens or feet limit damage caused by scratching – allowing sensitive sore skin to heal.</p>"
+          }
+        },
+        "image_with_text_TC4wEd": {
+          "type": "image-with-text",
+          "settings": {
+            "tag_name": "usp: 100% organic cotton",
+            "image": "shopify://shop_images/1851_-_Website_Icons_100_Organic_Cotton.jpg",
+            "heading": "100% Organic Cotton",
+            "text": "<p>Organic cotton is grown without the use of synthetic fertilizers and harmful pesticides, (unlike standard cotton or manmade fibres) plus it’s soft and breathable and it really is 100% Organic Cotton – unlike most others who use manmade fibres in their mix!</p>"
+          }
+        },
+        "image_with_text_WUiqNr": {
+          "type": "image-with-text",
+          "settings": {
+            "tag_name": "",
+            "image": "shopify://shop_images/1851_-_Website_Icons_Flat_Seams.jpg",
+            "heading": "Flat Seams",
+            "text": ""
+          }
+        },
+        "image_with_text_fFwU4e": {
+          "type": "image-with-text",
+          "settings": {
+            "tag_name": "usp: no internal label",
+            "image": "shopify://shop_images/1851_-_Website_Icons_Label_Free.jpg",
+            "heading": "No Internal Label",
+            "text": "<p>Sick of scratchy labels? We are too, so we’ve put them on the outside or printed washing details on the garment.</p>"
+          }
+        },
+        "image_with_text_4rViAJ": {
+          "type": "image-with-text",
+          "settings": {
+            "tag_name": "usp: washable at 60 degree",
+            "image": "shopify://shop_images/1851_-_Website_Icons_Wash_at_60_degrees.jpg",
+            "heading": "Washable at 60 degrees",
+            "text": "<p>All our Cotton Comfort garments are made with Organic Cotton and washable at 60ºc (unlike silk or Tencel), which is the temperature needed to remove allergens, dead skin, and cream residue effectively.</p>"
+          }
+        },
+        "image_with_text_BxDjc4": {
+          "type": "image-with-text",
+          "settings": {
+            "tag_name": "",
+            "image": "shopify://shop_images/1851_-_Website_Icons_Ultra_Soft.jpg",
+            "heading": "Super soft",
+            "text": ""
+          }
+        },
+        "image_with_text_9eb4j9": {
+          "type": "image-with-text",
+          "settings": {
+            "tag_name": "usp: latex free",
+            "image": "shopify://shop_images/1851_-_Website_Icons_Latex_Free.jpg",
+            "heading": "Latex Free",
+            "text": "<p>We cover any elastic used in waistbands/underwear with soft organic cotton to prevent irritation and absolutely no latex is used in any of our garments.</p>"
+          }
+        },
+        "image_with_text_GHHGn8": {
+          "type": "image-with-text",
+          "settings": {
+            "tag_name": "",
+            "image": "shopify://shop_images/1851_-_Website_Icons_No_Harmful_Chemicals.jpg",
+            "heading": "Free From Harmful Chemicals",
+            "text": "<p>Our range includes undyed natural options that are completely free of chemicals. Where we do use dyes, they have been tested and proven to be free of harmful levels of toxins.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_mBWD6M",
+        "image_with_text_TRhcAP",
+        "image_with_text_MaBDAw",
+        "image_with_text_KdDdWY",
+        "image_with_text_TC4wEd",
+        "image_with_text_WUiqNr",
+        "image_with_text_fFwU4e",
+        "image_with_text_4rViAJ",
+        "image_with_text_BxDjc4",
+        "image_with_text_9eb4j9",
+        "image_with_text_GHHGn8"
+      ],
+      "settings": {
+        "heading": "Made With Care For Your Comfort"
+      }
+    },
+    "eq_03_difference_njXWNp": {
+      "type": "eq-03-difference",
+      "blocks": {
+        "information_NXUWjn": {
+          "type": "information",
+          "settings": {
+            "text": "100% Organic Cotton",
+            "eczema_clothing": "true",
+            "other_brand": "false"
+          }
+        },
+        "information_i9GFTP": {
+          "type": "information",
+          "settings": {
+            "text": "No Nasty Chemicals",
+            "eczema_clothing": "true",
+            "other_brand": "false"
+          }
+        },
+        "information_9XLK9b": {
+          "type": "information",
+          "settings": {
+            "text": "No Inner Labels",
+            "eczema_clothing": "true",
+            "other_brand": "false"
+          }
+        },
+        "information_N6c6N4": {
+          "type": "information",
+          "settings": {
+            "text": "Washable At 60c",
+            "eczema_clothing": "true",
+            "other_brand": "false"
+          }
+        },
+        "information_6qLRpn": {
+          "type": "information",
+          "settings": {
+            "text": "Latex Free",
+            "eczema_clothing": "true",
+            "other_brand": "false"
+          }
+        }
+      },
+      "block_order": [
+        "information_NXUWjn",
+        "information_i9GFTP",
+        "information_9XLK9b",
+        "information_N6c6N4",
+        "information_6qLRpn"
+      ],
+      "settings": {
+        "main_heading": "Here’s What Makes Us Special",
+        "pre_heading": "Why Choose Us?",
+        "eczema_logo": "shopify://shop_images/eq-choose-us-img.png",
+        "heading": "Others"
+      }
+    },
+    "eq_04_product_review_QKCbkF": {
+      "type": "eq-04-product-review",
+      "blocks": {
+        "reviews_io_reviewsio_polaris_xzrYEQ": {
+          "type": "shopify://apps/reviews-io/blocks/reviewsio-polaris/92a082e5-b297-4e88-b428-ac96cbc505f9",
+          "settings": {
+            "star": "#000000",
+            "review_type": "product_review,questions",
+            "per_page": 5,
+            "primary_btn_bg_color": "#000000",
+            "primary_btn_border_color": "#000000",
+            "primary_btn_text_color": "#ffffff",
+            "secondary_btn_border_color": "#000000",
+            "secondary_btn_text_color": "#000000",
+            "border_color": "#000000",
+            "heading_text_color": "#000000",
+            "heading_font": "helvetica_n4",
+            "body_text_color": "#000000",
+            "badge_icon_color": "#000000",
+            "badge_text_color": "#000000",
+            "enable_rich_snippets": true,
+            "show_location": true,
+            "show_tab_selector": false,
+            "show_dates": true,
+            "show_avatar": true,
+            "enable_sentiment_analysis": false,
+            "enable_replies": false,
+            "widget_spacing": 0,
+            "capitalise_headers_and_buttons": false,
+            "show_review_title": false,
+            "default_sort": "date_desc"
+          }
+        }
+      },
+      "block_order": [
+        "reviews_io_reviewsio_polaris_xzrYEQ"
+      ],
+      "settings": {
+        "main_heading": "Here’s What Our Customers Are Saying",
+        "pre_heading": "Customer Reviews"
+      }
+    },
+    "eq_hp_review_BNNJBF": {
+      "type": "eq-hp-review",
+      "disabled": true,
+      "settings": {
+        "review_line": "<p>Rated <strong>4.64</strong> based on <strong>1,800+</strong> reviews</p>",
+        "heading": "What Our Customers Are Saying",
+        "text": "<p>Read the latest reviews from our happy customers.</p>",
+        "button_text": "shop now",
+        "button_link": "",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "main": {
+      "type": "eq-01-product",
+      "disabled": true,
+      "settings": {}
+    },
+    "eq_05_product_faq_ieJXFc": {
+      "type": "eq-05-product-faq",
+      "blocks": {
+        "faq_UQxtEc": {
+          "type": "faq",
+          "settings": {
+            "question": "What fit or size of clothing should I buy that is best for eczema?",
+            "answer": "<p>Sensitive skin and areas of eczema benefit from being covered and kept at a constant temperature. If a garment is loose, the fabric will move over the skin during movement and any rough areas of eczema will catch on the fabric and cause discomfort. Wearing clothing that is too big creates folds in the fabric that make some areas hotter (and itchier) than others and uncomfortable to sit or lie on.</p><p>The fit should allow unhindered movement and be fairly close-fitting without being tight. Beware skin-on-skin contact within the garment, especially under the arms or between the legs if the gusset is too low.</p>"
+          }
+        },
+        "faq_bbgq8V": {
+          "type": "faq",
+          "settings": {
+            "question": "Will I get hot in your eczema nightwear?",
+            "answer": "<p>Adults or children with severe eczema need to be kept as cool as possible - extra heat produces extra itching. For anyone with severe eczema, we do not recommend using duvets with our nightwear. It is usually sufficient to have a cotton sheet and maybe a light cotton blanket.</p><p>We recommend keeping a set of nightwear and a spare pillowcase (and for kids a bedtime toy) in a bag in the fridge to be cooling/soothing at bedtime. Older children enjoy being 'in charge' of their eczema and often respond well to having a spare top with integral mittens in the fridge that they can help themselves to when they are having an itchy period.</p>"
+          }
+        },
+        "faq_RHXiCx": {
+          "type": "faq",
+          "settings": {
+            "question": "Which fabric is best for eczema?",
+            "answer": "<p>The best-known eczema-friendly fabrics are organic cotton, silk, Tencel and bamboo. These natural fabrics are soft, breathable, and hypoallergenic, not to mention better for the environment. These are all smooth fabrics that do not have harsh textile fibres, which can prickle sensitive skin and cause physical irritation.</p>"
+          }
+        },
+        "faq_tyqkap": {
+          "type": "faq",
+          "settings": {
+            "question": "What washing powder should I use?",
+            "answer": "<p>Choosing the right washing powder for your clothes is crucial. Ensure it is non-biological, SLS-free and ideally has the Allergy UK seal of approval.</p><p>Contact irritation occurs when the skin gets irritated by a product or fragrance. This can lead to itching which further aggravates the skin barrier. SLS (sodium lauryl sulphate) is a detergent that makes many products ‘froth’. It is found in many washing powders, shampoos, soaps, shower gels and cleaning products. It breaks down oils, disrupting and drying the skin barrier in sensitive skin and is best avoided by eczema sufferers.</p><p>Stronger fragranced products and those that contain dyes can also irritate. Choose a washing powder or liquid with the Allergy UK seal of approval, awarded to products with reduced allergen content that have been dermatologically tested.</p><p>We also recommend drying clothes and bedding inside if you (or your child) have a pollen allergy or a tendency towards hay fever.</p>"
+          }
+        },
+        "faq_bYkh3q": {
+          "type": "faq",
+          "settings": {
+            "question": "Is it ok to have a bath before I put my eczema nightwear on?",
+            "answer": "<p>Consider bathing in the morning in warm (not hot) water. Moving from a warm bath to a cold bed (i.e. changes in temperature) makes the skin itchier and can disrupt sleep, making it best avoided just before bed. </p><p>Whenever you have baths, try to keep the bathroom warm so that you (or your child) aren’t stepping out of warm water into a cold environment when getting in or out of the bath.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_UQxtEc",
+        "faq_bbgq8V",
+        "faq_RHXiCx",
+        "faq_tyqkap",
+        "faq_bYkh3q"
+      ],
+      "settings": {
+        "heading": "Frequently Asked Questions",
+        "text": "<p>Our in-depth FAQ is here to answer your questions.</p>",
+        "btn_text": "View More",
+        "btn_url": "shopify://pages/faqs"
+      }
+    },
+    "eq_product_banner_pn4EfP": {
+      "type": "eq-product-banner",
+      "blocks": {
+        "cotton_comfort_product_X8ftgh": {
+          "type": "cotton-comfort-product",
+          "settings": {
+            "comfort_text": "<p>Tried and tested to soothe and comfort sore, sensitive, itchy skin</p>"
+          }
+        },
+        "cotton_comfort_product_aQ73Ey": {
+          "type": "cotton-comfort-product",
+          "settings": {
+            "comfort_text": "<p>Get<strong> free UK shipping</strong> for orders over £60</p>"
+          }
+        },
+        "cotton_comfort_product_YkDj7j": {
+          "type": "cotton-comfort-product",
+          "settings": {
+            "comfort_text": "<p>Allergy UK approved</p>"
+          }
+        },
+        "other_product_dzwqfX": {
+          "type": "other-product",
+          "settings": {
+            "other_text": "<p>Soft, soothing, breathable fabric</p>"
+          }
+        },
+        "other_product_8JezfY": {
+          "type": "other-product",
+          "settings": {
+            "other_text": "<p>Tried and tested to soothe and comfort sore, sensitive, itchy skin</p>"
+          }
+        },
+        "other_product_y33WdE": {
+          "type": "other-product",
+          "settings": {
+            "other_text": "<p>Get<strong> free UK shipping</strong> for orders over £60</p>"
+          }
+        }
+      },
+      "block_order": [
+        "cotton_comfort_product_X8ftgh",
+        "cotton_comfort_product_aQ73Ey",
+        "cotton_comfort_product_YkDj7j",
+        "other_product_dzwqfX",
+        "other_product_8JezfY",
+        "other_product_y33WdE"
+      ],
+      "settings": {
+        "list-style": "bullet-point",
+        "pro_featured_image": true,
+        "desk_image": "shopify://shop_images/product-banner-v2-desktop.png",
+        "mob_image": "shopify://shop_images/product-banner-v2-mobile.png",
+        "review_line": "",
+        "subheading": "",
+        "button_text": "Shop Now",
+        "button_link": "",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "eq_06_related_product_CB8n9h": {
+      "type": "eq-06-related-product",
+      "settings": {
+        "heading": "Products You May Like",
+        "preheading": "Find more"
+      }
+    },
+    "eq_08_bestselling_products_yh66X3": {
+      "type": "eq-08-bestselling-products",
+      "disabled": true,
+      "settings": {
+        "heading": "Products You May Like",
+        "text": "<p>Find more</p>",
+        "collection": ""
+      }
+    },
+    "eq_14_instagram_Rien9B": {
+      "type": "eq-14-instagram",
+      "settings": {
+        "heading": "Join Our Instagram Family",
+        "text": "<p>Follow us <a href=\"https://www.instagram.com/eczema_clothing/\" target=\"_blank\" title=\"https://www.instagram.com/eczema_clothing/\">@eczema_clothing</a> to see the latest products, enter giveaways and get great tips!</p>"
+      }
+    },
+    "eq_15_newsletter_VVFeiP": {
+      "type": "eq-15-newsletter",
+      "settings": {
+        "heading": "Subscribe For an Exclusive<span> 10% Off Your First Order</span>",
+        "text": "You’ll also get exclusive access to top tips, advice and support, plus first dibs on offers, competitions and new products."
+      }
+    }
+  },
+  "order": [
+    "eq_01_usp_zVF6BK",
+    "eq_01_product_template_nTVwVh",
+    "eq_05_how_it_work_UDDgi8",
+    "eq_02_your_comfort_h9BxBR",
+    "eq_03_difference_njXWNp",
+    "eq_04_product_review_QKCbkF",
+    "eq_hp_review_BNNJBF",
+    "main",
+    "eq_05_product_faq_ieJXFc",
+    "eq_product_banner_pn4EfP",
+    "eq_06_related_product_CB8n9h",
+    "eq_08_bestselling_products_yh66X3",
+    "eq_14_instagram_Rien9B",
+    "eq_15_newsletter_VVFeiP"
+  ]
+}

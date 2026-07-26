@@ -1,0 +1,164 @@
+{{ 'eq-banner.css' | asset_url | stylesheet_tag }}
+<style>
+    .eq-banner__list li{
+        background-image: url("{{ 'icon-checked.svg' | file_url }}");
+    }
+</style>
+<a href="{{ section.settings.button_link }}" class="section-link-wrap">
+<section class="eq-banner">
+    <div class="eq-banner__shape">
+        <img src="{{ 'eq-banner-shape.svg' | file_url }}" alt="Banner Shape" />
+    </div>
+    <div class="cus-container">
+        <div class="eq-banner__wrap">
+            <div class="eq-banner__left">
+                <div class="lipscore-service-review-badge-small-long lipscore-no-border lipscore-no-separator"
+                    data-ls-widget-height="35px"
+                    data-ls-widget-width="350px">
+                </div>
+                <h1>{{ section.settings.sec_heading }}</h1>
+                {{ section.settings.subheading }}
+                <ul class="eq-banner__list {% if section.settings.list-style == 'bullet-point' %}eq-list_bullet{% endif %}">
+                    {% for block in section.blocks %}
+                    {% if block.settings.features != '' %}
+                        <li>{{ block.settings.features }}</li>
+                    {% endif %}
+                    {% endfor %}
+                </ul>
+                {% if section.settings.button_text != '' %}
+                <span href="{{ section.settings.button_link }}" class="button-primary">{{ section.settings.button_text }} <img src="{{ 'icon-button-arrow.svg' | file_url }}" alt="Icon Button Arrow" /></span>
+                {% endif %}
+                {% if section.settings.button_bottom_text != '' %}
+                <div class="eq-banner__desc">
+                    {{ section.settings.button_bottom_text }}
+                </div>
+                {% endif %}
+                {% if section.settings.reviewer_text != '' %}
+                <div class="client-review">
+                    <img src="{{ 'icon-stars.svg' | file_url }}" alt="Icon Star" />
+                    <p>{{ section.settings.reviewer_text }}</p>
+                    <div class="client-review__name">
+                        <strong>{{ section.settings.reviewer_name }}</strong>
+                        {% if section.settings.reviewer_verified_text != '' %}
+                        <img src="{{ 'icon-check-circle.svg' | file_url }}" alt="Icon Check Circle" />
+                        <span>{{ section.settings.reviewer_verified_text }}</span>
+                        {% endif %}
+                    </div>
+                </div>
+                {% endif %}
+            </div>
+            {% if section.settings.banner_image != blank %}
+            <div class="eq-banner__right">
+                <figure>
+                    <img src="{{ section.settings.banner_image | img_url: 'master' }}" alt="Banner" />
+                </figure>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    </section>
+  </a>
+
+{% schema %}
+{
+   "name":"EQ 02 Banner",
+   "settings":[
+    {
+      "type": "radio",
+      "id": "list-style",
+      "label": "Text List Style",
+      "options": [
+        {
+          "value": "bullet-point",
+          "label": "Bullet Points"
+        },
+        {
+          "value": "tick",
+          "label": "Ticks"
+        }
+      ],
+      "default": "bullet-point"
+    },
+    {
+        "type": "richtext",
+        "id": "review_line",
+        "label": "Review Line"
+    },
+    {
+        "type": "image_picker",
+        "id": "banner_image",
+        "label": "Banner Image"
+    },
+      {
+        "type": "textarea",
+        "id": "sec_heading",
+        "label": "Heading",
+        "default": "How to Itch Less and Sleep Better from Day One"
+      },
+      {
+        "type": "richtext",
+        "id": "subheading",
+        "label": "Subheading"
+      },
+      {
+        "type": "textarea",
+        "id": "button_text",
+        "label": "Button Text",
+        "default": "shop now"
+      },
+      {
+        "type": "url",
+        "id": "button_link",
+        "label": "Button Link"
+      },
+      {
+        "type": "richtext",
+        "id": "button_bottom_text",
+        "label": "Button Bottom Text"
+      },
+      {
+        "type": "header",
+        "content": "Review"
+      },
+      {
+        "type": "textarea",
+        "id": "reviewer_text",
+        "label": "Reviewer Comment",
+        "default": "Fantastic products… would recommend to anyone who has a skin condition."
+      },
+      {
+        "type": "text",
+        "id": "reviewer_name",
+        "label": "Reviewer Name",
+        "default": "Anon"
+      },
+      {
+        "type": "text",
+        "id": "reviewer_verified_text",
+        "label": "Reviewer Verified Text",
+        "default": "Verified Customer"
+      }
+   ],
+   "blocks":[
+      {
+         "type":"features",
+         "name":"Features",
+         "settings":[
+            {
+               "type":"richtext",
+               "id":"features",
+               "label":"Product Feature"
+            }
+         ]
+      }
+   ],
+   "presets":[
+      {
+         "name":"EQ 02 Banenr",
+         "settings":{
+
+         }
+      }
+   ]
+}
+{% endschema %}

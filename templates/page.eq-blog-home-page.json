@@ -1,0 +1,359 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "eq-blog-home-heading",
+      "blocks": {
+        "blog_kH8tqg": {
+          "type": "blog",
+          "settings": {
+            "blog_title": "Clothing for <span>Eczema</span>",
+            "blog_url": "shopify://blogs/clothing-for-eczema"
+          }
+        },
+        "blog_UU6UXd": {
+          "type": "blog",
+          "settings": {
+            "blog_title": "Understanding <span> Skin Conditions</span>",
+            "blog_url": "shopify://blogs/severe-skin-conditions-and-treatments"
+          }
+        },
+        "blog_bRy4Yw": {
+          "type": "blog",
+          "settings": {
+            "blog_title": "Managing<span>Skin Conditions</span>",
+            "blog_url": "shopify://blogs/lifestyle-solutions-for-eczema"
+          }
+        },
+        "blog_KjenD8": {
+          "type": "blog",
+          "settings": {
+            "blog_title": "Allergies & Triggers",
+            "blog_url": "shopify://blogs/allergies-eczema-triggers"
+          }
+        },
+        "blog_tTDdWn": {
+          "type": "blog",
+          "settings": {
+            "blog_title": "Mental Health",
+            "blog_url": "shopify://blogs/eczema-mental-health"
+          }
+        },
+        "blog_VeP3ww": {
+          "type": "blog",
+          "settings": {
+            "blog_title": "Kids & Babies",
+            "blog_url": "shopify://blogs/eczema-in-kids-babies"
+          }
+        }
+      },
+      "block_order": [
+        "blog_kH8tqg",
+        "blog_UU6UXd",
+        "blog_bRy4Yw",
+        "blog_KjenD8",
+        "blog_tTDdWn",
+        "blog_VeP3ww"
+      ],
+      "settings": {
+        "heading": "Itchy Skin Matters",
+        "text": "<p>Itchy, irritated skin matters — and so do you. This is more than a blog; it’s your trusted space for advice, support, and inspiration.</p><p>Whether you're living with eczema, psoriasis, or sensitive, easily irritated skin, you’ll find expert tips, real stories, and practical solutions to help you feel comfortable and confident every day.</p><p>Looking for something specific? Browse our categories or search below.</p>"
+      }
+    },
+    "blog_search_tVcehn": {
+      "type": "blog-search",
+      "name": "Blog Search",
+      "settings": {
+        "title": "Search",
+        "placeholder": "Search blog articles...",
+        "empty_results_message": "No results found"
+      }
+    },
+    "eq_latest_articles_aJKY3K": {
+      "type": "eq-latest-articles",
+      "name": "EQ Latest Articles",
+      "settings": {
+        "blog_image": "shopify://shop_images/3048_-_Generic_Email_Banners_NEW_1.png",
+        "blog_title": "Is Itchy Skin a Lingering Symptom of Covid?",
+        "blog_description": "Many people recovering from Covid-19 report unusual, long-lasting symptoms - including persistent itchy skin. Could your skin flare-ups be more than eczema or dry skin? Here's what the research says, and how to get relief.",
+        "blog_date": "March 25th, 2025",
+        "select_article": "lifestyle-solutions-for-eczema/could-your-laundry-habits-make-your-eczema-worse",
+        "heading": "Latest Articles",
+        "blog_list": "clothing-for-eczema,allergies-eczema-triggers,eczema-mental-health,lifestyle-solutions-for-eczema,eczema-in-kids-babies,",
+        "button_text": "all latest blogs",
+        "button_url": "shopify://blogs/itchy-skin-matters"
+      }
+    },
+    "eq_blog_home_articles_BVYgUU": {
+      "type": "eq-blog-home-articles",
+      "name": "EQ Blog Home Articles",
+      "settings": {
+        "heading": "Clothing for Eczema",
+        "text": "<p>Discover how the right fabrics and designs can soothe, relieve and protect itchy sensitive skin, helping you <em>itch less and sleep better.</em></p>",
+        "sec_blog": "clothing-for-eczema",
+        "article_button_text": "all Clothing for Eczema",
+        "article_button_url": "https://eczemaclothing.com/blogs/clothing-for-eczema-1"
+      }
+    },
+    "eq_blog_home_articles_rCjcGA": {
+      "type": "eq-blog-home-articles",
+      "name": "EQ Blog Home Articles",
+      "settings": {
+        "heading": "Understanding Skin Conditions",
+        "text": "<p>Understanding eczema, psoriasis, TSW, and sensitive skin.</p>",
+        "sec_blog": "severe-skin-conditions-and-treatments",
+        "article_button_text": "all Skin Conditions & Treatments",
+        "article_button_url": "https://eczemaclothing.com/blogs/living-with-severe-or-chronic-eczema"
+      }
+    },
+    "eq_blog_home_articles_category_w4JRfJ": {
+      "type": "eq-blog-home-articles-category",
+      "blocks": {
+        "article_hMLWdi": {
+          "type": "article",
+          "settings": {
+            "title": "Kids & Babies",
+            "button_text": "all Kids & Babies",
+            "button_url": "https://eczemaclothing.com/blogs/eczema-in-kids-babies-eczema-clothing-blog",
+            "sec_blog": "eczema-in-kids-babies"
+          }
+        },
+        "article_RpKD9Q": {
+          "type": "article",
+          "settings": {
+            "title": "Allergies & Triggers",
+            "button_text": "Allergies & Triggers",
+            "button_url": "shopify://blogs/allergies-eczema-triggers",
+            "sec_blog": "allergies-eczema-triggers"
+          }
+        }
+      },
+      "block_order": [
+        "article_hMLWdi",
+        "article_RpKD9Q"
+      ],
+      "name": "EQ Blog Articles Category",
+      "settings": {}
+    },
+    "eq_feature_blog_CxCBU8": {
+      "type": "eq-feature-blog",
+      "name": "EQ Feature Blog",
+      "settings": {
+        "blog_image": "shopify://shop_images/laundry_blog_image.jpg",
+        "blog_title": "Could your laundry habits be making your Eczema worse?",
+        "blog_desc": "Eczema Clothing shares our tried and tested choices when it comes to laundry products and top tips on how to care for your clothes.",
+        "blog_date": "November 29, 2022",
+        "select_article": "lifestyle-solutions-for-eczema/could-your-laundry-habits-make-your-eczema-worse"
+      }
+    },
+    "eq_allergies_rLLhkV": {
+      "type": "eq-allergies",
+      "name": "EQ Allergies",
+      "settings": {
+        "heading": "Managing Skin Conditions",
+        "text": "<p>Small changes to your lifestyle and treatments that can make a big difference to your or your loved ones skin. </p>",
+        "article_button_text": "all Lifestyle Solutions",
+        "article_button_url": "shopify://blogs/lifestyle-solutions-for-eczema",
+        "blog": "lifestyle-solutions-for-eczema"
+      }
+    },
+    "eq_blog_home_articles_EjVBya": {
+      "type": "eq-blog-home-articles",
+      "name": "EQ Blog Home Articles",
+      "settings": {
+        "heading": "Mental Health",
+        "text": "",
+        "sec_blog": "eczema-mental-health",
+        "article_button_text": "all Mental Health",
+        "article_button_url": "shopify://blogs/eczema-mental-health"
+      }
+    },
+    "eq_blog_home_articles_category_yE969g": {
+      "type": "eq-blog-home-articles-category",
+      "blocks": {
+        "article_kTwgD6": {
+          "type": "article",
+          "settings": {
+            "title": "Kids & Babies",
+            "button_text": "all Kids & Babies",
+            "button_url": "https://eczemaclothing.com/blogs/eczema-in-kids-babies-eczema-clothing-blog",
+            "sec_blog": "eczema-in-kids-babies"
+          }
+        },
+        "article_z9QgkW": {
+          "type": "article",
+          "settings": {
+            "title": "Skin Care",
+            "button_text": "all Skin Care",
+            "button_url": "https://eczemaclothing.com/blogs/living-with-severe-or-chronic-eczema",
+            "sec_blog": "severe-skin-conditions-and-treatments"
+          }
+        }
+      },
+      "block_order": [
+        "article_kTwgD6",
+        "article_z9QgkW"
+      ],
+      "disabled": true,
+      "name": "EQ Blog Articles Category",
+      "settings": {}
+    },
+    "eq_blog_home_articles_category_3hQgCB": {
+      "type": "eq-blog-home-articles-category",
+      "disabled": true,
+      "name": "EQ Blog Articles Category",
+      "settings": {}
+    },
+    "eq_blog_landing_article_list_a9w8C7": {
+      "type": "eq-blog-landing-article-list",
+      "disabled": true,
+      "name": "EQ Blog Landing Article List",
+      "settings": {}
+    },
+    "eq_subscribe_eLMGwB": {
+      "type": "eq-subscribe",
+      "blocks": {
+        "blog_categories_BztDXr": {
+          "type": "blog-categories",
+          "settings": {
+            "blog_categories": "Clothing for Eczema"
+          }
+        },
+        "blog_categories_XA6E9c": {
+          "type": "blog-categories",
+          "settings": {
+            "blog_categories": "Lifestyle Solutions"
+          }
+        },
+        "blog_categories_4UAU94": {
+          "type": "blog-categories",
+          "settings": {
+            "blog_categories": "Eczema & Mental Health"
+          }
+        },
+        "blog_categories_7HcnKA": {
+          "type": "blog-categories",
+          "settings": {
+            "blog_categories": "Skin Conditions & Treatments"
+          }
+        },
+        "blog_categories_fCfEf8": {
+          "type": "blog-categories",
+          "settings": {
+            "blog_categories": "Eczema in Kids & Babies"
+          }
+        },
+        "blog_categories_8WGtGB": {
+          "type": "blog-categories",
+          "settings": {
+            "blog_categories": "Eczema & Allergies"
+          }
+        }
+      },
+      "block_order": [
+        "blog_categories_BztDXr",
+        "blog_categories_XA6E9c",
+        "blog_categories_4UAU94",
+        "blog_categories_7HcnKA",
+        "blog_categories_fCfEf8",
+        "blog_categories_8WGtGB"
+      ],
+      "disabled": true,
+      "name": "EQ Subscribe",
+      "settings": {
+        "heading": "Subscribe",
+        "text": "for blog updates straight to your inbox",
+        "button_text": "subscribe"
+      }
+    },
+    "eq_related_specific_blog_HMtpxb": {
+      "type": "eq-related-specific-blog",
+      "blocks": {
+        "image_with_text_k7F7zm": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/4_fcc52d50-fbaa-42b0-b25e-33449a8853d2.png",
+            "heading": "Allergies & Triggers",
+            "url": "https://eczemaclothing.com/blogs/living-with-severe-or-chronic-eczema"
+          }
+        },
+        "image_with_text_YNKJqr": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/1_c44446b9-ad0a-45ef-8c2b-5f136408ec9a.png",
+            "heading": "Clothing for Eczema",
+            "url": "shopify://blogs/clothing-for-eczema"
+          }
+        },
+        "image_with_text_wyQ8Tp": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/5_e543e7cd-caa5-42f3-9463-c427383d2e8f.png",
+            "heading": "Eczema & Mental Health",
+            "url": "shopify://blogs/eczema-mental-health"
+          }
+        },
+        "image_with_text_7pATgQ": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/6_a9f7f140-06cb-4c50-931b-2a6af811f58e.png",
+            "heading": "Eczema in Kids & Babies",
+            "url": "shopify://blogs/eczema-in-kids-babies"
+          }
+        },
+        "image_with_text_HVxdQK": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/3_f493503e-029d-4889-838f-8d945bd8d942.png",
+            "heading": "Managing Skin Conditions",
+            "url": "shopify://blogs/lifestyle-solutions-for-eczema"
+          }
+        },
+        "image_with_text_xQjQYg": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/2_e9933577-0864-457e-91f3-6fef915cdf08.png",
+            "heading": "Understanding Skin Conditions",
+            "url": "shopify://blogs/severe-skin-conditions-and-treatments"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_k7F7zm",
+        "image_with_text_YNKJqr",
+        "image_with_text_wyQ8Tp",
+        "image_with_text_7pATgQ",
+        "image_with_text_HVxdQK",
+        "image_with_text_xQjQYg"
+      ],
+      "name": "EQ Related Specific Blog",
+      "settings": {
+        "heading": "Looking for something specific?"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "blog_search_tVcehn",
+    "eq_latest_articles_aJKY3K",
+    "eq_blog_home_articles_BVYgUU",
+    "eq_blog_home_articles_rCjcGA",
+    "eq_blog_home_articles_category_w4JRfJ",
+    "eq_feature_blog_CxCBU8",
+    "eq_allergies_rLLhkV",
+    "eq_blog_home_articles_EjVBya",
+    "eq_blog_home_articles_category_yE969g",
+    "eq_blog_home_articles_category_3hQgCB",
+    "eq_blog_landing_article_list_a9w8C7",
+    "eq_subscribe_eLMGwB",
+    "eq_related_specific_blog_HMtpxb"
+  ]
+}

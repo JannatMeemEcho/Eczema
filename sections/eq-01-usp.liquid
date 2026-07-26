@@ -1,0 +1,72 @@
+{{ 'eq-usp-bar.css' | asset_url | stylesheet_tag }}
+{% if section.blocks.size > 0 %}
+<section class="usp-bar">
+    <div class="cus-container">
+        <div class="usp-bar__wrap">
+            {% for block in section.blocks %}
+            {% if block.settings.logo != blank or block.settings.text != '' %}
+            <div class="usp-bar__box">
+                {% if block.settings.logo != blank %}
+                <img src="{{ block.settings.logo | img_url: 'master' }}" alt="USP Bar Icon">
+                {% endif %}
+                <p>{{ block.settings.text }}</p>
+            </div>
+            {% endif %}
+            {% endfor %}
+            {% comment %}
+            <div class="usp-bar__box">
+                <img src="{{ 'icon-usp1.svg' | file_url }}" alt="USP Bar Icon">
+                <p>28-Day Returns</p>
+            </div>
+            <div class="usp-bar__box">
+                <img src="{{ 'icon-usp2.svg' | file_url }}" alt="USP Bar Icon">
+                <p>Fast shipping worldwide</p>
+            </div>
+            <div class="usp-bar__box">
+                <img src="{{ 'icon-usp3.svg' | file_url }}" alt="USP Bar Icon">
+                <p>1000+ 5 STAR REVIEWS</p>
+            </div>
+            <div class="usp-bar__box">
+                <img src="{{ 'icon-usp4.svg' | file_url }}" alt="USP Bar Icon">
+                <p>40+ years experience</p>
+            </div>
+            {% endcomment %}
+        </div>
+    </div>
+</section>
+{% endif %}
+
+{% schema %}
+{
+   "name":"EQ 01 USP",
+   "settings":[
+      
+   ],
+   "blocks":[
+      {
+         "type":"image-with-text",
+         "name":"Image With Text",
+         "settings":[
+            {
+               "type":"image_picker",
+               "id":"logo",
+               "label":"Logo"
+            },
+            {
+                "type": "textarea",
+                "id": "text",
+                "label": "Text"
+            }
+         ]
+      }
+   ],
+   "presets":[
+      {
+         "name":"EQ 01 USP",
+         "settings":{
+            
+         }
+      }
+   ]
+}
+{% endschema %}

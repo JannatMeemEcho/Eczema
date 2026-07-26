@@ -1,0 +1,41 @@
+
+{{ 'eq-our-instagram.css' | asset_url | stylesheet_tag }}
+<section class="our-instagram">
+    <div class="cus-container">
+        <div class="our-instagram__title {% if template contains 'product' %}our-instagram__title--pdp{% endif %}">
+            <h2>{{ section.settings.heading }}</h2>
+            {{ section.settings.text }}
+        </div>
+        <div class="our-instagram__content">
+            <div id="insta-feed"></div>
+        </div>
+    </div>
+</section>
+
+{% schema %}
+{
+   "name":"EQ Instagram",
+   "settings":[
+       {
+        "type": "textarea",
+        "id": "heading",
+        "label": "Heading",
+        "default": "Join Our Instagram Family"
+       },
+       {
+        "type": "richtext",
+        "id": "text",
+        "label": "Text"
+       }
+      
+   ],
+   "presets":[
+      {
+         "name":"EQ 14 Instagram",
+         "settings":{
+            
+         }
+      }
+   ]
+}
+{% endschema %}

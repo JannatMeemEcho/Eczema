@@ -1,0 +1,36 @@
+/* Announcement css start here */
+.announcement-bar{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px 0;
+    background-color: var(--color-secondary-100);
+}
+.announcement-bar__wrap{
+    width: 100%;
+}
+.announcement-bar__wrap p{
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.22;
+    text-align: center;
+    color: var(--color-theme);
+    margin: 0;
+}
+.announcement-bar__wrap p strong{
+    font-weight: 700;
+}
+@media only screen and (max-width: 1500px) and (min-width: 992px) {
+    .announcement-bar{
+        padding: 0.667vw 0;
+    }
+    .announcement-bar__wrap p{
+        font-size: 1.067vw;
+    }
+}
+@media only screen and (max-width: 767px){
+    .announcement-bar__wrap p {
+        font-size: 14px;
+    }
+}
+/* Announcement css end here */

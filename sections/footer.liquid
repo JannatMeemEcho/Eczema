@@ -1,0 +1,303 @@
+<section class="page-footer {% if section.settings.sticky_footer %}page-footer--with-sticky-footer{% endif %}" data-section-id="{{ section.id }}" data-section-type="footer">
+  <div class="page-footer__inner {% if section.settings.sticky_footer %}sticky-footer{% endif %}">
+    <div class="container">
+      <div class="page-width">
+        {% if section.settings.show_subscribe_form %}
+          <div class="footer-row subscribe-form">
+            {% form 'customer' %}
+              {% if form.posted_successfully? %}
+                <div class="subscribe-form__response subscribe-form__response--success">
+                  <h4>{{ 'layout.footer.subscribe_success' | t }}</h4>
+                </div>
+              {% else %}
+                {% if form.errors %}
+                  <div class="subscribe-form__response">
+                    {% for field in form.errors %}
+                    <p class="error-message">{{ field | capitalize }} - {{ form.errors.messages[field] }}</p>
+                    {% endfor %}
+                  </div>
+                {% endif %}
+                <input type="hidden" id="contact_tags" name="contact[tags]" value="prospect,newsletter"/>
+                <div class="subscribe-form__inputs fl-flex grid">
+                  <div class="grid__item fl--warp  small-down--one-whole subscribe-form__side-heading fl-main-60">{{ section.settings.subscribe_title }}</div>
+                  <div class="grid__item  small-down--one-whole fl-main-40">
+                  <div class=" small-down--one-whole fl-input fl---input">
+                    <div class="input-wrapper ">
+                      <label class="subscribe-form__label" for="footer_mailinglist_email">{{ section.settings.subscribe_label }}</label>
+                      <input type="email" required class="subscribe-form__email required" value="" id="footer_mailinglist_email" name="contact[email]" />
+                    </div>
+                  </div>
+                  <div class="  small-down--one-whole fl---btn">
+                    <button class="btn fl-btn btn--secondary subscribe-form__submit" type="submit">{{ section.settings.subscribe_button }}</button>
+                  </div>
+                  </div>
+                </div>
+                {% if section.settings.subscribe_description != blank %}
+                <div class="rte small-text">{{ section.settings.subscribe_description }}</div>
+                {% endif %}
+              {% endif %}
+            {% endform %}
+          </div>
+        {% endif %}
+
+        <nav class="footer-navigation {% if section.settings.show_social_icons == true %}grid{% endif %}">
+          {%- assign footer_linklist = section.settings.footer_linklist -%}
+          {% if linklists[footer_linklist].links.size > 0 %}
+            <div class="{% if section.settings.show_social_icons %}grid__item grid small-down--one-whole{% endif %}">
+              {%- assign has_dropdowns = false -%}
+              {%- for link in linklists[footer_linklist].links -%}
+                {%- if link.links != empty -%}
+                  {%- assign has_dropdowns = true -%}
+                {%- endif -%}
+              {%- endfor -%}
+              <ul class="nav fl--nav footer-nav footer-nav--{% if has_dropdowns %}dropdowns {% else %}inline{% endif %}">
+                {% for link in linklists[footer_linklist].links %}
+                  {%- assign child_list_handle = link.title | handleize -%}
+                  {% if menus[child_list_handle].links != blank %}
+                    <li class="nav__item footer-nav__item footer-nav--has-submenu {% if link.active %}footer-nav--active{% endif %} grid__item small-down--one-whole {% if section.settings.show_social_icons == true %} one-quarter{% else %} one-quarter{% endif %}">
+                      <a href="{{ link.url }}" class="nav__link footer-nav__link footer-nav__link--top">
+                        {{ link.title }}
+                      </a>
+                      <ul class="footer-nav__submenu">
+                        {% for childlink in menus[child_list_handle].links %}
+                          <li {% if childlink.active %}class="footer-nav--active"{% endif %}>
+                            <a href="{{ childlink.url }}" class=" nav__link footer-nav__link footer-nav__link--sub">{{ childlink.title | escape }}</a>
+                          </li>
+                        {% endfor %}
+                      </ul>
+                    </li>
+                  {% else %}
+                    <li class="nav__item footer-nav__item {% if link.active %}footer-nav--active{% endif %} {% if has_dropdowns %}grid__item small-down--one-whole {% if section.settings.show_social_icons == true %} one-quarter{% else %} one-quarter{% endif %}{% endif %}">
+                      <a href="{{ link.url }}" class="nav__link footer-nav__link footer-nav__link--top">{{ link.title }}</a>
+                    </li>
+                  {% endif %}
+                {% endfor %}
+                <li class="fl-social nav__item footer-nav__item  {% if has_dropdowns %}grid__item small-down--one-whole {% if section.settings.show_social_icons == true %} one-quarter{% else %} one-quarter{% endif %}{% endif %}">
+                    {% if section.settings.show_social_icons %}
+                      <div class="footer-social-icons">
+                        <p class="footer-social-icons__title">{{ 'layout.footer.social_title' | t }}</p>
+                        {% if section.settings.show_social_icons %}
+                          {% render 'social-icons', icon_setting: settings.social_custom_icon, icon_size: '48x' %}
+                        {% endif %}
+                      </div>
+                    {% endif %} 
+                 </li>
+              </ul>
+            </div>
+          {% endif %}
+          {% comment %}
+          {% if section.settings.show_social_icons %}
+            <div class="footer-social-icons grid__item small-down--one-whole one-quarter">
+              <p class="footer-social-icons__title">{{ 'layout.footer.social_title' | t }}</p>
+              {% if section.settings.show_social_icons %}
+                {% render 'social-icons', icon_setting: settings.social_custom_icon, icon_size: '48x' %}
+              {% endif %}
+            </div>
+          {% endif %}
+          {% endcomment %}
+        </nav>
+
+        <footer class="page-footer__end">
+          <div>
+            {%- assign small_linklist = section.settings.small_linklist -%}
+            {% if linklists[small_linklist].links.size > 0 %}
+              <ul class="small-nav">
+                {% for link in linklists[small_linklist].links %}
+                  <li class="small-nav__item">
+                    <a class="small-nav__link" href="{{ link.url }}">{{ link.title }}</a>
+                  </li>
+                {% endfor %}
+              </ul>
+            {% endif %}
+            {% comment %}
+            <small class="copyright-text">
+
+              {{ 'layout.footer.copyright' | t }} &copy; {{ 'now' | date: "%Y" }} <a href="{{ routes.root_url }}">{{ shop.name }}</a>.
+            </small>{% endcomment %}
+              <div>
+                <small class="copyright-text">
+                Website by <a href="http://www.icecomms.co.uk">ICE COMMS Ltd</a> - {{ powered_by_link }}
+            </small>
+          </div>
+
+          <div>
+            {%- if section.settings.show_currency_selector or section.settings.show_locale_selector -%}
+              <div class="footer-localization">
+                {% render 'localization', input_prefix: 'footer' %}
+              </div>
+            {%- endif -%}
+
+            {% if section.settings.show_payment_icons %}
+              {% unless shop.enabled_payment_types == empty %}
+                <span class="visually-hidden">{{ 'layout.footer.payment_methods' | t }}</span>
+                <ul class="payment-icons">
+                  {% for type in shop.enabled_payment_types %}
+                    <li class="payment-icon">
+                      {{ type | payment_type_svg_tag: class: 'payment-icon-svg' }}
+                    </li>
+                  {% endfor %}
+                </ul>
+              {% endunless %}
+            {% endif %}
+          </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="cp-section" style="background:#172E66;padding: 10px;">
+          <div class="container">
+            <small class="copyright-text text-center">
+              {{ 'layout.footer.copyright' | t }} &copy; {{ 'now' | date: "%Y" }} <a href="{{ routes.root_url }}">{{ shop.name }}</a>.
+            </small>
+          </div>
+        </div>
+{% schema %}
+  {
+    "name": "Footer",
+    "settings": [
+      {
+        "type": "link_list",
+        "id": "footer_linklist",
+        "label": "Primary menu",
+        "default": "footer",
+        "info": "This menu shows dropdown items in columns"
+      },
+      {
+        "type": "link_list",
+        "id": "small_linklist",
+        "label": "Secondary menu",
+        "info": "This menu won't show dropdown items"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_social_icons",
+        "label": "Show social media icons",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "show_payment_icons",
+        "label": "Show payment icons",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "sticky_footer",
+        "label": "Enable scroll-reveal effect",
+        "default": false,
+        "info": "Only shown on desktop screens"
+      },
+      {
+        "type": "header",
+        "content": "Language Selector",
+        "info": "To add a language, go to your [language settings.](/admin/settings/languages)"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_locale_selector",
+        "label": "Show language selector",
+        "default": true
+      },
+      {
+        "type": "header",
+        "content": "Currency Selector",
+        "info": "To add a currency, go to your [payment settings.](/admin/settings/payments)"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_currency_selector",
+        "label": "Show currency selector",
+        "default": true
+      },
+      {
+        "type": "header",
+        "content": "Newsletter"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_subscribe_form",
+        "label": "Show newsletter signup",
+        "default": true
+      },
+      {
+        "type": "text",
+        "id": "subscribe_title",
+        "label": "Heading",
+        "default": "Get updates"
+      },
+      {
+        "type": "text",
+        "id": "subscribe_label",
+        "label": "Label",
+        "default": "Email address"
+      },
+      {
+        "type": "text",
+        "id": "subscribe_button",
+        "label": "Submit button text",
+        "default": "Sign up"
+      },
+      {
+        "type": "richtext",
+        "id": "subscribe_description",
+        "label": "Subheading"
+      }
+    ]
+  }
+
+{% endschema %}
+<style>
+  .fl---input {
+    width: 80%;
+        max-width: 280px;
+}
+  .fl---btn {
+    width: 20%;
+}
+
+  .fl-main-60 {
+    width: 58%;
+}
+  .fl-main-40 {
+    width: 39%;
+    display: flex;
+    gap: 12px;
+        justify-content: flex-end;
+}
+  .fl-social{
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+  li.fl-social {
+    flex-basis: 25%;
+}
+  .fl--nav {
+    display: flex;
+    flex-wrap: wrap;
+}
+  @media(max-width:767px){
+      .fl-main-60 {
+    width: 100%;
+}
+  .fl-main-40 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+    .fl---input {
+    width: 66%;
+}
+    .fl---btn {
+    width: 30%;
+}
+    button.btn.fl-btn.btn--secondary.subscribe-form__submit {
+    max-width: unset;
+    min-width: unset;
+}
+  }
+span.boost-sd__format-currency {
+    color: #222222 !important;
+}
+</style>

@@ -1,0 +1,82 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page-sections-eczema-outreach-template",
+      "blocks": {
+        "richtext_nWk3BG": {
+          "type": "richtext",
+          "settings": {
+            "title": "Working together with Eczema Outreach Support",
+            "text": "<p>In 2023 we nominated EOS as our charity partner which means they are our first port of call for any of our charitable actions - which include the following:</p><p>1.  We regularly donate clothing that is end of line or returned through our Trade In scheme</p><p>2. We have held table top sales to raise funds for the charity.  </p><p>3. We committed in 2023 to give 50p to EOS for every Eczema Scratch Mitten T sold - our best selling product!   </p><p>4. We applied for and were delighted to win a hugely generous grant from the COINS Foundation in early 2023 and this enabled us to provide new EOS members with a FREE Eczema Scratch Mitten T!! </p>",
+            "richtext_background_colour": "#ffffff",
+            "richtext_text_colour": "#0b1e4c",
+            "align": "left"
+          }
+        },
+        "collection_nnrCJD": {
+          "type": "collection",
+          "settings": {
+            "title": "",
+            "link_text": "",
+            "collection": "scratch-mitten-ts",
+            "show_vendor": false,
+            "enable_carousel": true,
+            "grid": 4,
+            "row_count": 1
+          }
+        },
+        "image_with_text_4ND87A": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/eczema-outreach-support.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "About Eczema Outreach Support",
+            "text": "<p>EOS was founded in 2011 by Magali Redding, a mother of a young child with eczema. She struggled to find the support she really needed and so EOS was born. </p><p>Originally called Eczema Outreach Scotland, the charity began supporting families living in Scotland.  After expanding in 2018 they were able to start supporting families all over the UK and became Eczema Outreach Support. Now EOS support helps over 4,000 children and their families across the UK. </p><p><em><strong>'We want every parent and carer of a child with eczema to have somewhere to turn to when it all feels overwhelming, whether they need reliable information, help to deal with issues at school or simply need to talk to someone who understands'</strong></em></p><p><a href=\"https://eos.org.uk/about-us/\" target=\"_blank\" title=\"https://eos.org.uk/about-us/\"><strong>Click here</strong></a> to find out more about EOS and the support that they offer.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_3kPB9D": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/reagan.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Helping others help EOS",
+            "text": "<p>We came across Reagan as he was raising money for EOS by doing a sponsored bike ride - which would be hard enough even without his severe eczema! We gave him a care package including an Eczema Scratch Mitten T to help him in his journey.  </p><p><em><strong>\"Reagan loves the top, he didn't want to take it off to get ready for school because he said it is nice and soft.<br/>He actually asks to wear it at bedtime!\"</strong></em><br/>-Reagan's mum</p><p>We look forward to being able to help many more through our donations, with your help.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_nWk3BG",
+        "collection_nnrCJD",
+        "image_with_text_4ND87A",
+        "image_with_text_3kPB9D"
+      ],
+      "settings": {
+        "show_title": false
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

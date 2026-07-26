@@ -1,0 +1,101 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "layout": "eq-theme",
+  "sections": {
+    "main": {
+      "type": "eq-cart",
+      "blocks": {
+        "upsell_product_NLVtbK": {
+          "type": "upsell-product",
+          "settings": {
+            "product": "tights-flat-knit-98-organic-cotton"
+          }
+        },
+        "upsell_product_TGwgke": {
+          "type": "upsell-product",
+          "settings": {
+            "product": "eczema-scratch-mitten-t-eco-organic-pack-of-2"
+          }
+        }
+      },
+      "block_order": [
+        "upsell_product_NLVtbK",
+        "upsell_product_TGwgke"
+      ],
+      "settings": {
+        "secure_text": "Safe & secure checkout",
+        "estimated_delivery": "UK Delivery in <b>2-3 days</b>",
+        "us_import_info_checkbox": false,
+        "us_import_info": "All orders shipped to the USA now incur additional import duties, taxes & fees payable locally to DHL prior to delivery, normally between 15% to 30% depending on product and country of origin.  Please check this box to confirm you accept these additional charges.  Outward and return shipping costs will be deducted from refunds due to refused deliveries.",
+        "step1_number": "1",
+        "step1_text": "Your Cart",
+        "step2_number": "2",
+        "step2_text": "Delivery Info",
+        "step3_number": "3",
+        "step3_text": "Secure Checkout"
+      }
+    },
+    "ddea89f7-3323-4adf-9c3f-25a4bfa279fb": {
+      "type": "apps",
+      "blocks": {
+        "f7f7cabf-1015-4aa3-bd42-0292da22d741": {
+          "type": "shopify://apps/boost-ai-search-filter/blocks/recommendation/7fc998ae-a150-4367-bab8-505d8a4503f7",
+          "disabled": true,
+          "settings": {
+            "widgetId": "cartpage-244433",
+            "additional_classes": "",
+            "custom_css": ""
+          }
+        }
+      },
+      "block_order": [
+        "f7f7cabf-1015-4aa3-bd42-0292da22d741"
+      ],
+      "settings": {}
+    },
+    "0262fd94-cf00-453d-8203-cfbb8f9a42fd": {
+      "type": "apps",
+      "blocks": {
+        "5b77bd42-c4aa-4521-b1bc-1ee09402bd39": {
+          "type": "shopify://apps/boost-ai-search-filter/blocks/recommendation/7fc998ae-a150-4367-bab8-505d8a4503f7",
+          "settings": {
+            "widgetId": "cartpage-843011",
+            "additional_classes": "",
+            "custom_css": ""
+          }
+        }
+      },
+      "block_order": [
+        "5b77bd42-c4aa-4521-b1bc-1ee09402bd39"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "eq_15_newsletter_wMCGqT": {
+      "type": "eq-15-newsletter",
+      "settings": {
+        "heading": "Get 10% off your first order <span> - Sign up here</span>",
+        "text": "You’ll also get exclusive access to top tips, advice and support, plus first dibs on offers, competitions and new products."
+      }
+    },
+    "1721819985a1d8e02a": {
+      "type": "apps",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "ddea89f7-3323-4adf-9c3f-25a4bfa279fb",
+    "0262fd94-cf00-453d-8203-cfbb8f9a42fd",
+    "eq_15_newsletter_wMCGqT",
+    "1721819985a1d8e02a"
+  ]
+}

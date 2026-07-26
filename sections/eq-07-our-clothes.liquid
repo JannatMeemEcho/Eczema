@@ -1,0 +1,136 @@
+{{ 'eq-our-clothes.css' | asset_url | stylesheet_tag }}
+<section class="our-clothes">
+    <div class="cus-container-sm">
+        <div class="our-clothes__title">
+            <h2>{{ section.settings.heading }}</h2>
+            {{ section.settings.text }}
+        </div>
+        <div class="our-clothes__content">
+            {% for block in section.blocks %}
+            {% if block.type == 'features' %}
+            {% if block.settings.image != blank or block.settings.heading != '' or block.settings.text != '' %}
+            <div class="our-clothes__box">
+                {% if block.settings.image != blank %}
+                <figure>
+                    <img src="{{ block.settings.image | img_url: 'master' }}" alt="Our Clothes" />
+                </figure>
+                {% endif %}
+                <h3>{{ block.settings.heading }}</h3>
+                {{ block.settings.text }}
+            </div>
+            {% endif %}
+            {% endif %}
+            {% endfor %}
+        </div>
+        {% if section.settings.enable_bottom_sec %}
+        {% if section.settings.button_text != '' or section.settings.guaranteed_text != '' %}
+        <div class="our-clothes__bottom">
+            {% if section.settings.button_text != '' %}
+            <a href="{% if template contains 'product' %} #eq-product-sec {% else %}{{ section.settings.button_link }}{% endif %}" class="button-primary {% if template contains 'product' %} scrollTo {% endif %}">{{ section.settings.button_text }} <img src="{{ 'icon-button-arrow.svg' |file_url }}" alt="Icon Button Arrow" /></a>
+            {% endif %}
+            {% if section.settings.guaranteed_text != '' %}
+            <div class="guaranteed-secure-checkout">
+                <img src="{{ 'icon-lock.svg' | file_url }}" alt="Icon Lock" />
+                <p>{{ section.settings.guaranteed_text }}</p>
+            </div>
+            {% endif %}
+            <ul class="our-clothes__payment-wrap">
+                {% if settings.visa_icon != blank %}
+                <li><img src="{{ settings.visa_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                {% endif %}
+                {% if settings.shop_pay_icon != blank %}
+                <li><img src="{{ settings.shop_pay_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                {% endif %}
+                {% if settings.paypal_icon != blank %}
+                <li><img src="{{ settings.paypal_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                {% endif %}
+                {% if settings.mastercard_icon != blank %}
+                <li><img src="{{ settings.mastercard_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                {% endif %}
+                {% if settings.discover_icon != blank %}
+                <li><img src="{{ settings.discover_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                {% endif %}
+                {% if settings.diners_club_icon != blank %}
+                <li><img src="{{ settings.diners_club_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                {% endif %}
+                {% if settings.apple_pay_icon != blank %}
+                <li><img src="{{ settings.apple_pay_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                {% endif %}
+            </ul>
+        </div>
+        {% endif %}
+        {% endif %}
+    </div>
+</section>
+
+{% schema %}
+{
+   "name":"EQ Our Clothes",
+   "settings":[
+      {
+        "type": "textarea",
+        "id": "heading",
+        "label": "Heading",
+        "default": "How Do Our Clothes Help Reduce Itchiness And Relieve Eczema Symptoms?"
+      },
+      {
+        "type": "richtext",
+        "id": "text",
+        "label": "Text"
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_bottom_sec",
+        "label": "Enable Button And Payment Icon"
+      },
+      {
+        "type": "text",
+        "id": "button_text",
+        "label": "Button Text",
+        "default": "shop now"
+       },
+       {
+        "type": "url",
+        "id": "button_link",
+        "label": "Button Link"
+       },
+       {
+        "type": "textarea",
+        "id": "guaranteed_text",
+        "label": "Guaranteed Text",
+        "default": "Guaranteed Secure Checkout"
+       }
+   ],
+   "blocks":[
+      {
+         "type":"features",
+         "name":"Product Features",
+         "settings":[
+            {
+               "type":"image_picker",
+               "id":"image",
+               "label":"Image"
+            },
+            {
+                "type": "textarea",
+                "id": "heading",
+                "label": "Heading"
+            },
+            {
+                "type": "richtext",
+                "id": "text",
+                "label": "Text"
+            }
+         ]
+      }
+   ],
+   "presets":[
+      {
+         "name":"EQ 07 Our Clothes",
+         "settings":{
+            
+         }
+      }
+   ]
+}
+{% endschema %}

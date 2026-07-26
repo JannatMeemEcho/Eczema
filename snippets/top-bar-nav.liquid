@@ -1,0 +1,34 @@
+{% for block in section.blocks %}
+  {% if block.type == 'top-bar' %}
+    {% assign  p_menu = block.settings.top_linklist %}
+    {% assign  top_bar_show = block.settings.show-top-bar %}
+  {% endif %}
+{% endfor %}
+  {% if top_bar_show == true %}
+    <div class="section-top-bar container">
+      <div class="page-width">
+        <div class="main-top">
+          <div class="top-left top-navv">
+            <!-- MAIN MENU -->
+              <ul class="top-bar-nav top-site ">
+                {% for link in p_menu.links %}
+                    <li class=" top-nav">
+                      <a href="{{ link.url }}" class="top-link">{{ link.title }}</a>
+                    </li>
+                {% endfor %}
+              </ul>
+          </div>
+          <div class="top-right top-social">
+            <ul>
+            <li><a href="https://mobile.twitter.com/eczemaclothing1" target="_blank"><img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/files/twitterx.png?v=1692200473" height="25px" alt="twitter logo"></a></li>
+            <li><a href="https://www.facebook.com/EczemaClothing/" target="_blank"><img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/files/fbIcon.png?v=1690279741" alt=""></a></li>
+            <li><a href="https://www.linkedin.com/company/cotton-comfort-limited" target="_blank"><img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/files/LinkedinIcon.png?v=1690279741" alt=""></a></li>
+            <li><a href="https://www.instagram.com/eczema_clothing/" target="_blank"><img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/files/InstagramIcon.png?v=1690279741" alt=""></a></li>
+            <li><a href="https://www.tiktok.com/@eczemaclothing" target="_blank"><img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/files/tiktoklogo1.png?v=1692203357" alt="" height="25px"></a></li>  
+            </ul>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  {% endif %}

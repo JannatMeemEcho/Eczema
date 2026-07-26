@@ -1,0 +1,202 @@
+.blog-search{
+    background-color: #f6f6f8;
+    padding: 56px 16px;
+    position: relative;
+}
+.blog-search__title{
+    color: #222;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 2.3;
+    margin: 0 0 10px;
+    text-align: center;
+    word-break: break-word;
+}
+.blog-search .blog-search__container{
+    align-items: center;
+    display: flex;
+    margin: 0 auto;
+    max-width: 592px;
+    position: relative;
+    width: 100%;
+}
+.blog-search .blog-search__container input[type="text"]{
+    background-color: #fff;
+    border: 1px solid #ebebeb;
+    border-radius: 100px;
+    box-sizing: border-box;
+    color: #202223;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: normal;
+    line-height: 1.4285714286;
+    margin: 0;
+    max-width: none;
+    padding: 10px 116px 10px 16px;
+    text-align: left;
+    width: 100%;
+}
+
+.blog-search .blog-search__container button{
+    align-items: center;
+    border: 1px solid transparent;
+    border-radius: 0 100px 100px 0;
+    box-shadow: none;
+    cursor: pointer;
+    display: flex;
+    height: 100%;
+    justify-content: center;
+    left: auto;
+    min-width: 68px;
+    padding: 0;
+    position: absolute;
+    right: 1px;
+    width: auto;
+    transition: opacity 0.3s ease;
+    padding: 20px;
+}
+.blog-search .blog-search__container button:hover{
+    opacity: 0.7;
+};
+.blog-search .blog-search__container button svg{
+    height: 26px;
+    width: 26px;
+    max-width: 26px;
+    max-height: 26px;
+    min-width: 26px;
+    min-height: 26px;
+}
+
+.blog-search .blog-search__container button svg path{
+    fill: #fff;
+}
+
+.blog-search__result-container{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    min-height: 350px;
+    background-color: #fff;
+    border: 1px solid #ebebeb;
+    border-radius: 0 0 10px 10px;
+    padding: 10px;
+    z-index: 1000;
+    padding: 1em 2em;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+}
+
+.blog-search__result-container.visible{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+.blog-search__empty-results{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #222;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4285714286;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+.blog-search__empty-results.hidden{
+    opacity: 0;
+    visibility: hidden;
+}
+predictive-search{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 350px;
+    background-color: #fff;
+    border: 1px solid #ebebeb;
+    border-radius: 0 0 10px 10px;
+    padding: 2em;
+    display:flex;
+    flex-wrap: wrap;
+    gap: 2em;
+    justify-content: center;
+    align-items: stretch;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+predictive-search.hidden{
+    opacity: 0;
+    visibility: hidden;
+}
+
+predictive-search .blog-search__result-item{
+    width: 100%;
+    max-width: 350px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    @media (max-width: 768px) {
+        max-width: 300px;
+    }
+    @media (max-width: 600px) {
+        max-width: 125px;
+    }
+}
+
+predictive-search .blog-search__result-item.visible{
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+.blog-search__result-item a{
+    text-decoration: none;
+}
+
+.blog-search__result-item-image{
+    margin-bottom: 1em;
+}
+
+.blog-search__result-item-image img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+    @media (max-width: 600px) {
+        height: 75px;
+    }
+}
+
+.blog-search__result-item-title{
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4285714286;
+    margin-bottom: 0.5em;
+    @media (max-width: 600px) {
+        font-size: 12px;
+    }
+}
+.blog-search__result-item-date{
+    @media (max-width: 600px) {
+        font-size: 12px;
+    }
+}
+.blog-search__close-button{
+    position: absolute;
+    top: 1em;
+    right: 1em;
+    cursor: pointer;
+    z-index: 1000;
+    transition: transform 0.3s ease;
+}
+.blog-search__close-button:hover{
+    transform: rotate(90deg);
+}

@@ -1,0 +1,323 @@
+.eq-latest-articles{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 30px 0 25px;
+}
+.eq-latest-articles__wrap{
+    max-width: 1189px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+.eq-latest-articles__img-content{
+    max-width: 652px;
+    width: 100%;
+    background-color: #EFDDCD;
+    padding: 33px 25px;
+}
+.eq-latest-articles__img-content a{
+ text-decoration: none;
+}
+.eq-latest-articles__img-content figure{
+    margin: 0;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1.91;
+}
+.eq-latest-articles__img-content figure img{
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.blog-desc {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    /* max-width: 453px;
+    margin: 46px auto 0; */
+    margin: 20px auto 0;
+    padding-left: 15px;
+}
+.blog-desc h3{
+    font-family: var(--font-theme);
+    font-weight: 700;
+    /* font-size: 18px; */
+    font-size: 22px;
+    line-height: 1;
+    /* color: var(--color-dark); */
+    color: var(--color-primary);
+}
+.blog-desc span{
+    font-family: var(--font-theme);
+    font-weight: 500;
+    font-size: 16px;
+    /* line-height: 1; */
+    line-height: 1.5;
+    /* color: var(--color-dark); */
+    color: var(--color-primary);
+    display: block;
+    margin-top: 12px;
+}
+.blog-desc label{
+    font-family: var(--font-theme);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1;
+    /* color: var(--color-dark); */
+     color: var(--color-primary);
+    display: block;
+    margin-top: 20px;
+}
+
+.eq-latest-articles__list-wrap{
+    max-width: calc(100% - 652px);
+    width: 100%;
+    padding-left: 38px;
+}
+.eq-latest-articles__list-title{
+    width: 100%;
+    border-bottom: 1px solid #E2B69D;
+    /* padding: 0 0 14px 28px; */
+    padding: 0 0 14px 0;
+    margin: 0 0 20px;
+}
+.eq-latest-articles__list-title h2{
+    font-family: var(--font-primary);
+    font-weight: 400;
+    /* font-size: 26px; */
+    font-size: 32px;
+    line-height: 1;
+    /* letter-spacing: -0.2px; */
+    letter-spacing: 0.2px;
+    text-align: left;
+    /* color: var(--color-dark); */
+     color: var(--color-primary);
+    text-transform: capitalize;
+}
+.eq-latest-articles__list{
+    width: 100%;
+}
+.eq-latest-articles__list li{
+    width: 100%;
+    margin-bottom: 30px;
+}
+.eq-latest-articles__list li:last-child{
+    margin-bottom: 0;
+}
+.eq-latest-articles__list li .article-box{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.eq-latest-articles__list li .article-box .article-box__img{
+    margin: 0;
+    max-width: 150px;
+    width: 100%;
+    padding-bottom: 16.64%;
+    overflow: hidden;
+    border-radius: 0;
+    /* border-radius: 8px; */
+    position: relative;
+}
+.eq-latest-articles__list li .article-box .article-box__img img{
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.eq-latest-articles__list li .article-box__desc{
+        max-width: calc(100% - 150px);
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        padding-left: 34px;
+}
+.eq-latest-articles__list li .article-box__desc .article-box__title{
+    font-family: var(--font-theme);
+    font-weight: 700;
+    font-size: 18px;
+    /* line-height: 1.7; */
+    line-height: 1.5;
+    letter-spacing: -0.2px;
+    /* color: var(--color-dark); */
+    color: var(--color-primary);
+    text-decoration: none;
+}
+.eq-latest-articles__list li .article-box__desc p{
+    font-family: var(--font-theme);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1;
+    letter-spacing: -0.2px;
+    /* color: var(--color-dark); */
+    color: var(--color-primary);
+    margin: 10px 0 0;
+}
+.eq-latest-articles__list-wrap .all-latest-blogs__btn-wrap{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 38px;
+}
+.eq-latest-articles__list-wrap .all-latest-blogs__btn{
+    font-family: var(--font-theme);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+    vertical-align: middle;
+    background-color: #e2b69d5c;
+    /* color: #000000; */
+    color: #0B1E4C;
+    padding: 3px 21px;
+    text-decoration: none;
+    border-radius: 30px;
+}
+@media only screen and (max-width: 1500px) and (min-width: 992px) {
+    .eq-latest-articles{
+        padding: 2.000vw 0 1.667vw;
+    }
+    .eq-latest-articles__wrap{
+        max-width: 79.267vw;
+    }
+    .eq-latest-articles__img-content{
+        max-width: 43.467vw;
+        padding: 2.200vw 1.667vw;
+    }
+    .blog-desc {
+        margin: 1.333vw auto 0;
+        padding-left: 1.000vw;
+    }
+    .blog-desc h3{
+        /* font-size: 1.2vw; */
+        font-size: 1.467vw;
+    }
+    .blog-desc span{
+        font-size: 1.067vw;
+        margin-top: 0.533vw;
+    }
+    .blog-desc label{
+        font-size: 0.93vw;
+        margin-top: 0.8vw;
+    }
+
+    .eq-latest-articles__list-wrap{
+        max-width: calc(100% - 43.467vw);
+        padding-left: 2.533vw;
+    }
+    .eq-latest-articles__list-title{
+        border-bottom: 0.067vw solid #E2B69D;
+        padding: 0 0 0.933vw 0;
+        /* padding: 0 0 0.933vw 1.867vw; */
+        margin: 0 0 1.333vw;
+    }
+    .eq-latest-articles__list-title h2{
+        /* font-size: 1.733vw; */
+        font-size: 2.133vw;
+        /* letter-spacing: -0.013vw; */
+        letter-spacing: 0.013vw;
+    }
+    .eq-latest-articles__list li{
+        margin-bottom: 2.000vw;
+    }
+    .eq-latest-articles__list li .article-box .article-box__img{
+        max-width: 10.000vw;
+        /* border-radius: 0.533vw; */
+    }
+    .eq-latest-articles__list li .article-box__desc{
+            max-width: calc(100% - 10.000vw);
+            padding-left: 2.267vw;
+    }
+    .eq-latest-articles__list li .article-box__desc .article-box__title{
+        font-size: 1.200vw;
+        letter-spacing: -0.013vw;
+    }
+    .eq-latest-articles__list li .article-box__desc p{
+        font-size: 0.93vw;
+        letter-spacing: -0.013vw;
+        margin: 0.667vw 0 0;
+    }
+    .eq-latest-articles__list-wrap .all-latest-blogs__btn-wrap{
+        margin-top: 2.533vw;
+    }
+    .eq-latest-articles__list-wrap .all-latest-blogs__btn{
+        font-size: 1.067vw;
+        padding: 0.200vw 1.400vw;
+        border-radius: 2.000vw;
+    }
+}
+@media only screen and (max-width: 991px){
+    .eq-latest-articles__wrap{
+        flex-wrap: wrap;
+    }
+    .eq-latest-articles__img-content{
+        max-width: 100%;
+    }
+    .eq-latest-articles__list-wrap {
+        max-width: 100%;
+        padding-left: 0;
+        margin-top: 60px;
+    }
+}
+@media only screen and (max-width: 767px){
+    .eq-latest-articles__img-content {
+        padding: 20px 15px;
+    }
+    .eq-latest-articles__img-content figure {
+        padding-bottom: 87%;
+    }
+    .blog-desc h3 {
+        font-size: 18px;
+    }
+    .blog-desc span {
+        margin-top: 8px;
+    }
+    .blog-desc label {
+        margin-top: 25px;
+    }
+    .eq-latest-articles__list-wrap {
+        margin-top: 40px;
+    }
+    .eq-latest-articles__list-title h2 {
+        font-size: 30px;
+    }
+    .eq-latest-articles__list-title {
+        /* padding: 0 0 14px 15px; */
+        padding: 0 0 14px 0;
+        margin: 0 0 25px;
+    }
+    .eq-latest-articles__list li .article-box .article-box__img {
+        /* max-width: 105px;
+        padding-bottom: 35.64%; */
+        max-width: 130px;
+        padding-bottom: 26.64%;
+    }
+    .eq-latest-articles__list li .article-box__desc {
+        max-width: calc(100% - 105px);
+        padding-left: 20px;
+    }
+    .eq-latest-articles__list li .article-box__desc .article-box__title{
+        line-height: 1.4;
+    }
+    .eq-latest-articles{
+        padding: 40px 0 0;
+    }
+}

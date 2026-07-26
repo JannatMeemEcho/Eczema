@@ -1,0 +1,36 @@
+{% render 'boost-sd-app', type: 'product-filter' %} 
+
+{% schema %}
+{
+   "name":"EQ Collection filter",
+   "settings":[
+      
+   ],
+   "blocks":[
+      {
+         "type":"image-with-text",
+         "name":"Image With Text",
+         "settings":[
+            {
+               "type":"image_picker",
+               "id":"logo",
+               "label":"Logo"
+            },
+            {
+                "type": "textarea",
+                "id": "text",
+                "label": "Text"
+            }
+         ]
+      }
+   ],
+   "presets":[
+      {
+         "name":"EQ Collection filter",
+         "settings":{
+            
+         }
+      }
+   ]
+}
+{% endschema %}

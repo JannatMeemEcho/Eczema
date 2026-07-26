@@ -1,0 +1,340 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "default-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "eq_02_banner_slideshow_djKmV4": {
+      "type": "eq-02-banner-slideshow",
+      "blocks": {
+        "slide_i7TzTU": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Cotton_Comfort_Aug_2025-161-2.jpg",
+            "alt": "Banner slide",
+            "link": "",
+            "link_label": "Open slide link"
+          }
+        }
+      },
+      "block_order": [
+        "slide_i7TzTU"
+      ],
+      "custom_css": [
+        "/* Hide arrows and dots when only one slide */.slider__btn,.slider__dots {display: none !important;}"
+      ],
+      "name": "EQ 02 Banner (Slideshow)",
+      "settings": {
+        "list-style": "bullet-point",
+        "review_line": "",
+        "sec_heading": "Eczema Clothing for Every Age",
+        "subheading": "<p>This page is designed for those navigating eczema and looking for guidance on what wear for support with severe itching, broken skin, poor sleep and flare ups. </p><p>If you’re unsure where to start, we’ve put together simple recommendations to help you choose the right clothing for your needs, whether you’re shopping for yourself or your child.</p><p><em>Find what’s right for you:</em><br/><a href=\"/pages/adults-eczema-clothing-recommendations\" target=\"_blank\" title=\"Adults Eczema Clothing Recommendations\">Adults</a> | <a href=\"/pages/kids-by-age-recommendations-0-18\" target=\"_blank\" title=\"Kids By Age Recommendations - 0-18 months\">Babies (0–18m)</a> | <a href=\"/pages/eczema-clothing-for-toddlers-2-4\" target=\"_blank\" title=\"Kids by Age Recommendations - 2-4 years\">Toddlers (2-4y)</a> | <a href=\"/pages/eczema-clothing-for-toddlers-2-4\" target=\"_blank\" title=\"Kids by Age Recommendations - 2-4 years\">Kids (5-10y)</a> | <a href=\"/pages/kids-recommendations-by-age-5-10\" target=\"_blank\" title=\"Kids by Age Recommendations - 5-10 years\">Teens & Tweens 11+</a></p>",
+        "button_text": "",
+        "button_link": "",
+        "button_bottom_text": "",
+        "reviewer_text": "",
+        "reviewer_name": "",
+        "reviewer_verified_text": "",
+        "autoplay": false,
+        "autoplay_interval": 3
+      }
+    },
+    "rich_text_4WxGCE": {
+      "type": "rich-text",
+      "disabled": true,
+      "name": "Rich text",
+      "settings": {
+        "title": "Eczema Clothing for Adults",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "section_url_style": "button_1",
+        "enlarge_text": false,
+        "full_width": false,
+        "color_bg": "#fafafa",
+        "color_title": "#333333",
+        "color_text": "#333333"
+      }
+    },
+    "image_with_text_jWwkNT": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image": "shopify://shop_images/3336_-_Kids_By_Age_Web_Banners.png",
+        "image_link": "",
+        "image_size": "0",
+        "image_position": "right",
+        "title": "Eczema Clothing for Adults",
+        "text": "<p>Eczema can make nights feel relentless. Our adult range is designed to help reduce damage from scratching while keeping you comfortable, so you can rest easier.</p><ul><li>Helps minimise skin damage from scratching</li><li>Designed for overnight comfort</li><li>Flexible options for day and night<br/></li></ul>",
+        "button_label": "Shop Adult Recommendations",
+        "button_link": "shopify://pages/adults-eczema-clothing-recommendations",
+        "url_style": "button_1",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#333333"
+      }
+    },
+    "rich_text_6LR83a": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "title": "Eczema Clothing for Children by Age",
+        "text": "<p>Every stage of childhood brings different challenges. Explore our recommendations tailored to your child’s age and needs.</p>",
+        "button_label": "",
+        "button_link": "",
+        "section_url_style": "button_1",
+        "enlarge_text": true,
+        "full_width": true,
+        "color_bg": "#ffffff",
+        "color_title": "#333333",
+        "color_text": "#333333"
+      }
+    },
+    "image_with_text_cgrk6C": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image": "shopify://shop_images/2_68622957-7a06-47fe-8dfa-193157cdf678.png",
+        "image_link": "shopify://pages/kids-by-age-recommendations-0-18",
+        "image_size": "0",
+        "image_position": "right",
+        "title": "Relief Essentials for Itchy Babies",
+        "text": "<p>Babies with eczema need gentle, protective clothing that supports their skin from day one. Flare-ups can be uncomfortable and upsetting, often leading to broken sleep and unsettled nights.</p><p>At this early stage, skin is incredibly delicate and easily irritated. Even small details like seams, fabrics, or overheating can make a big difference, which is why choosing the right clothing matters.</p>",
+        "button_label": "Shop  Recommendations for Babies",
+        "button_link": "shopify://pages/kids-by-age-recommendations-0-18",
+        "url_style": "button_1",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#333333"
+      }
+    },
+    "image_with_text_mrnYzY": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image": "shopify://shop_images/3_1979fc28-8085-4a8f-8ce6-f3362c723fdb.jpg",
+        "image_link": "shopify://pages/eczema-clothing-for-toddlers-2-4",
+        "image_size": "0",
+        "image_position": "left",
+        "title": "Help For Itchy Wriggly Toddlers",
+        "text": "<p>Toddlers with eczema need clothing that helps reduce irritation, overheating and scratching, especially at night when flare-ups can feel worse.</p><p>At ages 2–4, children are more mobile and independent, but their skin is still extremely delicate. Seams, synthetic fabrics, exposed elastic and chemical finishes can all trigger itching and discomfort.</p>",
+        "button_label": "Shop Toddler Recommendations",
+        "button_link": "shopify://pages/eczema-clothing-for-toddlers-2-4",
+        "url_style": "button_1",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#333333"
+      }
+    },
+    "image_with_text_hjTWEq": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image": "shopify://shop_images/4_ec2b4cee-3a58-4e00-9c38-9483788d2218.jpg",
+        "image_link": "shopify://pages/kids-recommendations-by-age-5-10",
+        "image_size": "0",
+        "image_position": "right",
+        "title": "Soothing Solutions for Itchy Kids",
+        "text": "<p>Children aged 5–10 with eczema need clothing that helps reduce irritation, manage scratching, and support comfort throughout both day and night. Flare-ups can still be disruptive (especially during sleep) but at this age, children are also more aware of their skin and eager to stay comfortable during daily activities.</p><p>As kids grow more independent, what they wear becomes even more important. Clothing that’s too warm, restrictive, or irritating can lead to increased itching and discomfort, while the right options can help protect skin and support better routines.</p>",
+        "button_label": "Shop Kids Recommendations",
+        "button_link": "shopify://pages/kids-recommendations-by-age-5-10",
+        "url_style": "button_1",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#333333"
+      }
+    },
+    "image_with_text_HJnHPg": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image": "shopify://shop_images/5_169c5b6c-7209-4f5c-90d2-5b67821dce8c.png",
+        "image_link": "shopify://pages/kids-by-age-11-14",
+        "image_size": "0",
+        "image_position": "left",
+        "title": "Comfort for Self Conscious Tweens & Teens",
+        "text": "<p>Young people aged 11–14+ with eczema need clothing that helps manage irritation and scratching, while still feeling comfortable and age-appropriate. Flare-ups can affect not just sleep, but confidence too. Especially during school, social time, and everyday routines.</p><p>At this stage, independence matters more than ever. The right clothing should feel easy to wear, not restrictive, while still offering the protection needed to help reduce damage from scratching and support better rest.</p>",
+        "button_label": "Shop Tween/Teen Recommendations",
+        "button_link": "shopify://pages/kids-by-age-11-14",
+        "url_style": "button_1",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#333333"
+      }
+    },
+    "promotional_images_section_UkU4gk": {
+      "type": "promotional-images-section",
+      "blocks": {
+        "image_NrYYNN": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2_68622957-7a06-47fe-8dfa-193157cdf678.png",
+            "image_link": "shopify://pages/kids-by-age-recommendations-0-18",
+            "layout": "image_before",
+            "color_background": "#ffffff",
+            "color_text": "#333333",
+            "title": "",
+            "offer": "",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_Xhedxa": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/3_1979fc28-8085-4a8f-8ce6-f3362c723fdb.jpg",
+            "image_link": "shopify://pages/kids-by-age-11-14",
+            "layout": "image_after",
+            "color_background": "#ffffff",
+            "color_text": "#333333",
+            "title": "",
+            "offer": "",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "image_NrYYNN",
+        "image_Xhedxa"
+      ],
+      "disabled": true,
+      "name": "Promotional images",
+      "settings": {}
+    },
+    "promotional_images_section_wwGVKy": {
+      "type": "promotional-images-section",
+      "blocks": {
+        "image_KkD3Wp": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/4_ec2b4cee-3a58-4e00-9c38-9483788d2218.jpg",
+            "image_link": "shopify://pages/eczema-clothing-for-toddlers-2-4",
+            "layout": "image_before",
+            "color_background": "#ffffff",
+            "color_text": "#333333",
+            "title": "",
+            "offer": "",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_7GRfBw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/5_169c5b6c-7209-4f5c-90d2-5b67821dce8c.png",
+            "image_link": "shopify://pages/kids-recommendations-by-age-5-10",
+            "layout": "image_after",
+            "color_background": "#ffffff",
+            "color_text": "#333333",
+            "title": "",
+            "offer": "",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "image_KkD3Wp",
+        "image_7GRfBw"
+      ],
+      "disabled": true,
+      "name": "Promotional images",
+      "settings": {}
+    },
+    "1774532528511dcf5b": {
+      "type": "apps",
+      "blocks": {
+        "lipscore_reviews_lipscore_service_reviewtestimonial_h9Qrg8": {
+          "type": "shopify://apps/lipscore-reviews/blocks/lipscore-service-reviewtestimonial/e89bfb0c-cc26-450f-9297-cec873403986",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "lipscore_reviews_lipscore_service_reviewtestimonial_h9Qrg8"
+      ],
+      "settings": {}
+    },
+    "eq_11_faq_6G8Bfn": {
+      "type": "eq-11-faq",
+      "blocks": {
+        "faq_F6dckF": {
+          "type": "faq",
+          "settings": {
+            "question": "What should adults wear for eczema?",
+            "answer": "<p>Soft, breathable clothing with anti-scratch features can help protect skin overnight and during flare-ups.</p>"
+          }
+        },
+        "faq_PBrVKe": {
+          "type": "faq",
+          "settings": {
+            "question": "What is the best clothing for eczema at night?",
+            "answer": "<p>Anti-scratch nightwear with built-in protection, like enclosed mittens or full coverage designs, can help reduce damage from scratching and support better sleep.</p>"
+          }
+        },
+        "faq_mnhGHR": {
+          "type": "faq",
+          "settings": {
+            "question": "Does anti-scratch clothing really work?",
+            "answer": "<p>It helps reduce the impact of scratching, protecting the skin barrier and allowing it to heal more effectively.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_F6dckF",
+        "faq_PBrVKe",
+        "faq_mnhGHR"
+      ],
+      "name": "EQ 11 Faq's",
+      "settings": {
+        "heading": "<b>Frequently</b> Asked Questions",
+        "text": "",
+        "btn_text": "",
+        "btn_url": ""
+      }
+    },
+    "featured_collection_3n7kzh": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "title": "Cotton Comfort Collection",
+        "link_text": "Shop now",
+        "collection": "cotton-comfort",
+        "show_vendor": false,
+        "enable_carousel": true,
+        "grid": 4,
+        "row_count": 1
+      }
+    }
+  },
+  "order": [
+    "main",
+    "eq_02_banner_slideshow_djKmV4",
+    "rich_text_4WxGCE",
+    "image_with_text_jWwkNT",
+    "rich_text_6LR83a",
+    "image_with_text_cgrk6C",
+    "image_with_text_mrnYzY",
+    "image_with_text_hjTWEq",
+    "image_with_text_HJnHPg",
+    "promotional_images_section_UkU4gk",
+    "promotional_images_section_wwGVKy",
+    "1774532528511dcf5b",
+    "eq_11_faq_6G8Bfn",
+    "featured_collection_3n7kzh"
+  ]
+}

@@ -1,0 +1,460 @@
+/* Hero banner css start here */
+.eq-hero-banner{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0;
+    background-color: var(--color-light-200);
+    overflow: hidden;
+    padding: 60px 0;
+}
+.eq-hero-banner__wrap {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.eq-hero-banner__left {
+    max-width: 545px;
+    width: 100%;    
+}
+.eq-hero-banner__left .review{
+    margin-bottom: 13px;
+}
+.eq-hero-banner__left h2{
+    font-family: var(--font-primary);
+    font-size: 58px;
+    font-weight: 700;
+    line-height: 1.10;
+    text-align: left;
+    color: var(--color-primary-100);
+    padding-right: 20px;
+    margin-bottom: 12px;
+    text-transform: capitalize;
+}
+.eq-hero-banner.eq-hero-banner--pdp .eq-hero-banner__left h2{
+    font-family: var(--font-theme);
+    font-weight: 700;
+}
+.eq-hero-banner__left > p{
+    font-family: var(--font-theme);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.5;
+    text-align: left;
+    color: var(--color-primary-100);
+    margin-bottom: 24px;
+}
+.eq-hero-banner__list{
+    width: 100%;
+    margin-bottom: 32px;
+}
+.eq-hero-banner__list li{
+    font-family: var(--font-theme);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: left;
+    color: var(--color-primary-100);
+    padding-left: 34px;
+    background-repeat: no-repeat;
+    background-size: 22px;
+    background-position: left center;
+    margin-bottom: 12px;
+}
+.eq-hero-banner__list li:last-child{
+    margin-bottom: 0;
+}
+.eq-hero-banner__list li strong{
+    font-weight: 700;
+}
+.eq-hero-banner__left .button-primary{
+    max-width: 273px;
+    width: 100%;
+}
+.eq-hero-banner__desc{
+    width: 100%;
+    margin-top: 22px;
+}
+.eq-hero-banner__desc > p{
+    font-family: var(--font-theme);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.25;
+    text-align: left;
+    color: var(--color-primary-100);
+}
+.eq-hero-banner__desc > p strong{
+    font-weight: 700;
+}
+.eq-hero-banner__left .client-review{
+    margin-top: 25px;
+}
+.eq-hero-banner__right {
+    max-width: 701px;
+    width: 100%;
+    margin-left: 30px;
+}
+.eq-hero-banner__right figure{
+    position: relative;
+    z-index: 1;
+    padding-bottom: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.eq-hero-banner__right figure img{
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.eq-hero-banner__right figure img.mobile-image{
+    display: none;
+}
+
+.eq-hero-banner__left-price {
+    display: flex;
+    align-items: center;
+    margin-bottom: 23px;
+}
+.eq-hero-banner__left-price p {
+    font-family: var(--font-theme);
+    color: var(--color-primary-100);
+    font-size: 28px;
+    line-height: 1.5;
+    font-weight: 700;
+}
+.eq-hero-banner__left-price p del {
+    opacity: 0.5;
+    margin-right: 12px;
+}
+.eq-hero-banner__left-price label {
+    font-family: var(--font-theme);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: center;
+    color: var(--color-light);
+    background-color: var(--color-primary);
+    padding: 5.5px 19.5px;
+    display: inline-block;
+    border-radius: 20px;
+    margin-left: 12px;
+}
+.eq-hero-banner__left-price .in-stock {
+    margin-left: 22px;
+    display: flex;
+    align-items: center;
+}
+.eq-hero-banner__left-price .in-stock .circle {
+    width: 10px;
+    height: 10px;
+    border-radius: 100%;
+    background-color: var(--color-primary-100);
+    -webkit-animation: pulse 1.25s infinite cubic-bezier(0.66, 0, 0, 1);
+    -moz-animation: pulse 1.25s infinite cubic-bezier(0.66, 0, 0, 1);
+    -ms-animation: pulse 1.25s infinite cubic-bezier(0.66, 0, 0, 1);
+    animation: pulse 1.25s infinite cubic-bezier(0.66, 0, 0, 1);
+}
+.eq-hero-banner__left-price .in-stock p {
+    font-family: var(--font-theme);
+    color: var(--color-primary-100);
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 600;
+    margin-left: 12px;
+}
+@-webkit-keyframes pulse {
+0% {
+    box-shadow: 0 0 3px 1px #0021474D;
+}
+to {
+    box-shadow: 0 0 0 8px transparent;
+}
+}
+@-moz-keyframes pulse {
+0% {
+    box-shadow: 0 0 3px 1px #0021474D;
+}
+to {
+    box-shadow: 0 0 0 8px transparent;
+}
+}
+@-ms-keyframes pulse {
+0% {
+    box-shadow: 0 0 3px 1px #0021474D;
+}
+to {
+    box-shadow: 0 0 0 8px transparent;
+}
+}
+@keyframes pulse {
+0% {
+    box-shadow: 0 0 3px 1px #0021474D;
+}
+to {
+    box-shadow: 0 0 0 8px transparent;
+}
+}
+.eq-payment-icon {
+    display: flex;
+    align-items: center;
+    margin-top: 18px;
+}
+.eq-payment-icon li {
+    width: 100%;
+    max-width: 34px;
+    margin-right: 8px;
+}
+.eq-payment-icon li:last-child {
+    margin-right: 0;
+}
+
+.eq-hero-banner--pdp .eq-hero-banner__left .button-primary {
+    max-width: 335px;
+}
+.eq-hero-banner--pdp .eq-hero-banner__left h2 {
+    font-size: 44px;
+    line-height: 1;
+}
+.eq-secure-checkout {
+    margin-top: 14px;
+    display: none;
+}
+.eq-secure-checkout p {
+    font-family: var(--font-theme);
+    color: var(--color-primary-100);
+    font-size: 12px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+.eq-secure-checkout p svg {
+    width: 10px;
+    height: 12px;
+    margin-right: 6px;
+}
+@media only screen and (max-width: 1500px) and (min-width: 992px) {
+    .eq-hero-banner {
+        padding: 4.000vw 0;
+    }
+    .eq-hero-banner__left {
+        max-width: 36.333vw;
+    }
+    .eq-hero-banner__left .review{
+        margin-bottom: 0.867vw;
+    }
+    .eq-hero-banner__left h2{
+        font-size: 3.867vw;
+        padding-right: 1.333vw;
+        margin-bottom: 0.800vw;
+    }
+    .eq-hero-banner__left > p{
+        font-size: 1.200vw;
+        margin-bottom: 1.600vw;
+    }
+    .eq-hero-banner__list{
+        margin-bottom: 2.133vw;
+    }
+    .eq-hero-banner__list li{
+        font-size: 1.067vw;
+        padding-left: 2.267vw;
+        background-size: 1.467vw;
+        margin-bottom: 0.800vw;
+    }
+    .eq-hero-banner__left .button-primary{
+        max-width: 18.200vw;
+    }
+    .eq-hero-banner__desc{
+        margin-top: 1.467vw;
+    }
+    .eq-hero-banner__desc > p{
+        font-size: 1.067vw;
+    }
+    .eq-hero-banner__left .client-review{
+        margin-top: 1.667vw;
+    }
+    .eq-hero-banner__right {
+        max-width: 46.733vw;
+        margin-left: 2vw;
+    }
+    .eq-hero-banner__left-price {
+        margin-bottom: 1.533vw;
+    }
+    .eq-hero-banner__left-price p {
+        font-size: 1.867vw;
+    }
+    .eq-hero-banner__left-price p del {
+        margin-right: 0.8vw;
+    }
+    .eq-hero-banner__left-price label {
+        font-size: 1.067vw;
+        padding: 0.367vw 1.3vw;
+        border-radius: 1.333vw;
+        margin-left: 0.8vw;
+    }
+    .eq-hero-banner__left-price .in-stock {
+        margin-left: 1.467vw;
+    }
+    .eq-hero-banner__left-price .in-stock .circle {
+        width: 0.667vw;
+        height: 0.667vw;
+    }
+    .eq-hero-banner__left-price .in-stock p {
+        font-size: 1.2vw;
+        margin-left: 0.8vw;
+    }
+    .eq-payment-icon {
+        margin-top: 1.2vw;
+    }
+    .eq-payment-icon li {
+        max-width: 2.267vw;
+        margin-right: 0.533vw;
+    }
+    .eq-hero-banner--pdp .eq-hero-banner__left .button-primary {
+        max-width: 22.333vw;
+    }
+    .eq-hero-banner--pdp .eq-hero-banner__left h2 {
+        font-size: 2.933vw;
+    }
+}
+@media only screen and (max-width: 991px){
+    .eq-hero-banner__wrap{
+        flex-direction: column;
+    }
+    .eq-hero-banner__left h2{
+        padding-right: 0;
+    }
+    .eq-hero-banner__left .button-primary {
+        max-width: 100%;
+        width: 100%;
+    }
+    .eq-hero-banner__left{
+        padding: 60px 0 0;
+    }
+    .eq-secure-checkout {
+        display: block;
+    }
+    .eq-hero-banner__right{
+        margin-left: 0;
+        margin-top: 30px;
+    }
+}
+@media only screen and (max-width: 767px){
+    .eq-hero-banner__left h2 {
+        font-size: 32px;
+        text-align: center;
+        padding: 0;
+        margin-bottom: 6px;
+    }
+    .eq-hero-banner__left > p {
+        font-size: 14px;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .eq-hero-banner__list {
+        max-width: 259px;
+        margin: 0 auto 13px;
+    }
+    .eq-hero-banner__list li {
+        font-size: 12px;
+        padding-left: 21px;
+        background-size: 13px;
+        margin-bottom: 10px;
+    }
+    .eq-hero-banner__desc > p {
+        font-size: 12px;
+        text-align: center;
+    }
+    .eq-hero-banner__left{
+        padding: 0 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .eq-hero-banner{
+        padding: 47px 0;
+    }
+    .eq-hero-banner__left .review {
+        margin-bottom: 8px;
+    }
+    .eq-hero-banner__desc {
+        margin-top: 15px;
+    }
+    .eq-hero-banner__left .client-review {
+        margin-top: 16px;
+    }
+    .eq-hero-banner__left .button-primary {
+        max-width: 304px;
+        margin: 0 auto;
+        height: 40px;
+    }
+    .eq-hero-banner__right figure img.desc-image{
+        display: none;
+    }
+    .eq-hero-banner__right figure img.mobile-image{
+        display: block;
+    }
+    .eq-hero-banner__left-price {
+        justify-content: center;
+        margin-bottom: 13px;
+    }
+    .eq-hero-banner__left-price p {
+        font-size: 17px;
+    }
+    .eq-hero-banner__left-price p del {
+        margin-right: 7px;
+    }
+    .eq-hero-banner__left-price label {
+        font-size: 9px;
+        padding: 4px 13.5px;
+        margin-left: 7px;
+    }
+    .eq-hero-banner__left-price .in-stock {
+        margin-left: 19px;
+    }
+    .eq-hero-banner__left-price .in-stock .circle {
+        width: 6px;
+        height: 6px;
+    }
+    .eq-hero-banner__left-price .in-stock p {
+        font-size: 11px;
+        margin-left: 7px;
+    }
+    .eq-payment-icon {
+        margin: 14px 0 10px;
+    }
+    .eq-payment-icon li {
+        max-width: 29px;
+        margin-right: 7px;
+    }
+    .eq-hero-banner--pdp .eq-hero-banner__left h2 {
+        font-size: 32px;
+    }
+}
+@media only screen and (max-width: 575px){
+    .eq-hero-banner__left .review p{
+        font-size: 10px;
+    }
+}
+/* Hero banner css end here */
+
+.eq-hero-banner__list.eq-list_bullet li{
+    position: relative;
+    background-image: none;
+    padding-left: 22px;
+}
+.eq-hero-banner__list.eq-list_bullet li::after{
+    content: "";
+    width: 6px;
+    height: 6px;
+    background-color: var(--color-primary-100);
+    border-radius: 50px;
+    position: absolute;
+    top: 9px;
+    left: 0;
+}

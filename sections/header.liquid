@@ -1,0 +1,1190 @@
+{%- capture image_size -%}{{ section.settings.logo_width | times: 2 }}x{%- endcapture -%}
+{% style %}
+    .store-logo {
+      max-width: {{ section.settings.logo_width }}px;
+    }
+  {% if section.settings.desktop_layout == 'center' %}
+    .utils__item--search-icon,
+    .settings-open-bar--small,
+    .utils__right {
+      width: calc(50% - ({{ section.settings.logo_width }}px / 2));
+    }
+  {% endif %}
+{% endstyle %}
+
+{%- capture logo_html -%}
+  <!-- LOGO / STORE NAME -->
+  {%- if template.name == 'index' -%}
+    <h1 class="fl-desktop-logo h1 store-logo {% if section.settings.desktop_layout == 'center' %} hide-for-search{% endif %} {% if section.settings.logo_position_mobile == 'inline' %} hide-for-search-mobile{% endif %} store-logo--{% if section.settings.logo != blank %}image {% else %}text {% endif %} store-logo-desktop--{{ section.settings.desktop_layout }} store-logo-mobile--{{ section.settings.logo_position_mobile }}" itemscope itemtype="http://schema.org/Organization">
+  {%- else -%}
+    <div class="h1 fl-desktop-logo store-logo {% if section.settings.desktop_layout == 'center' %} hide-for-search{% endif %} {% if section.settings.logo_position_mobile == 'inline' %} hide-for-search-mobile{% endif %}   store-logo--{% if section.settings.logo != blank %}image{% else %}text{% endif %} store-logo-desktop--{{ section.settings.desktop_layout }} store-logo-mobile--{{ section.settings.logo_position_mobile }}" itemscope itemtype="http://schema.org/Organization">
+  {%- endif -%}
+
+  <!-- DESKTOP LOGO -->
+  <a href="{{ routes.root_url }}" itemprop="url" class=" site-logo{% if section.settings.logo != blank %} site-header__logo-image{% endif %}">
+    <meta itemprop="name" content="{{ shop.name }}">
+    {%- if section.settings.logo != blank -%}
+      <img src="{{ section.settings.logo | img_url: image_size }}"
+          alt="{{ section.settings.logo.alt | default: shop.name }}"
+          itemprop="logo">
+    {%- else -%}
+      {{ shop.name }}
+    {%- endif -%}
+  </a>
+
+  {%- if template.name == 'index' -%}
+    </h1>
+  {%- else -%}
+    </div>
+  {%- endif -%}
+{%- endcapture -%}
+
+{%- capture desktop_search_icon_html -%}
+  {% unless section.settings.show_search_bar_desktop %}
+  <!-- DESKTOP SEARCH ICON-->
+    <div class="utils__item utils__item--search-icon utils__item--search-{{ section.settings.desktop_layout }} hide-for-search desktop-only">
+      <a href="{{ routes.search_url }}" class="plain-link js-search-form-open" aria-label="{{ 'general.accessibility_labels.search' | t | escape }}">
+        <span class="feather-icon icon--header">
+          {% comment %}{% render 'feather-search' %} {% endcomment %}
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+        <path d="M28.7075 27.2925L22.4488 21.035C24.2628 18.8572 25.1674 16.0638 24.9743 13.236C24.7813 10.4081 23.5054 7.76361 21.4122 5.85251C19.319 3.9414 16.5696 2.91086 13.7359 2.97526C10.9023 3.03966 8.20249 4.19404 6.19827 6.19827C4.19404 8.20249 3.03966 10.9023 2.97526 13.7359C2.91086 16.5696 3.9414 19.319 5.85251 21.4122C7.76361 23.5054 10.4081 24.7813 13.236 24.9743C16.0638 25.1674 18.8572 24.2628 21.035 22.4488L27.2925 28.7075C27.3855 28.8005 27.4958 28.8742 27.6171 28.9244C27.7385 28.9747 27.8686 29.0006 28 29.0006C28.1314 29.0006 28.2615 28.9747 28.3829 28.9244C28.5043 28.8742 28.6146 28.8005 28.7075 28.7075C28.8005 28.6146 28.8742 28.5043 28.9244 28.3829C28.9747 28.2615 29.0006 28.1314 29.0006 28C29.0006 27.8686 28.9747 27.7385 28.9244 27.6171C28.8742 27.4958 28.8005 27.3855 28.7075 27.2925ZM5.00004 14C5.00004 12.22 5.52788 10.48 6.51681 8.99991C7.50575 7.51987 8.91136 6.36631 10.5559 5.68513C12.2004 5.00394 14.01 4.82571 15.7559 5.17297C17.5017 5.52024 19.1053 6.37741 20.364 7.63608C21.6227 8.89475 22.4798 10.4984 22.8271 12.2442C23.1744 13.9901 22.9961 15.7997 22.315 17.4442C21.6338 19.0887 20.4802 20.4943 19.0002 21.4833C17.5201 22.4722 15.7801 23 14 23C11.6139 22.9974 9.32626 22.0483 7.639 20.3611C5.95175 18.6738 5.00269 16.3862 5.00004 14Z" fill="#2E2E2E"/>
+      </svg>
+
+        </span>
+        <span class="icon-fallback-text">{{ 'general.search.submit' | t }}</span>
+      </a>
+    </div>
+  {% endunless %}
+{%- endcapture -%}
+
+{%- capture mobile_search_icon_html -%}
+  {% unless section.settings.show_search_bar_mobile %}
+  <!-- MOBILE SEARCH ICON-->
+    <a href="{{ routes.search_url }}" class="plain-link utils__item utils__item--search-icon utils__item--search-{{ section.settings.logo_position_mobile }} hide-for-search mobile-only js-search-form-open" aria-label="{{ 'general.accessibility_labels.search' | t | escape }}">
+      <span class="feather-icon icon--header">
+        {% comment %}{% render 'feather-search' %} {% endcomment %}
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+        <path d="M28.7075 27.2925L22.4488 21.035C24.2628 18.8572 25.1674 16.0638 24.9743 13.236C24.7813 10.4081 23.5054 7.76361 21.4122 5.85251C19.319 3.9414 16.5696 2.91086 13.7359 2.97526C10.9023 3.03966 8.20249 4.19404 6.19827 6.19827C4.19404 8.20249 3.03966 10.9023 2.97526 13.7359C2.91086 16.5696 3.9414 19.319 5.85251 21.4122C7.76361 23.5054 10.4081 24.7813 13.236 24.9743C16.0638 25.1674 18.8572 24.2628 21.035 22.4488L27.2925 28.7075C27.3855 28.8005 27.4958 28.8742 27.6171 28.9244C27.7385 28.9747 27.8686 29.0006 28 29.0006C28.1314 29.0006 28.2615 28.9747 28.3829 28.9244C28.5043 28.8742 28.6146 28.8005 28.7075 28.7075C28.8005 28.6146 28.8742 28.5043 28.9244 28.3829C28.9747 28.2615 29.0006 28.1314 29.0006 28C29.0006 27.8686 28.9747 27.7385 28.9244 27.6171C28.8742 27.4958 28.8005 27.3855 28.7075 27.2925ZM5.00004 14C5.00004 12.22 5.52788 10.48 6.51681 8.99991C7.50575 7.51987 8.91136 6.36631 10.5559 5.68513C12.2004 5.00394 14.01 4.82571 15.7559 5.17297C17.5017 5.52024 19.1053 6.37741 20.364 7.63608C21.6227 8.89475 22.4798 10.4984 22.8271 12.2442C23.1744 13.9901 22.9961 15.7997 22.315 17.4442C21.6338 19.0887 20.4802 20.4943 19.0002 21.4833C17.5201 22.4722 15.7801 23 14 23C11.6139 22.9974 9.32626 22.0483 7.639 20.3611C5.95175 18.6738 5.00269 16.3862 5.00004 14Z" fill="#2E2E2E"/>
+      </svg>
+      </span>
+      <span class="icon-fallback-text">{{ 'general.search.submit' | t }}</span>
+    </a>
+  {% endunless %}
+{%- endcapture -%}
+
+{%- capture desktop_search_html -%}
+<!-- DESKTOP SEARCH -->
+  {% assign search_id = 'open-search-closed '%}
+  {% if section.settings.show_search_bar_desktop %}
+    {% capture search_bar_class %}settings-open-bar desktop-only {% if section.settings.desktop_layout == 'center' %} settings-open-bar--small{% endif%}{% endcapture %}
+    {% assign search_id = 'open-search-bar '%}
+  {% else %}
+    {% capture search_bar_class %}{% if section.settings.desktop_layout == 'left' %}settings-close-bar--left{% endif%} desktop-only{% endcapture %}
+  {% endif %}
+
+  {% render 'search-bar', settings_class: search_bar_class, search_id: search_id %}
+{%- endcapture -%}
+
+{%- capture mobile_search_html -%}
+  <!-- MOBILE SEARCH -->
+  {% assign search_id = 'open-search-mobile-closed '%}
+  {% if section.settings.show_search_bar_mobile %}
+    {% capture search_bar_class %} settings-open-mobile-bar{% endcapture %}
+    {% assign search_id = 'open-search-mobile-bar '%}
+  {% else %}
+    {% capture search_bar_class %} settings-close-mobile-bar{% endcapture %}
+  {% endif %}
+
+  {% render 'search-bar-mobile', settings_class: search_bar_class, search_id: search_id %}
+
+{%- endcapture -%}
+
+
+
+{%- capture account_html -%}
+  <div class="utils__item customer-account hide-for-search">
+    <a href="{{ routes.account_url }}" class="customer-account__parent-link feather-icon icon--header" aria-haspopup="true" aria-expanded="false" aria-label="{{ 'general.accessibility_labels.account' | t | escape }}">
+  {% comment %}{% render 'icon-account' %}{% endcomment %}
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <path d="M28.865 26.5C26.9612 23.2087 24.0275 20.8487 20.6037 19.73C22.2973 18.7218 23.613 17.1856 24.349 15.3572C25.0849 13.5289 25.2004 11.5095 24.6775 9.60918C24.1547 7.70887 23.0226 6.03272 21.4549 4.83814C19.8873 3.64355 17.9709 2.99658 16 2.99658C14.0291 2.99658 12.1126 3.64355 10.545 4.83814C8.97737 6.03272 7.84522 7.70887 7.3224 9.60918C6.79958 11.5095 6.91501 13.5289 7.65096 15.3572C8.38691 17.1856 9.70268 18.7218 11.3962 19.73C7.97247 20.8475 5.03872 23.2075 3.13497 26.5C3.06516 26.6138 3.01885 26.7405 2.99878 26.8725C2.97872 27.0045 2.98529 27.1392 3.01813 27.2687C3.05096 27.3981 3.10939 27.5197 3.18996 27.6262C3.27053 27.7326 3.37162 27.8219 3.48725 27.8887C3.60289 27.9555 3.73073 27.9985 3.86323 28.015C3.99574 28.0316 4.13022 28.0215 4.25875 27.9853C4.38728 27.949 4.50725 27.8874 4.61158 27.8041C4.71592 27.7207 4.8025 27.6173 4.86622 27.5C7.22122 23.43 11.3837 21 16 21C20.6162 21 24.7787 23.43 27.1337 27.5C27.1974 27.6173 27.284 27.7207 27.3884 27.8041C27.4927 27.8874 27.6127 27.949 27.7412 27.9853C27.8697 28.0215 28.0042 28.0316 28.1367 28.015C28.2692 27.9985 28.3971 27.9555 28.5127 27.8887C28.6283 27.8219 28.7294 27.7326 28.81 27.6262C28.8906 27.5197 28.949 27.3981 28.9818 27.2687C29.0147 27.1392 29.0212 27.0045 29.0012 26.8725C28.9811 26.7405 28.9348 26.6138 28.865 26.5ZM8.99997 12C8.99997 10.6155 9.41051 9.26214 10.1797 8.11099C10.9489 6.95985 12.0421 6.06264 13.3212 5.53283C14.6003 5.00301 16.0077 4.86439 17.3656 5.13449C18.7235 5.40458 19.9708 6.07127 20.9497 7.05023C21.9287 8.0292 22.5954 9.27648 22.8655 10.6344C23.1356 11.9922 22.9969 13.3997 22.4671 14.6788C21.9373 15.9578 21.0401 17.0511 19.889 17.8203C18.7378 18.5894 17.3844 19 16 19C14.1441 18.998 12.3647 18.2599 11.0524 16.9475C9.74009 15.6352 9.00196 13.8559 8.99997 12Z" fill="#2E2E2E"/>
+          </svg>
+  </a>
+    <ul class="customer-account__menu">
+      {% if customer %}
+        <li class="customer-account__link">
+          {% if customer.first_name != blank %}
+            {% capture first_name %}<a href="{{ routes.account_url }}">{{ customer.first_name }}</a>{% endcapture %}
+            {{ 'layout.customer.logged_in_as_html' | t: first_name: first_name }}
+          {% endif %}
+        </li>
+        <li class="customer-account__link">
+          <a href="{{ routes.account_url }}">{{ 'layout.customer.account' | t }}</a>
+        </li>
+        <li class="customer-account__link customer-logout">
+          <a href="{{ routes.account_logout_url }}">
+            {{ 'layout.customer.log_out' | t }}
+          </a>
+        </li>
+      {% else %}
+        <li class="customer-account__link customer-login">
+          <a href="{{ routes.account_login_url }}">
+            {{ 'layout.customer.log_in' | t }}
+          </a>
+        </li>
+        <li class="customer-account__link customer-register">
+          <a href="{{ routes.account_register_url }}">
+          {{ 'layout.customer.create_account' | t }}
+          </a>
+        </li>
+      {% endif %}
+    </ul>
+  </div>
+{%- endcapture -%}
+
+{%- if template == 'gift_card' -%}
+
+  <div class="site-header site-header--logo-only">
+    <header class="header-content container">
+      <div class="page-header page-width">
+        {{ logo_html }}
+      </div>
+    </header>
+  </div>
+
+{%- else -%}
+
+  <div class="site-header {% if section.settings.dock_nav %}docking-header{% endif %}" data-section-id="{{ section.id }}" data-section-type="header" role="banner">
+    {% comment %} // comment code by Abdullah
+     <!-- Announcement bar   -->
+    {%- if section.settings.show_announcement_bar -%}
+      {%- if section.settings.home_only_announcement_bar == false or template == 'index' -%}
+        <section class="announcement-bar show-mobile">
+          {%- if section.settings.announcement_bar_url != blank -%}
+          <a href="{{ section.settings.announcement_bar_url }}" class="announcement-bar__content container">{{ section.settings.announcement_bar_text }}</a>
+          {%- else -%}
+          <div class="announcement-bar__content container">{{ section.settings.announcement_bar_text }}</div>
+          {%- endif -%}
+        </section>
+      {%- endif -%}
+    {%- endif -%}
+    {% endcomment %}
+  
+      {% render 'top-bar-nav',top-menu:top-menu %}
+    <header class="header-content container">
+      <div class="page-header page-width">
+
+        {%- if section.settings.desktop_layout == 'left' or section.settings.logo_position_mobile == 'own_row' -%}
+          {{ logo_html }}
+        {%- endif -%}
+ {% if section.settings.dock_nav %}
+    <div class="docked-navigation-container docked-navigation-container--{{ section.settings.desktop_layout }}">
+    <div class="docked-navigation-container__inner">
+    {% endif %}
+
+    <section class="header-navigation container center-dk" >
+      <nav class="navigation__container page-width">
+
+        <!-- DOCKED NAV SEARCH CENTER LAYOUT-->
+        {%- if section.settings.dock_nav and section.settings.desktop_layout == 'center' -%}
+          <div class="docking-header__utils docking-header__center-layout-search">
+            <a href="{{ routes.search_url }}" class="plain-link utils__item hide-for-search js-search-form-open" aria-label="{{ 'general.accessibility_labels.search' | t | escape }}">
+              <span class="feather-icon icon--header">
+                {% comment %}{% render 'feather-search' %} {% endcomment %}
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+        <path d="M28.7075 27.2925L22.4488 21.035C24.2628 18.8572 25.1674 16.0638 24.9743 13.236C24.7813 10.4081 23.5054 7.76361 21.4122 5.85251C19.319 3.9414 16.5696 2.91086 13.7359 2.97526C10.9023 3.03966 8.20249 4.19404 6.19827 6.19827C4.19404 8.20249 3.03966 10.9023 2.97526 13.7359C2.91086 16.5696 3.9414 19.319 5.85251 21.4122C7.76361 23.5054 10.4081 24.7813 13.236 24.9743C16.0638 25.1674 18.8572 24.2628 21.035 22.4488L27.2925 28.7075C27.3855 28.8005 27.4958 28.8742 27.6171 28.9244C27.7385 28.9747 27.8686 29.0006 28 29.0006C28.1314 29.0006 28.2615 28.9747 28.3829 28.9244C28.5043 28.8742 28.6146 28.8005 28.7075 28.7075C28.8005 28.6146 28.8742 28.5043 28.9244 28.3829C28.9747 28.2615 29.0006 28.1314 29.0006 28C29.0006 27.8686 28.9747 27.7385 28.9244 27.6171C28.8742 27.4958 28.8005 27.3855 28.7075 27.2925ZM5.00004 14C5.00004 12.22 5.52788 10.48 6.51681 8.99991C7.50575 7.51987 8.91136 6.36631 10.5559 5.68513C12.2004 5.00394 14.01 4.82571 15.7559 5.17297C17.5017 5.52024 19.1053 6.37741 20.364 7.63608C21.6227 8.89475 22.4798 10.4984 22.8271 12.2442C23.1744 13.9901 22.9961 15.7997 22.315 17.4442C21.6338 19.0887 20.4802 20.4943 19.0002 21.4833C17.5201 22.4722 15.7801 23 14 23C11.6139 22.9974 9.32626 22.0483 7.639 20.3611C5.95175 18.6738 5.00269 16.3862 5.00004 14Z" fill="#2E2E2E"/>
+      </svg>
+              </span>
+              <span class="icon-fallback-text">{{ 'general.search.submit' | t }}</span>
+            </a>
+          </div>
+        {%- endif -%}
+
+        <!-- MOBILE MENU UTILS -->
+        <div class="mobile-menu-utils">
+          {%- if section.settings.show_currency_selector or section.settings.show_locale_selector -%}
+            <!-- MOBILE MENU LOCALIZATION -->
+            <div class="utils__item utils__item--currency header-localization header-localization--mobile hide-for-search">
+              {% render 'localization', input_prefix: 'mobile-header' %}
+            </div>
+          {%- endif -%}
+          <!-- MOBILE MENU CLOSE -->
+          <button class="btn btn--plain close-mobile-menu js-close-mobile-menu" aria-label="{{ 'general.accessibility_labels.close' | t }}">
+            <span class="feather-icon icon--header">
+              {% render 'feather-x' %}
+            </span>
+          </button>
+        </div>
+
+        <!-- MOBILE MENU SEARCH BAR -->
+        <div class="mobile-menu-search-bar">
+          {% render 'search-bar-mobile', settings_class: 'mobile-menu-search', search_id: 'mobile-menu-search' %}
+        </div>
+
+        <!-- MOBILE MENU -->
+        <ul class="nav mobile-site-nav">
+          {% for link in linklists[section.settings.main_linklist].links %}
+            <li class="mobile-site-nav__item">
+              <a href="{{ link.url }}" class="mobile-site-nav__link">
+                {{ link.title }}
+              </a>
+              {% if link.links != blank %}
+                <button class="btn--plain feather-icon mobile-site-nav__icon" aria-label="{{ 'general.accessibility_labels.open_dropdown' | t }}">{% render 'svg-chevron-down' %}</button>
+              {% endif %}
+              {% if link.links != blank %}
+                <ul class="mobile-site-nav__menu">
+                  {% for childlink in link.links %}
+                    <li class="mobile-site-nav__item">
+                      <a href="{{ childlink.url }}" class="mobile-site-nav__link">
+                        {{ childlink.title }}
+                      </a>
+                      {% if childlink.links != blank %}
+                        <button class="btn--plain feather-icon mobile-site-nav__icon" aria-haspopup="true" aria-expanded="false" aria-label="{{ 'general.accessibility_labels.open_dropdown' | t }}">{% render 'svg-chevron-down' %}</button>
+                      {% endif %}
+                      {% if childlink.links != blank %}
+                        <ul class="mobile-site-nav__menu">
+                          {% for childestlink in childlink.links %}
+                            <li class="mobile-site-nav__item">
+                              <a href="{{ childestlink.url }}" class="mobile-site-nav__link">
+                                {{ childestlink.title }}
+                              </a>
+                            </li>
+                          {% endfor %}
+                        </ul>
+                      {% endif %}
+                    </li>
+                  {% endfor %}
+                </ul>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+
+        <div class="header-social-icons">
+          {% render 'social-icons', icon_setting: settings.social_custom_icon, icon_size: '48x' %}
+        </div>
+
+        <!-- MAIN MENU -->
+        <ul class="nav site-nav {% if section.settings.desktop_layout == 'center' %} site-nav--center{% endif %}">
+          {% for link in linklists[section.settings.main_linklist].links %}
+            {% if link.links != blank %}
+              {% assign dropdown_type = 'mega' %}
+
+                {% for childlink in link.links %}
+                  {% if childlink.links == blank %}
+                    {% assign dropdown_type = 'small' %}
+                  {% endif %}
+                {% endfor %}
+
+              <li class="site-nav__item site-nav__item--has-dropdown
+                        {% if link.active %}site-nav__item--active{% endif %}
+                        site-nav__item--{{ dropdown_type }}dropdown">
+                <a href="{{ link.url }}" class="site-nav__link" aria-haspopup="true" aria-expanded="false">
+                  {{ link.title }}
+                  <span class="feather-icon site-nav__icon">{% render 'svg-chevron-down' %}</span>
+                </a>
+
+                {%- assign has_promo = false -%}
+                {%- for block in section.blocks -%}
+                  {%- capture setting_link_title_dcase -%}{{ block.settings.dropdown_link_title | downcase }}{%- endcapture -%}
+                  {%- capture link_title_dcase -%}{{ link.title | downcase }}{%- endcapture -%}
+                  {%- if setting_link_title_dcase == link_title_dcase -%}
+                    {%- assign has_promo = true -%}
+                    {%- assign promo_block = block -%}
+                  {%- endif -%}
+                {%- endfor -%}
+
+                {% if dropdown_type == 'small' %}
+                  <div class="site-nav__dropdown {% if has_promo %}site-nav__dropdown--with-promo{% endif %} js-mobile-menu-dropdown small-dropdown">
+                    {% if has_promo %}
+                    <div class="grid site-nav__promo-container">
+                      <div class="grid__item one-half">
+                    {% endif %}
+
+                    <ul class="small-dropdown__container">
+                      {% for childlink in link.links %}
+                        <li class="small-dropdown__item {% if childlink.active %}site-nav--active{% endif %}">
+                          {% if childlink.links != blank %}
+                            <a href="{{ childlink.url }}" class="site-nav__link site-nav__dropdown-heading">{{ childlink.title }}</a>
+                            <div class="site-nav__submenu">
+                              <ul class="site-nav__submenu-container">
+                                {% for sublink in childlink.links %}
+                                  {% assign count_links = count_links | plus: 1 %}
+                                  <li class="small-dropdown__subitem">
+                                    <a href="{{ sublink.url }}" class="site-nav__link site-nav__dropdown-link">{{ sublink.title }}</a>
+                                  </li>
+                                {% endfor %}
+                              </ul>
+                            </div>
+                          {% else %}
+                            <a href="{{ childlink.url }}" class="site-nav__link site-nav__dropdown-link">{{ childlink.title }}</a>
+                          {% endif %}
+                        </li>
+                      {% endfor %}
+                    </ul>
+
+                      {% if has_promo %}
+                          <div>
+                          <div class="grid__item one-half text-center site-nav__promo">
+                            {%- if promo_block.settings.link_url != blank -%}
+                              <a href="{{ promo_block.settings.link_url }}">
+                            {%- endif -%}
+                            {%- if promo_block.settings.image != blank -%}
+                              {%- render 'responsive-image', image: promo_block.settings.image -%}
+                            {%- else -%}
+                              {{- 'image' | placeholder_svg_tag: 'placeholder-svg' -}}
+                            {%- endif -%}
+                            {%- if promo_block.settings.link_url != blank -%}
+                              </a>
+                            {%- endif -%}
+                            <div class="site-nav__dropdown-heading">{{ promo_block.settings.text }}</div>
+                            {%- if promo_block.settings.link_text != blank -%}
+                              <a href="{{ promo_block.settings.link_url }}">{{ promo_block.settings.link_text }}</a>
+                            {%- endif -%}
+                          </div>
+                        </div>
+                      {% endif %}
+                  </div>
+                {% else %}
+                  <div class="site-nav__dropdown js-mobile-menu-dropdown mega-dropdown container">
+                    <div class="page-width">
+                      {% if has_promo %}
+                      <div class="grid site-nav__promo-container">
+                        <div class="grid__item three-quarters">
+                      {% endif %}
+
+                      <ul class="mega-dropdown__container grid grid--uniform">
+                        {% for childlink in link.links %}
+                          <li class="mega-dropdown__item grid__item {% if has_promo %}one-third{% else %}one-quarter{% endif %} {% if childlink.active %}site-nav--active{% endif %}">
+                            <a href="{{ childlink.url }}" class="site-nav__link site-nav__dropdown-heading">{{ childlink.title }}</a>
+                            <div class="site-nav__submenu">
+                              <ul class="site-nav__submenu-container">
+                                {% for sublink in childlink.links %}
+                                  {% assign count_links = count_links | plus: 1 %}
+                                  <li class="mega-dropdown__subitem">
+                                    <a href="{{ sublink.url }}" class="site-nav__link site-nav__dropdown-link">{{ sublink.title }}</a>
+                                  </li>
+                                {% endfor %}
+                              </ul>
+                            </div>
+                          </li>
+                        {% endfor %}
+                      </ul>
+
+                      {% if has_promo %}
+                          </div>
+                          <div class="grid__item one-quarter text-center site-nav__promo">
+                            {%- if promo_block.settings.link_url != blank -%}
+                              <a href="{{ promo_block.settings.link_url }}">
+                            {%- endif -%}
+                            {%- if promo_block.settings.image != blank -%}
+                              {%- render 'responsive-image', image: promo_block.settings.image -%}
+                            {%- else -%}
+                              {{- 'image' | placeholder_svg_tag: 'placeholder-svg' -}}
+                            {%- endif -%}
+                            {%- if promo_block.settings.link_url != blank -%}
+                              </a>
+                            {%- endif -%}
+                            <div class="site-nav__dropdown-heading">{{ promo_block.settings.text }}</div>
+                            {%- if promo_block.settings.link_text != blank -%}
+                              <a href="{{ promo_block.settings.link_url }}">{{ promo_block.settings.link_text }}</a>
+                            {%- endif -%}
+                          </div>
+                        </div>
+                      {% endif %}
+
+                    </div>
+                  </div>
+                {% endif %}
+              </li>
+            {% else %}
+              <li class="site-nav__item {% if link.active %}site-nav--active{% endif %}">
+                <a href="{{ link.url }}" class="site-nav__link">{{ link.title }}</a>
+              </li>
+            {% endif %}
+          {% endfor %}
+
+          <li class="site-nav__item site-nav__more-links more-links site-nav__invisible site-nav__item--has-dropdown">
+            <a href="#" class="site-nav__link" aria-haspopup="true" aria-expanded="false">
+              {{ 'layout.navigation.more_links' | t }}
+              <span class="feather-icon site-nav__icon">{% render 'svg-chevron-down' %}</span>
+            </a>
+            <div class="site-nav__dropdown small-dropdown more-links-dropdown">
+              <div class="page-width relative">
+                <ul class="small-dropdown__container"></ul>
+                <div class="more-links__dropdown-container"></div>
+              </div>
+            </div>
+          </li>
+        </ul>
+
+        {% if section.settings.dock_nav %}
+          <div class="docking-header__utils utils">
+            <!-- DOCKED NAV SEARCH LEFT LAYOUT -->
+            <div class="docking-header__left-layout-search">
+              <a href="{{ routes.search_url }}" class="plain-link utils__item hide-for-search js-search-form-open" aria-label="{{ 'general.accessibility_labels.search' | t | escape }}">
+                <span class="feather-icon icon--header">
+                  {% comment %}{% render 'feather-search' %} {% endcomment %}
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+        <path d="M28.7075 27.2925L22.4488 21.035C24.2628 18.8572 25.1674 16.0638 24.9743 13.236C24.7813 10.4081 23.5054 7.76361 21.4122 5.85251C19.319 3.9414 16.5696 2.91086 13.7359 2.97526C10.9023 3.03966 8.20249 4.19404 6.19827 6.19827C4.19404 8.20249 3.03966 10.9023 2.97526 13.7359C2.91086 16.5696 3.9414 19.319 5.85251 21.4122C7.76361 23.5054 10.4081 24.7813 13.236 24.9743C16.0638 25.1674 18.8572 24.2628 21.035 22.4488L27.2925 28.7075C27.3855 28.8005 27.4958 28.8742 27.6171 28.9244C27.7385 28.9747 27.8686 29.0006 28 29.0006C28.1314 29.0006 28.2615 28.9747 28.3829 28.9244C28.5043 28.8742 28.6146 28.8005 28.7075 28.7075C28.8005 28.6146 28.8742 28.5043 28.9244 28.3829C28.9747 28.2615 29.0006 28.1314 29.0006 28C29.0006 27.8686 28.9747 27.7385 28.9244 27.6171C28.8742 27.4958 28.8005 27.3855 28.7075 27.2925ZM5.00004 14C5.00004 12.22 5.52788 10.48 6.51681 8.99991C7.50575 7.51987 8.91136 6.36631 10.5559 5.68513C12.2004 5.00394 14.01 4.82571 15.7559 5.17297C17.5017 5.52024 19.1053 6.37741 20.364 7.63608C21.6227 8.89475 22.4798 10.4984 22.8271 12.2442C23.1744 13.9901 22.9961 15.7997 22.315 17.4442C21.6338 19.0887 20.4802 20.4943 19.0002 21.4833C17.5201 22.4722 15.7801 23 14 23C11.6139 22.9974 9.32626 22.0483 7.639 20.3611C5.95175 18.6738 5.00269 16.3862 5.00004 14Z" fill="#2E2E2E"/>
+      </svg>
+                </span>
+                <span class="icon-fallback-text">{{ 'general.search.submit' | t }}</span>
+              </a>
+            </div>
+
+            {% capture search_bar_class %}settings-closed-bar{% endcapture %}
+
+            {% render 'search-bar', settings_class: search_bar_class, force_hidden: true, search_id: 'closed-docked-search' %}
+
+            <!-- DOCKED ACCOUNT -->
+            {% if shop.customer_accounts_enabled %}
+              {{ account_html }}
+            {% endif %}
+
+            <!-- DOCKED NAV CART -->
+            {{ cart_html }}
+          </div>
+        {% endif %}
+      </nav>
+    </section>
+    <!-- MOBILE OPEN SEARCH -->
+    {% if section.settings.show_search_bar_mobile %}
+      {% capture search_bar_class %}search-bar--open search-bar--open-mobile{% endcapture %}
+
+      {% render 'search-bar-mobile', settings_class: search_bar_class, search_id: 'open-search-bar' %}
+    {% endif %}
+
+    {% assign message_count = 0 %}
+    {% if section.settings.message_1_text != blank %}{% assign message_count = message_count | plus: 1 %}{% endif %}
+    {% if section.settings.message_2_text != blank %}{% assign message_count = message_count | plus: 1 %}{% endif %}
+    {% if section.settings.message_3_text != blank %}{% assign message_count = message_count | plus: 1 %}{% endif %}
+
+    {% if section.settings.show_messages and message_count > 0 %}
+      {% if section.settings.home_only_messages == false or template == 'index' %}
+        <section class="store-messages-bar container">
+          <div class="page-width store-messages {% if section.settings.slideshow_messages and message_count > 1 %}js-messages-slider{% elsif message_count > 1 %}js-mobile-messages-slider{% endif %}">
+            {% for i in (1..3) %}
+              {% capture text_key %}message_{{ i }}_text{% endcapture %}
+              {% capture url_key %}message_{{ i }}_url{% endcapture %}
+              {% if section.settings[text_key] != blank %}
+                <div class="store-message {% unless section.settings.slideshow_messages %}store-message--static{% endunless %}">
+                  {% if section.settings[url_key] %}
+                    <a class="store-message-link" href="{{ section.settings[url_key] }}">
+                  {% endif %}
+                  {{ section.settings[text_key] }}
+                  {% if section.settings[url_key] != blank %}
+                    </a>
+                  {% endif %}
+                </div>
+              {% endif %}
+            {% endfor %}
+          </div>
+        </section>
+      {% endif %}
+    {% endif %}
+
+    {% if section.settings.dock_nav %}
+    </div>
+    </div>
+    {% endif %}
+  
+        {%- if section.settings.dock_nav -%}
+        <div class="docked-mobile-navigation-container">
+        <div class="docked-mobile-navigation-container__inner">
+        {%- endif -%}
+
+        <div class="utils mb-space {% comment %}relative{% endcomment %} {% if section.settings.desktop_layout == 'center' %} utils--center{% endif %}">
+          <!-- MOBILE BURGER -->
+          <div class="mb-burg">
+          <button class="btn btn--plain burger-icon feather-icon js-mobile-menu-icon hide-for-search" aria-label="{{ 'general.accessibility_labels.menu_toggle' | t }}">
+            {% render 'feather-menu' %}
+          </button>
+          <!-- mobile LOGO -->
+      <a href="{{ routes.root_url }}" itemprop="url" class="fl-mobile-logo hide-for-search site-logo{% if section.settings.logo != blank %} site-header__logo-image{% endif %}">
+        <meta itemprop="name" content="{{ shop.name }}">
+        {%- if section.settings.logo != blank -%}
+          <img src="{{ section.settings.logo | img_url: image_size }}"
+              alt="{{ section.settings.logo.alt | default: shop.name }}"
+              itemprop="logo">
+        {%- else -%}
+          {{ shop.name }}
+        {%- endif -%}
+      </a>
+</div>
+  
+          
+          {%- if section.settings.desktop_layout == 'center' -%}
+            {{ desktop_search_icon_html }}
+            {{ desktop_search_html }}
+          {%- endif -%}
+
+          {%- if section.settings.desktop_layout == 'center' or section.settings.logo_position_mobile == 'inline' -%}
+            {{ logo_html }}
+          {%- endif -%}
+
+          {%- if section.settings.desktop_layout == 'left' and section.settings.show_search_bar_desktop == true -%}
+            {{ desktop_search_html }}
+          {%- endif -%}
+
+
+          <div class="utils__right">
+            {% if section.settings.sale_url != blank %}
+              <div class="sale_page_div">
+                <a class="sale-text hide-for-search" href="{{ section.settings.sale_url }}">{{ section.settings.sale_page_text }}</a>
+              </div>
+            {% endif %}
+            {%- if section.settings.show_currency_selector or section.settings.show_locale_selector -%}
+              <!-- CURRENCY CONVERTER -->
+              <div class="utils__item utils__item--currency header-localization header-localization--desktop hide-for-search">
+                {% render 'localization', input_prefix: 'desktop-header' %}
+              </div>
+            {%- endif -%}
+
+            {%- if section.settings.desktop_layout == 'left' and section.settings.show_search_bar_desktop == false -%}
+              {{ desktop_search_icon_html }}
+              {{ desktop_search_html }}
+            {%- endif -%}
+
+            {%- if section.settings.show_search_bar_mobile == false -%}
+              {{ mobile_search_icon_html }}
+              {{ mobile_search_html }}
+            {%- endif -%}
+
+            
+            
+            <!-- ACCOUNT -->
+            {% if shop.customer_accounts_enabled %}
+              {{ account_html }}
+            {% endif %}
+
+            <!-- CART -->
+            {% capture cart_html %}
+            <div class="utils__item header-cart hide-for-search">
+           <a href="#swym-wishlist" class="swym-wishlist">
+  <i aria-hidden="true" focusable="false" role="presentation" class="icon icon-swym-wishlist"></i>
+</a>
+              <a href="{{ routes.cart_url }}">
+                <span class="feather-icon icon--header">
+             {% comment %} {% render 'feather-bag' %}{% endcomment %}
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+  <path d="M27 8H22C22 6.4087 21.3679 4.88258 20.2426 3.75736C19.1174 2.63214 17.5913 2 16 2C14.4087 2 12.8826 2.63214 11.7574 3.75736C10.6321 4.88258 10 6.4087 10 8H5C4.46957 8 3.96086 8.21071 3.58579 8.58579C3.21071 8.96086 3 9.46957 3 10V25C3 25.5304 3.21071 26.0391 3.58579 26.4142C3.96086 26.7893 4.46957 27 5 27H27C27.5304 27 28.0391 26.7893 28.4142 26.4142C28.7893 26.0391 29 25.5304 29 25V10C29 9.46957 28.7893 8.96086 28.4142 8.58579C28.0391 8.21071 27.5304 8 27 8ZM16 4C17.0609 4 18.0783 4.42143 18.8284 5.17157C19.5786 5.92172 20 6.93913 20 8H12C12 6.93913 12.4214 5.92172 13.1716 5.17157C13.9217 4.42143 14.9391 4 16 4ZM27 25H5V10H10V12C10 12.2652 10.1054 12.5196 10.2929 12.7071C10.4804 12.8946 10.7348 13 11 13C11.2652 13 11.5196 12.8946 11.7071 12.7071C11.8946 12.5196 12 12.2652 12 12V10H20V12C20 12.2652 20.1054 12.5196 20.2929 12.7071C20.4804 12.8946 20.7348 13 21 13C21.2652 13 21.5196 12.8946 21.7071 12.7071C21.8946 12.5196 22 12.2652 22 12V10H27V25Z" fill="#2E2E2E"/>
+</svg>
+              </span>
+                <span class="header-cart__count">{{ cart.item_count }}</span>
+              </a>
+              {% unless cart.items == empty or template contains 'cart' %}
+                <div class="cart-summary global-border-radius">
+                  <div class="cart-summary__header">{{ 'layout.cart.title' | t }}:</div>
+                  <div class="cart-summary__product-list">
+                    {% for item in cart.items %}
+                      <div class="cart-summary__product">
+                        <div class="cart-summary__product-image">
+                          {% render 'responsive-image', image: item.image %}
+                        </div>
+                        <div class="cart-summary__product__description">
+                          <div class="cart-summary__product-title">
+                            {{ item.product.title | link_to: item.product.url }}
+                            {% if item.quantity > 1 %}
+                              <span class="cart-summary__quantity">{{ item.quantity }}</span>
+                            {% endif %}
+                          </div>
+                          <div class="cart-summary__product__variants">
+                            {% for option in item.product.options %}
+                              {% capture value_key %}option{{ forloop.index }}{% endcapture %}
+                              {% if item.variant[value_key] != 'Default Title' %}
+                                <div class="added-notice__variant">
+                                  <span class="added-notice__variant-label">{{ option }}:</span>
+                                  <span class="added-notice__variant-value">{{ item.variant[value_key] }}</span>
+                                </div>
+                              {% endif %}
+                            {% endfor %}
+                          </div>
+                          {% if item.selling_plan_allocation %}
+                            <div class="cart-summary__selling-plan small-text">{{ item.selling_plan_allocation.selling_plan.name }}</div>
+                          {% endif %}
+                          <div class="cart-summary__price">
+                            {% if item.original_line_price != item.final_line_price %}
+                            <span class="product-price__reduced theme-money">{{ item.final_line_price | money }}</span>
+                              <span class="product-price__compare theme-money">{{ item.original_line_price | money }}</span>
+                            {% else %}
+                              <span class="theme-money">{{ item.final_line_price | money }}</span>
+                            {% endif %}
+
+                            {% if item.line_level_discount_allocations.size > 0 %}
+                              <ul class="cart-discount-list small-text">
+                              {% for discount_allocation in item.line_level_discount_allocations %}
+                                <li class="cart-discount cart-discount--inline">
+                                  <span class="cart-discount__label">{{ discount_allocation.discount_application.title }}</span>
+                                  <span class="cart-discount__amount theme-money">{{ discount_allocation.amount | money }}</span>
+                                </li>
+                              {% endfor %}
+                              </ul>
+                            {% endif %}
+                          </div>
+                        </div>
+                      </div>
+                    {% endfor %}
+                  </div>
+                  <div class="cart-summary__footer">
+                    <div class="cart-summary__total-quantity-row">
+                      <span>{{ 'layout.cart.items' | t }}</span>
+                      <span>{{ cart.item_count }}</span>
+                    </div>
+
+                    {%- if cart.cart_level_discount_applications != blank -%}
+                      <ul class="cart-discount-list">
+                        {%- for discount_application in cart.cart_level_discount_applications -%}
+                          <li class="cart-discount cart-discount--inline">
+                            <span class="cart-discount__label">{{ discount_application.title }}</span>
+                            <span class="cart-discount__amount theme-money">{{ discount_application.total_allocated_amount | money }}</span>
+                          </li>
+                        {%- endfor -%}
+                      </ul>
+                    {%- endif -%}
+
+                    <div class="cart-summary__total-price-row">
+                      <span>{{ 'layout.cart.subtotal' | t }}</span>
+                      <span class="theme-money">{{ cart.total_price | money }}</span>
+                    </div>
+
+                    <a class="btn btn--primary btn--small btn--fullwidth cart-summary__button" href="{{ routes.cart_url }}">{{ 'layout.cart.go_to_cart' | t }}</a>
+                  </div>
+                </div>
+              {% endunless %}
+            </div>
+            {% endcapture %}
+            {{ cart_html }}
+          </div>
+
+        </div>
+
+        {% if section.settings.dock_nav %}
+        </div>
+        </div>
+        {% endif %}
+      </div>
+    </header>
+    
+  {% render 'store-features' %}
+    {% comment %} // comment code by Abdullah
+    <!-- Announcement bar Desktop   -->
+    {%- if section.settings.show_announcement_bar -%}
+      {%- if section.settings.home_only_announcement_bar == false or template == 'index' -%}
+        <section class="announcement-bar show-desktop">
+          {%- if section.settings.announcement_bar_url != blank -%}
+          <a href="{{ section.settings.announcement_bar_url }}" class="announcement-bar__content container">{{ section.settings.announcement_bar_text }}</a>
+          {%- else -%}
+          <div class="announcement-bar__content container">{{ section.settings.announcement_bar_text }}</div>
+          {%- endif -%}
+        </section>
+      {%- endif -%}
+    {%- endif -%}
+    {% endcomment %}
+   
+  </div>
+{%- endif -%}
+
+
+{% schema %}
+  {
+    "name": "Header",
+    "settings": [
+      {
+        "type": "header",
+        "content": "Logo"
+      },
+      {
+        "type": "image_picker",
+        "id": "logo",
+        "label": "Image"
+      },
+      {
+        "type": "range",
+        "id": "logo_width",
+        "min": 30,
+        "max": 450,
+        "step": 5,
+        "unit": "px",
+        "label": "Maximum width",
+        "default": 200
+      },
+      {
+        "type": "header",
+        "content": "Layout"
+      },
+      {
+        "type": "radio",
+        "id": "desktop_layout",
+        "label": "Desktop alignment",
+        "options": [
+          { "value": "left", "label": "Left" },
+          { "value": "center", "label": "Center" }
+        ],
+        "default": "left"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_search_bar_desktop",
+        "label": "Show open search bar on desktop",
+        "default": false
+      },
+      {
+        "type": "checkbox",
+        "id": "show_search_bar_mobile",
+        "label": "Show open search bar on mobile",
+        "default": false
+      },
+      {
+        "type": "radio",
+        "id": "logo_position_mobile",
+        "label": "Mobile logo position",
+        "options": [
+          { "value": "inline", "label": "Inline - left aligned between the icons" },
+          { "value": "own_row", "label": "Own row - centered above the icons" }
+        ],
+        "default": "own_row"
+      },
+      {
+        "type": "checkbox",
+        "id": "dock_nav",
+        "label": "Enable sticky header",
+        "default": false
+      },
+      {
+        "type": "header",
+        "content": "Announcement bar"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_announcement_bar",
+        "label": "Show announcement bar",
+        "default": false
+      },
+      {
+        "type": "checkbox",
+        "id": "home_only_announcement_bar",
+        "label": "Show only on the home page",
+        "default": false
+      },
+      {
+         "type": "text",
+         "id": "announcement_bar_text",
+         "label": "Text",
+         "default": "Add notices for your shoppers here"
+      },
+      {
+         "type": "url",
+         "id": "announcement_bar_url",
+         "label": "Link"
+      },
+      {
+        "type": "header",
+        "content": "Navigation"
+      },
+      {
+        "type": "link_list",
+        "id": "main_linklist",
+        "label": "Menu",
+        "default": "main-menu"
+      },
+      {
+        "type": "header",
+        "content": "Language Selector",
+        "info": "To add a language, go to your [language settings.](/admin/settings/languages)"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_locale_selector",
+        "label": "Show language selector",
+        "default": true
+      },
+      {
+        "type": "header",
+        "content": "Currency Selector",
+        "info": "To add a currency, go to your [payment settings.](/admin/settings/payments)"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_currency_selector",
+        "label": "Show currency selector",
+        "default": true
+      },
+      {
+        "type": "header",
+        "content": "Store messages"
+      },
+      {
+        "type": "paragraph",
+        "content": "These are displayed under the main menu, great for promotions and notices"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_messages",
+        "label": "Show store messages",
+        "default": false
+      },
+      {
+        "type": "checkbox",
+        "id": "home_only_messages",
+        "label": "Show only on the home page",
+        "default": false
+      },
+      {
+        "type": "checkbox",
+        "id": "slideshow_messages",
+        "label": "Enable carousel on large screens",
+        "default": false,
+        "info": "The messages will always be in a carousel on small screens"
+      },
+      {
+        "type": "text",
+        "id": "message_1_text",
+        "label": "Message 1 text"
+      },
+      {
+        "type": "url",
+        "id": "message_1_url",
+        "label": "Message 1 link"
+      },
+      {
+        "type": "text",
+        "id": "message_2_text",
+        "label": "Message 2 text"
+      },
+      {
+        "type": "url",
+        "id": "message_2_url",
+        "label": "Message 2 link"
+      },
+      {
+        "type": "text",
+        "id": "message_3_text",
+        "label": "Message 3 text"
+      },
+      {
+        "type": "url",
+        "id": "message_3_url",
+        "label": "Message 3 link"
+      },
+      {
+        "type": "text",
+        "id": "sale_page_text",
+        "default":"Sale",
+        "label": "Sale Label"
+      },
+      {
+        "type": "url",
+        "id": "sale_url",
+        "label": "Select Sale Page"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "menu_promo",
+        "name": "Menu promotion",
+        "settings": [
+          {
+            "type": "paragraph",
+            "content": "Promotions are shown in a selected dropdown menu. They are not visible in the mobile menu. [Learn more](https://support.cleancanvas.co.uk/hc/en-us/articles/360002693778#h_01EM1NJ44KJBXEG382S6S2KET3)"
+          },
+          {
+            "type": "text",
+            "id": "dropdown_link_title",
+            "label": "Dropdown link name",
+            "info": "The promotion will show inside this dropdown menu"
+          },
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          },
+          {
+            "type": "text",
+            "id": "text",
+            "label": "Text"
+          },
+          {
+            "type": "text",
+            "id": "link_text",
+            "label": "Link text"
+          },
+          {
+            "type": "url",
+            "id": "link_url",
+            "label": "Link URL"
+          }
+        ]
+      },
+      {
+        "type": "top-bar",
+        "name": "Top Bar",
+        "settings": [
+          {
+            "type": "checkbox",
+            "id": "show-top-bar",
+            "default": true,
+            "label": "Show Top Bar"
+          },
+          {
+        "type": "header",
+        "content": "Navigation"
+      },
+      {
+        "type": "link_list",
+        "id": "top_linklist",
+        "label": "Menu"
+      }, 
+      {
+        "type": "header",
+        "content": "color"
+      },
+      {
+          "type": "color",
+          "id": "top-bg-color",
+        "label":"Background Color",
+          "default": "#000"
+        }
+        ]
+      }
+    ]
+  }
+{% endschema %}
+<style>
+  a.swym-wishlist {
+    display: none;
+}
+  .header-cart__count {
+    left: 26%;
+    top: 47%;
+  }
+a.fl-mobile-logo {
+    display: none;
+}
+a.sale-text {
+    color: #DC2626 !important;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-decoration-line: underline !important;
+}
+ .main-top {
+    display: flex;
+  justify-content: space-between;
+  
+}
+  .top-social {
+    width: 30%;
+}  
+  .top-navv {
+    width: 70%;
+}
+
+  .align-right{
+    float: right;
+  }
+
+.top-social ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+  .announcement-bar__content.container {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+  .show-mobile {
+    display: none;
+}
+ul.top-bar-nav {
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+}
+ul.top-bar-nav li a {
+  color: #2E2E2E;
+  font-family: Quicksand;
+  font-size: 13px;
+  font-weight:500;
+  text-decoration: none;
+  line-height: normal;
+}
+ul.top-bar-nav li:nth-child(3) {
+  padding-right: 0 !important;
+}
+ .announcement-bar.show-desktop a.announcement-bar__content {
+  color: #FFF;
+  font-family: Quicksand;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: normal;
+  text-decoration: none;
+  text-align: center;
+    text-transform: uppercase;
+}
+
+  .announcement-bar.show-desktop {
+  display: flex;
+/*   width: 1440px; */
+  height: 50px;
+  padding: 10px 40px;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+  background: #0B1E4D;
+}
+
+  /* storeFeatures */
+.storeFeatures {
+  border-top: 1px solid #E5E7EB;
+  padding: 10px 12px;
+}
+.storeFeatures ul {
+  text-align: center;
+  line-height: 0;
+}
+.storeFeatures ul li {
+  color: #2E2E2E;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  display: inline-block;
+  max-width: 250px;
+  width: 100%;
+}
+.storeFeatures ul li img {
+  vertical-align: middle;
+  margin-right: 12px;
+}
+  .mb-burg {
+    display: flex;
+    gap: 8px;
+}
+ 
+  .top-social ul li {
+    height: 25px;
+}
+  .sale_page_div {
+  margin-right: 24px;
+}
+  .utils__item.customer-account {
+  margin: 0 16px;
+}
+@media(max-width:768px){
+
+    .storeFeatures {
+    background-color: #0B1E4D;
+}
+ 
+  .storeFeatures ul li {
+    color: #fff;
+}
+      .main-top {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+ 
+  .storeFeatures ul li img {
+  filter: brightness(1000%) saturate(0%);
+}
+  .announcement-bar.show-mobile a {
+  font-size: 12px;
+  text-transform: uppercase;
+}
+ 
+}  
+@media(max-width:600px){
+.utils__item.customer-account {
+    margin: 0 8px;
+}
+  .storeFeatures ul li {
+    max-width: none;
+    width: auto;
+}
+   .storeFeatures ul {
+    display: flex;
+    width: 631px !important;
+    gap: 10px;
+}
+  .sale_page_div {
+    margin-right: 12px;
+}
+  a.sale-text {
+    font-size: 14px;
+}
+  .section-top-bar{
+    display:none;
+  }
+  .header-cart__count {
+  left: 20px;
+  top: 6px;
+  font-size: 12px;
+  background: rgba(11, 30, 77, 0.20);
+  border-radius: 5px;
+  font-weight:600;
+}
+
+  .show-mobile {
+    display: block;
+}
+   .show-desktop {
+    display: none !important;
+}
+
+  .show-mobile .announcement-bar__content.container {
+    background: #000;
+    color: #fff;
+    font-weight: 500;
+}
+  .utils.mb-space {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+  .utils__item svg {
+  max-width: 24px;
+}
+}
+ @media only screen and (min-width: 940px){
+.settings-close-bar--left {
+    top: 18px;
+    background: #fff;
+  border: 2px solid;
+}
+   .center-dk{
+     text-align:center;
+   }
+  }
+@media(max-width:940px){
+   .fl-desktop-logo {
+    display: none !important;
+}  
+    a.fl-mobile-logo {
+    display: block;
+}
+}
+@media(max-width:1013px){
+   .storeFeatures ul {
+    display: flex;
+    width: 780px;
+}
+    .storeFeatures {
+        overflow-y: scroll;
+}
+
+}
+  
+  
+{% for block in section.blocks %}
+.section-top-bar {
+    background-color: {{ block.settings.top-bg-color }};
+   padding-top: 6px;
+  padding-bottom: 6px;
+} 
+{% endfor %}
+
+
+  
+</style>

@@ -1,0 +1,197 @@
+{{ 'eq-footer.css' | asset_url | stylesheet_tag }}
+<footer class="eq-footer">
+    <div class="cus-container">
+        <div class="eq-footer__top">
+            <div class="eq-footer__top-left">
+                {% if section.settings.footer_logo != blank %}
+                <a href="/" class="eq-footer__logo">
+                    <img src="{{ section.settings.footer_logo | img_url: 'master' }}" alt="Footer Logo" />
+                </a>
+                {% endif %}
+                <p>{{ section.settings.heading }}</p>
+                <ul class="eq-footer__social-wrap">
+                    {% if section.settings.linkedin_url != blank %}
+                    <li>
+                        <a href="{{ section.settings.linkedin_url }}" target="_blank">
+                            <img src="{{ 'linkedin.svg' | file_url }}" alt="Icon LinkedIn" />
+                        </a>
+                    </li>
+                    {% endif %}
+                    {% if section.settings.instagram_url != blank %}
+                    <li>
+                        <a href="{{ section.settings.instagram_url }}" target="_blank">
+                            <img src="{{ 'insta.svg' | file_url }}" alt="Icon Insta" />
+                        </a>
+                    </li>
+                    {% endif %}
+                    {% if section.settings.facebook_url != blank %}
+                    <li>
+                        <a href="{{ section.settings.facebook_url }}" target="_blank">
+                            <img src="{{ 'facebook.svg' | file_url }}" alt="Icon Facebook" />
+                        </a>
+                    </li>
+                    {% endif %}
+                    {% if section.settings.tiktok_url != blank %}
+                    <li>
+                        <a href="{{ section.settings.tiktok_url }}" target="_blank">
+                            <img src="{{ 'tiktok.svg' | file_url }}" alt="Icon Tiktok" />
+                        </a>
+                    </li>
+                    {% endif %}
+                </ul>
+                <div class="copy-right-text">
+                    {% if section.settings.buy-women-built-image != blank %}
+                    <img data-src="{{ section.settings.buy-women-built-image | img_url: 'master' }}" class="lazyload" alt="Buy Women Built" />
+                    {% endif %}
+                    <p>{{ section.settings.text }}</p>
+                </div>
+            </div>
+            <div class="eq-footer__top-right">
+                {% for block in section.blocks %}
+                {% if block.type == 'footer_menu' %}
+                <div class="eq-footer__link-wrap {% if forloop.index == 1 %}customer-services {% elsif forloop.index == 2 %} join-us {% elsif forloop.index == 3 %} advice {% elsif forloop.index == 4 %} about-us {% endif %}">
+                    {% if block.settings.title != '' %}
+                    <h3>{{ block.settings.title }}</h3>
+                    {% endif %}
+                    <ul class="eq-footer__link-list">
+                        {% for link in linklists[block.settings.footer_menu].links %}
+                        <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+                       {% endfor %}
+                    </ul>
+                </div>
+                {% endif %}
+                {% endfor %}
+            </div>
+        </div>
+        <div class="eq-footer__bottom">
+            {% comment %} <div class="copy-right-text">
+                {% if section.settings.buy-women-built-image != blank %}
+                <img data-src="{{ section.settings.buy-women-built-image | img_url: 'master' }}" class="lazyload" alt="Buy Women Built" />
+                {% endif %}
+                <p>{{ section.settings.text }}</p>
+            </div> {% endcomment %}
+            <div class="eq-footer__bottom-right">
+                <ul class="eq-footer__payment-list">
+                {% if settings.visa_icon != blank %}
+                  <li><img src="{{ settings.visa_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                  {% endif %}
+                  {% if settings.shop_pay_icon != blank %}
+                  <li><img src="{{ settings.shop_pay_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                  {% endif %}
+                  {% if settings.paypal_icon != blank %}
+                  <li><img src="{{ settings.paypal_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                  {% endif %}
+                  {% if settings.mastercard_icon != blank %}
+                  <li><img src="{{ settings.mastercard_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                  {% endif %}
+                  {% if settings.discover_icon != blank %}
+                  <li><img src="{{ settings.discover_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                  {% endif %}
+                  {% if settings.diners_club_icon != blank %}
+                  <li><img src="{{ settings.diners_club_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                  {% endif %}
+                  {% if settings.apple_pay_icon != blank %}
+                  <li><img src="{{ settings.apple_pay_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                  {% endif %}
+            </ul>
+            {% comment %}
+                {% form 'currency' %}
+                <select name="currency" id="" class="eq-footer__currency-box">
+                    {% for currency in shop.enabled_currencies %}
+                        {% if currency == cart.currency %}
+                            <option selected="true">{{currency.iso_code}} {{ currency.symbol }}</option>
+                            {% else %}
+                            <option>{{currency.iso_code}} {{ currency.symbol }}</option>
+                        {% endif %}
+                        {% endfor %}
+                </select>
+                {% endform %}
+              {% endcomment %}
+              {% form 'currency' %}
+                    <select name="currency" class="eq-footer__currency-box">
+                        {% for currency in shop.enabled_currencies %}
+                        {% if currency == cart.currency %}
+                            <option selected="true">{{currency.iso_code}} {{currency.symbol}}</option>
+                            {% else %}
+                            <option>{{currency.iso_code}} </option>
+                        {% endif %}
+                        {% endfor %}
+                    </select>
+                    {% endform %}
+            </div>
+        </div>
+    </div>
+</footer>
+
+    
+{% schema %}
+{
+   "name":"EQ Footer",
+   "settings":[
+      {
+        "type": "image_picker",
+        "id": "footer_logo",
+        "label": "Footer Logo"
+      },
+      {
+        "type": "header",
+        "content": "Social"
+      },
+      {
+        "type": "textarea",
+        "id": "heading",
+        "label": "Heading",
+        "default": "Follow us on social for the latest news and giveaways."
+      },
+      {
+        "type": "url",
+        "id": "linkedin_url",
+        "label": "Linkedin"
+      },
+      {
+        "type": "url",
+        "id": "instagram_url",
+        "label": "Instagram"
+      },
+      {
+        "type": "url",
+        "id": "facebook_url",
+        "label": "Facebook"
+      },
+      {
+        "type": "url",
+        "id": "tiktok_url",
+        "label": "Tiktok"
+      },
+      {
+        "type": "image_picker",
+        "id": "buy-women-built-image",
+        "label": "Buy Women Built Image"
+      },
+      {
+        "type": "textarea",
+        "id": "text",
+        "label": "Text",
+        "default": "Website by ICE COMMS Ltd - Powered by Shopify"
+      }
+   ],
+   "blocks":[
+      {
+         "type":"footer_menu",
+         "name":"Menu",
+         "settings":[
+            {
+               "type":"text",
+               "id":"title",
+               "label":"Title"
+            },
+            {
+                "type": "link_list",
+                "id": "footer_menu",
+                "label": "Menu"
+            }
+         ]
+      }
+   ]
+}
+{% endschema %}

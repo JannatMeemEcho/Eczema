@@ -1,0 +1,193 @@
+{{ 'eq-banner.css' | asset_url | stylesheet_tag }}
+<style>
+  .eq-banner__list li{background-image:url("{{ 'icon-checked.svg' | file_url }}");}
+  /* --- Simple slider styles (no external lib) --- */
+  .slider{position:relative}
+  .slider__track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scroll-behavior:smooth;border-radius:1rem}
+  .slider__slide{flex:0 0 100%;scroll-snap-align:start;position:relative}
+  .slider__slide a{display:block}
+  .slider__slide img{width:100%;height:auto;display:block}
+  .slider__btn{position:absolute;top:50%;transform:translateY(-50%);z-index:2;border:0;background:rgba(0,0,0,.5);color:#fff;border-radius:999px;width:44px;height:44px;display:grid;place-items:center;cursor:pointer}
+  .slider__btn[disabled]{opacity:.4;cursor:not-allowed}
+  .slider__btn--prev{left:.5rem}
+  .slider__btn--next{right:.5rem}
+  .slider__dots{display:flex;gap:.5rem;justify-content:center;margin-top:.75rem}
+  .slider__dot{width:8px;height:8px;border-radius:999px;background:#cfd2d4;border:0}
+  .slider__dot[aria-current="true"]{background:#111}
+  /* Reduce motion preference */
+  @media (prefers-reduced-motion: reduce){.slider__track{scroll-behavior:auto}}
+</style>
+
+<section class="eq-banner" id="eq-banner-{{ section.id }}">
+  <div class="eq-banner__shape">
+    <img src="{{ 'eq-banner-shape.svg' | file_url }}" alt="Banner Shape" />
+  </div>
+  <div class="cus-container">
+    <div class="eq-banner__wrap">
+      <div class="eq-banner__left">
+        <div class="lipscore-service-review-badge-small-long lipscore-no-border lipscore-no-separator"
+            data-ls-widget-height="35px"
+            data-ls-widget-width="350px">
+        </div>
+
+        <h1>{{ section.settings.sec_heading }}</h1>
+        {{ section.settings.subheading }}
+        <ul class="eq-banner__list {% if section.settings.list-style == 'bullet-point' %}eq-list_bullet{% endif %}">
+          {% for block in section.blocks %}
+            {% if block.type == 'features' and block.settings.features != '' %}
+              <li {{ block.shopify_attributes }}>{{ block.settings.features }}</li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+
+        {% if section.settings.button_text != '' %}
+          <a href="{{ section.settings.button_link }}" class="button-primary">{{ section.settings.button_text }} <img src="{{ 'icon-button-arrow.svg' | file_url }}" alt="Icon Button Arrow" /></a>
+        {% endif %}
+
+        {% if section.settings.button_bottom_text != '' %}
+        <div class="eq-banner__desc">{{ section.settings.button_bottom_text }}</div>
+        {% endif %}
+
+        {% if section.settings.reviewer_text != '' %}
+        <div class="client-review">
+          <img src="{{ 'icon-stars.svg' | file_url }}" alt="Icon Star" />
+          <p>{{ section.settings.reviewer_text }}</p>
+          <div class="client-review__name">
+            <strong>{{ section.settings.reviewer_name }}</strong>
+            {% if section.settings.reviewer_verified_text != '' %}
+              <img src="{{ 'icon-check-circle.svg' | file_url }}" alt="Icon Check Circle" />
+              <span>{{ section.settings.reviewer_verified_text }}</span>
+            {% endif %}
+          </div>
+        </div>
+        {% endif %}
+      </div>
+
+      {%- assign slides = section.blocks | where: 'type', 'slide' -%}
+      {% if slides.size > 0 %}
+      <div class="eq-banner__right">
+        <div class="slider" data-autoplay="{{ section.settings.autoplay }}" data-interval="{{ section.settings.autoplay_interval | times: 1000 }}">
+          <div class="slider__track" id="Slider-{{ section.id }}" role="region" aria-label="Homepage banner slides">
+            {% for block in slides %}
+            <div class="slider__slide" id="Slide-{{ section.id }}-{{ forloop.index }}" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ forloop.length }}" {{ block.shopify_attributes }}>
+              {% if block.settings.link != blank %}
+                <a href="{{ block.settings.link }}" aria-label="{{ block.settings.link_label | default: block.settings.alt | escape }}">
+              {% endif %}
+                  <img src="{{ block.settings.image | img_url: 'master' }}" alt="{{ block.settings.alt | escape }}">
+              {% if block.settings.link != blank %}
+                </a>
+              {% endif %}
+            </div>
+            {% endfor %}
+          </div>
+          <button class="slider__btn slider__btn--prev" aria-controls="Slider-{{ section.id }}" aria-label="Previous slide" type="button">&#10094;</button>
+          <button class="slider__btn slider__btn--next" aria-controls="Slider-{{ section.id }}" aria-label="Next slide" type="button">&#10095;</button>
+          <div class="slider__dots" aria-label="Slide navigation">
+            {% for block in slides %}
+              <button class="slider__dot" type="button" aria-controls="Slide-{{ section.id }}-{{ forloop.index }}" aria-label="Go to slide {{ forloop.index }}" {% if forloop.first %}aria-current="true"{% endif %}></button>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+      {% endif %}
+
+    </div>
+  </div>
+</section>
+
+<script>
+  (function(){
+    const root = document.querySelector('#eq-banner-{{ section.id }} .slider');
+    if(!root) return;
+    const track = root.querySelector('.slider__track');
+    const slides = Array.from(root.querySelectorAll('.slider__slide'));
+    const prevBtn = root.querySelector('.slider__btn--prev');
+    const nextBtn = root.querySelector('.slider__btn--next');
+    const dots = Array.from(root.querySelectorAll('.slider__dot'));
+
+    let index = 0;
+    const count = slides.length;
+    const autoplay = root.dataset.autoplay === 'true' || root.dataset.autoplay === '1';
+    const interval = parseInt(root.dataset.interval || '5000', 10);
+    let timer = null;
+
+    function goTo(i){
+      index = (i + count) % count;
+      const left = slides[index].offsetLeft;
+      track.scrollTo({ left, behavior: 'smooth' });
+      update();
+    }
+    function update(){
+      dots.forEach((d, i)=> d.setAttribute('aria-current', i === index ? 'true' : 'false'));
+      // Disable prev/next at ends if no loop
+      prevBtn.disabled = false; nextBtn.disabled = false;
+    }
+    function next(){ goTo(index + 1); }
+    function prev(){ goTo(index - 1); }
+
+    function start(){ if(autoplay){ stop(); timer = setInterval(next, interval); } }
+    function stop(){ if(timer){ clearInterval(timer); timer = null; } }
+
+    nextBtn.addEventListener('click', ()=>{ stop(); next(); start(); });
+    prevBtn.addEventListener('click', ()=>{ stop(); prev(); start(); });
+    dots.forEach((dot, i)=> dot.addEventListener('click', ()=>{ stop(); goTo(i); start(); }));
+
+    track.addEventListener('pointerdown', stop, { passive:true });
+    root.addEventListener('mouseenter', stop);
+    root.addEventListener('mouseleave', start);
+    root.addEventListener('focusin', stop);
+    root.addEventListener('focusout', start);
+
+    // Sync index on manual scroll
+    let raf;
+    track.addEventListener('scroll', ()=>{
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(()=>{
+        const pos = track.scrollLeft + track.clientWidth/2;
+        const newIndex = slides.reduce((acc, el, i)=>{
+          const center = el.offsetLeft + el.clientWidth/2;
+          const diff = Math.abs(center - pos);
+          return diff < acc.diff ? { i, diff } : acc;
+        }, { i:0, diff:Infinity }).i;
+        if(newIndex !== index){ index = newIndex; update(); }
+      });
+    });
+
+    // Init
+    update();
+    start();
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "EQ 02 Banner (Slideshow)",
+  "settings": [
+    {"type":"radio","id":"list-style","label":"Text List Style","options":[{"value":"bullet-point","label":"Bullet Points"},{"value":"tick","label":"Ticks"}],"default":"bullet-point"},
+    {"type":"richtext","id":"review_line","label":"Review Line"},
+    {"type":"textarea","id":"sec_heading","label":"Heading","default":"How to Itch Less and Sleep Better from Day One"},
+    {"type":"richtext","id":"subheading","label":"Subheading"},
+    {"type":"textarea","id":"button_text","label":"Button Text","default":"shop now"},
+    {"type":"url","id":"button_link","label":"Button Link"},
+    {"type":"richtext","id":"button_bottom_text","label":"Button Bottom Text"},
+    {"type":"header","content":"Review"},
+    {"type":"textarea","id":"reviewer_text","label":"Reviewer Comment","default":"Fantastic products… would recommend to anyone who has a skin condition."},
+    {"type":"text","id":"reviewer_name","label":"Reviewer Name","default":"Anon"},
+    {"type":"text","id":"reviewer_verified_text","label":"Reviewer Verified Text","default":"Verified Customer"},
+    {"type":"checkbox","id":"autoplay","label":"Autoplay slides","default":true},
+    {"type":"range","id":"autoplay_interval","min":3,"max":12,"step":1,"unit":"s","label":"Autoplay interval (seconds)","default":6}
+  ],
+  "blocks": [
+    {"type":"features","name":"Features","settings":[{"type":"richtext","id":"features","label":"Product Feature"}]},
+    {"type":"slide","name":"Slide","limit":8,"settings": [
+      {"type":"image_picker","id":"image","label":"Slide image"},
+      {"type":"text","id":"alt","label":"Alt text","default":"Banner slide"},
+      {"type":"url","id":"link","label":"Slide link (optional)"},
+      {"type":"text","id":"link_label","label":"Link aria-label (optional)","default":"Open slide link"}
+    ]}
+  ],
+  "presets": [
+    {"name": "EQ 02 Banner (Slideshow)","settings":{}}
+  ]
+}
+{% endschema %}

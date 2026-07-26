@@ -1,0 +1,171 @@
+  // Open Cart Drawer Function
+function openCartDrawer(){
+    document.querySelector(".f-cart-drawer").classList.add("f-cart-drawer--active");
+    // document.querySelector("body").style.overflow = "hidden";
+  stickybtn();
+  };
+  
+// Close Cart Drawer Function
+function closeCartDrawer(){
+     document.querySelector(".f-cart-drawer").classList.remove("f-cart-drawer--active");
+  // document.querySelector("body").style.overflow = "scroll";
+  };
+
+//  Function count
+function updateCartItemCount(count){
+  document.querySelectorAll('.header-cart__count').forEach(el =>{
+    el.textContent = count;
+  })
+}
+
+// update Cart Drawer Function  
+async function updateCartDrawer(){
+  const res = await fetch('/?section_id=cart-drawer-new');
+  const text = await res.text();
+  const html = document.createElement("div");
+  html.innerHTML = text;
+  const newbox = html.querySelector(".f-cart-drawer").innerHTML;
+  document.querySelector('.f-cart-drawer').innerHTML = newbox;
+  addCartDrawerListeners();
+  removeCartDrawerListeners();
+  addCartUpsellListeners();
+
+  };
+
+// update Cart Drawer Function 
+function addCartDrawerListeners() {
+   // update Quantities
+ document.querySelectorAll('.f-cart-drawer-quantity-selector button').forEach((button) => {
+   button.addEventListener("click", async () =>{
+     // Get line item key
+    const rootitem = button.parentElement.parentElement.parentElement.parentElement.parentElement;
+     const key = rootitem.getAttribute("data-line-item-key");
+   // Get new quantity
+    
+     const currentquantity = Number(button.parentElement.querySelector('input').value);
+     const isup = button.classList.contains('f-cart-drawer-quantity-selector-plus');
+     const newquanity = isup ? currentquantity + 1 : currentquantity - 1;
+     
+   // ajax update
+    const res = await fetch('/cart/update.js',{
+      method: "post",
+      headers: {
+            Accept: "application/json",
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ updates: { [key]: newquanity } }),
+    });
+     const cart =  await res.json();
+     updateCartItemCount(cart.item_count);
+   // update cart
+     updateCartDrawer();
+   });
+   
+ });
+
+  
+ 
+  
+   document.querySelector(".f-cart-drawer-box").addEventListener("click", (e) => {
+    e.stopPropagation();
+  });
+
+  // Close Cart
+document.querySelectorAll(".f-cart-drawer-header-right-close, .f-cart-drawer")
+  .forEach((el) => {
+    el.addEventListener("click", () => {
+       //  close cart function
+     closeCartDrawer();
+    });
+});
+}
+
+// Remove item for cart function
+function removeCartDrawerListeners() {
+   // update Quantities
+ document.querySelectorAll('.f-cart-drawer-item-main-flex-right button').forEach((button) => {
+   button.addEventListener("click", async (e) =>{
+     e.preventDefault()
+     // Get line item key
+    const rootitem = button.parentElement.parentElement.parentElement.parentElement;
+     
+     const key = rootitem.getAttribute("data-line-item-key");
+   // Get new quantity
+   
+     const newquanity = 0;
+     
+   // ajax update
+    const res = await fetch('/cart/update.js',{
+      method: "post",
+      headers: {
+            Accept: "application/json",
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ updates: { [key]: newquanity } }),
+    });
+     const cart =  await res.json();
+     updateCartItemCount(cart.item_count);
+   // update cart
+     updateCartDrawer();
+   });
+   
+ });
+
+}
+
+addCartDrawerListeners();
+removeCartDrawerListeners();
+addCartUpsellListeners();
+document.querySelectorAll('form[action="/cart/add"]').forEach((form) => {
+  form.addEventListener("submit", async (e) =>{
+    e.preventDefault();
+
+    // submit form with ajax
+    await fetch("/cart/add", {
+      method: "post",
+      body: new FormData(form),
+    });
+    //  update cart function
+     await updateCartDrawer();
+    
+    //  open cart function
+     openCartDrawer();
+  });
+});
+
+document.querySelectorAll('a[href="/cart"]').forEach(a => {
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      openCartDrawer();
+    });
+});
+
+// upsale function
+function addCartUpsellListeners() {
+   // update Quantities
+ document.querySelectorAll('.add.f-upsale-add').forEach((button) => {
+   button.addEventListener("click", async (e) =>{
+    e.preventDefault()
+     // Get line item key
+     
+     const key = button.getAttribute("data-variant-id");
+   // Get new quantity
+    
+     const newquanity = 1;
+     
+   // ajax update
+    const res = await fetch('/cart/update.js',{
+      method: "post",
+      headers: {
+            Accept: "application/json",
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ updates: { [key]: newquanity } }),
+    });
+     const cart =  await res.json();
+     updateCartItemCount(cart.item_count);
+   // update cart
+     updateCartDrawer();
+   });
+ });   
+ };

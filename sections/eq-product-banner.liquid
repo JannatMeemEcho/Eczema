@@ -1,0 +1,295 @@
+{{ 'eq-hero-banner.css' | asset_url | stylesheet_tag }}
+<style>
+    .eq-hero-banner__list li{
+        background-image: url("{{ 'icon-checked.svg' | file_url }}");
+    }
+</style>
+{% if product.tags contains 'hide_sounds_good' %}
+{% else %}
+<section class="eq-hero-banner {% if template contains 'product' %}eq-hero-banner--pdp{% endif %}">
+    <div class="cus-container">
+        <div class="eq-hero-banner__wrap">
+            <div class="eq-hero-banner__left">
+                {% if section.settings.review_line != '' %}  {% endif %}
+                <div class="review">
+                    <div
+                    id="reviews-div-c"
+                    class="ruk_rating_snippet"
+                    data-sku="{{product.variants | map: 'sku' | join: ';'}};{{product.variants | map: 'id' | join: ';'}};{{product.handle}};"></div>
+                </div>
+              
+                {% comment %} {% if product.vendor == 'Cotton Comfort' and template contains 'product' and product.metafields.text.main_heading != blank %}
+                <h2>{{product.metafields.text.main_heading}}</h2>
+                {% else %}
+                {% if template contains 'product' %}
+                <h2>Sounds Good? Get Your {{ product.title }} Now!</h2>
+                {% else %}
+                <h2>{{ section.settings.heading }}</h2>
+                {% endif %}
+                {% endif %} {% endcomment %}
+                {% if product.metafields.text.main_heading != blank %}
+                  <h2>{{product.metafields.text.main_heading}}</h2>
+                  {% else %}
+                  <h2>Sounds Good? Get Your {{ product.title }} Now!</h2>
+                  {% endif %}
+                <p>{{ section.settings.subheading }}</p>
+
+                <!-- for product page  -->
+                {% if template contains 'product' %}
+                <div class="eq-hero-banner__left-price">
+                  <p>
+                    {% if product.selected_or_first_available_variant.compare_at_pric > product.selected_or_first_available_variant.pric %}
+                    <del>{{ product.selected_or_first_available_variant.compare_at_price | money }}</del>
+                    {% endif %}
+                    {{ product.selected_or_first_available_variant.price | money }}
+                  </p>
+                  {% if product.selected_or_first_available_variant.compare_at_price > product.selected_or_first_available_variant.price %}
+                  <label>Save {{ product.selected_or_first_available_variant.compare_at_price | minus: product.selected_or_first_available_variant.price | money }}</label>
+                  {% endif %}
+                  {% if product.selected_or_first_available_variant.available %}
+                  {% assign style_instock = "" %}
+                  {% assign style_oostock = "display:none;" %}
+                 {% else %}
+                  {% assign style_oostock = "" %}
+                  {% assign style_instock = "display:none;" %}
+                 {% endif %}
+                  <div class="in-stock js-instock" style="{{style_instock}}">
+                      <div class="circle"></div>
+                      <p>In stock</p>
+                  </div>
+                  <div class="in-stock js-outstock" style="{{style_oostock}}">
+                      <div class="circle"></div>
+                      <p>Out of stock</p>
+                  </div>
+                
+              </div> 
+              {% endif %}
+                <ul class="eq-hero-banner__list {% if section.settings.list-style == 'bullet-point' %}eq-list_bullet{% endif %}">
+                    {% for block in section.blocks %}
+                      {% if product.type contains 'Skincare'  %} 
+                        {% if block.type == 'skincare-ousehold' %}
+                       {% if block.settings.other_text != '' %}
+                         <li>{{ block.settings.other_text }}</li>
+                         {% endif %}
+                       {% endif %}
+                     {% elsif product.tags contains 'Bedding'  %}
+                       {% if block.type == 'bedding' %}
+                         {% if block.settings.other_text != '' %}
+                           <li>{{ block.settings.other_text }}</li>
+                           {% endif %}
+                         {% endif %}
+                     {% else %} 
+                    {% if  product.vendor == 'Cotton Comfort' %}
+                    {% if block.type == 'cotton-comfort-product' %}
+                   
+                    {% if block.settings.comfort_text != '' %}
+                    <li>{{ block.settings.comfort_text }}</li>
+                    {% endif %}
+                    {% endif %}
+
+                    {% elsif block.type == 'other-product' %}
+                    {% if block.settings.other_text != '' %}
+                    <li>{{ block.settings.other_text }}</li>
+                  {% endif %}
+                {% endif %}
+              {% endif %}
+                    {% endfor %}
+                </ul>
+                {% if section.settings.button_text != '' %}
+                <a href="{% if template contains 'product' %} #eq-product-sec {% else %}{{ section.settings.button_link }}{% endif %}" class="button-primary {% if template contains 'product' %} scrollTo {% endif %}">{{ section.settings.button_text }} <img src="{{ 'icon-button-arrow.svg' |file_url }}" alt="Icon Button Arrow" /></a>
+                {% endif %}
+                <!-- for product page  -->
+                {% if template contains 'product' and section.settings.guaranteed_text != blank %}
+                <div class="eq-secure-checkout">
+                  <p><svg width="10" height="12" viewBox="0 0 10 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0.503906 11.991V4.12135H2.19026V2.99711C2.19026 2.21952 2.46429 1.55669 3.01236 1.00862C3.56042 0.460556 4.22326 0.186523 5.00085 0.186523C5.77845 0.186523 6.44128 0.460556 6.98935 1.00862C7.53741 1.55669 7.81144 2.21952 7.81144 2.99711V4.12135H9.4978V11.991H0.503906ZM1.62814 10.8668H8.37356V5.24559H1.62814V10.8668ZM5.00085 9.18042C5.31002 9.18042 5.57468 9.07033 5.79484 8.85017C6.01501 8.63001 6.12509 8.36534 6.12509 8.05618C6.12509 7.74701 6.01501 7.48235 5.79484 7.26219C5.57468 7.04202 5.31002 6.93194 5.00085 6.93194C4.69169 6.93194 4.42702 7.04202 4.20686 7.26219C3.9867 7.48235 3.87662 7.74701 3.87662 8.05618C3.87662 8.36534 3.9867 8.63001 4.20686 8.85017C4.42702 9.07033 4.69169 9.18042 5.00085 9.18042ZM3.3145 4.12135H6.68721V2.99711C6.68721 2.52868 6.52326 2.13052 6.19535 1.80261C5.86745 1.47471 5.46928 1.31076 5.00085 1.31076C4.53242 1.31076 4.13425 1.47471 3.80635 1.80261C3.47845 2.13052 3.3145 2.52868 3.3145 2.99711V4.12135Z" fill="#002042"/>
+                    </svg>
+                     {{section.settings.guaranteed_text}}
+                    </p>
+                </div>
+                {% endif %}
+                <!-- for product page  -->
+                {% if template contains 'product' %}
+                <ul class="eq-payment-icon">
+                    {% if settings.visa_icon != blank %}
+                    <li><img src="{{ settings.visa_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                    {% endif %}
+                    {% if settings.shop_pay_icon != blank %}
+                    <li><img src="{{ settings.shop_pay_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                    {% endif %}
+                    {% if settings.paypal_icon != blank %}
+                    <li><img src="{{ settings.paypal_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                    {% endif %}
+                    {% if settings.mastercard_icon != blank %}
+                    <li><img src="{{ settings.mastercard_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                    {% endif %}
+                    {% if settings.discover_icon != blank %}
+                    <li><img src="{{ settings.discover_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                    {% endif %}
+                    {% if settings.diners_club_icon != blank %}
+                    <li><img src="{{ settings.diners_club_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                    {% endif %}
+                    {% if settings.apple_pay_icon != blank %}
+                    <li><img src="{{ settings.apple_pay_icon  | img_url: 'master' }}" alt="Payment Icon"></li>
+                    {% endif %}
+              </ul>
+              {% endif %}
+            </div>
+            <div class="eq-hero-banner__right">
+                <figure>
+                     {% if section.settings.pro_featured_image %} 
+                     <img data-src="{{ product.featured_image | img_url: 'master' }}" class="desc-image lazyload" alt="Banner" />
+                     {% else %}
+                    {% if product.metafields.image.main_desk_image != blank %}
+                      <img data-src="{{product.metafields.image.main_desk_image}}" class="desc-image lazyload" alt="Banner" />
+                      {% else %}
+                      <img data-src="{{ section.settings.desk_image | img_url: 'master' }}" class="desc-image lazyload" alt="Banner" />
+                      {% endif %}
+                    {% endif %}
+
+                    {% if section.settings.pro_featured_image %} 
+                    <img data-src="{{ product.featured_image | img_url: 'master' }}" class="mobile-image lazyload" alt="Banner" />
+                    {% else %}
+                      {% if product.metafields.image.main_mob_image != blank %}
+                      <img data-src="{{product.metafields.image.main_mob_image}}" class="mobile-image lazyload" alt="Banner" />
+                      {% else %}
+                      <img data-src="{{ product.featured_image | img_url: 'master' }}" class="mobile-image lazyload" alt="Banner" />
+                      {% endif %}
+                    {% endif %}
+                </figure>
+            </div>
+        </div>
+    </div>
+</section>
+{% endif %}
+<style>
+.ruk_rating_snippet .ruk-rating-snippet-count {
+    color: #333;
+    font-size: 17px !important;
+    position: relative;
+    bottom: 2px;
+    font-family: inherit;
+    line-height: 22px;
+    margin-left: 3px !important;
+    font-weight: 500 !important;
+}
+</style>
+{% schema %}
+{
+   "name":"EQ Product Footer Banner",
+   "settings":[
+      {
+        "type": "radio",
+        "id": "list-style",
+        "label": "Text List Style",
+        "options": [
+          {
+            "value": "bullet-point",
+            "label": "Bullet Points"
+          },
+          {
+            "value": "tick",
+            "label": "Ticks"
+          }
+        ],
+        "default": "bullet-point"
+      },
+      {
+        "type": "checkbox",
+        "id": "pro_featured_image",
+        "label": "Show Product Featured Image"
+      },
+      {
+        "type": "image_picker",
+        "id": "desk_image",
+        "label": "Desktop Image"
+      },
+      {
+        "type": "image_picker",
+        "id": "mob_image",
+        "label": "Mobile Image"
+      },
+      {
+        "type": "richtext",
+        "id": "review_line",
+        "label": "Review Line"
+      },
+      {
+        "type": "textarea",
+        "id": "subheading",
+        "label": "Subheading" 
+      },
+      {
+        "type": "text",
+        "id": "button_text",
+        "label": "Button Text",
+        "default": "Shop Now"
+      },
+      {
+        "type": "url",
+        "id": "button_link",
+        "label": "Button Link"
+      },
+      {
+        "type": "textarea",
+        "id": "guaranteed_text",
+        "label": "Guaranteed Text Mobile",
+        "default": "Guaranteed Secure Checkout"
+      }
+   ],
+   "blocks":[
+      {
+         "type":"cotton-comfort-product",
+         "name":"Cotton Comfort Feature",
+         "settings":[
+           {
+                "type": "richtext",
+                "id": "comfort_text",
+                "label": "Text"
+            }
+         ]
+      },
+      {
+        "type":"other-product",
+        "name":"Other Product Feature",
+        "settings":[
+          {
+               "type": "richtext",
+               "id": "other_text",
+               "label": "Text"
+           }
+        ]
+     },
+     {
+      "type":"skincare-ousehold",
+      "name":"Skincare Product Feature",
+      "settings":[
+        {
+             "type": "richtext",
+             "id": "other_text",
+             "label": "Text"
+         }
+      ]
+   },
+   {
+    "type":"bedding",
+    "name":"Bedding Product Feature",
+    "settings":[
+      {
+           "type": "richtext",
+           "id": "other_text",
+           "label": "Text"
+       }
+    ]
+ }
+   ],
+   "presets":[
+      {
+         "name":"EQ Product Footer Banner",
+         "settings":{
+            
+         } 
+      }
+   ]
+}
+{% endschema %}

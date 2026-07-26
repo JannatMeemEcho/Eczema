@@ -1,0 +1,407 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_AbCdNe": {
+      "type": "image-with-text",
+      "disabled": true,
+      "settings": {
+        "image_link": "",
+        "image_size": "0",
+        "image_position": "left",
+        "title": "Image with text",
+        "text": "<p>Advertise a sale! Or tell your shoppers something about yourself.</p>",
+        "button_label": "",
+        "button_link": "",
+        "url_style": "button_1",
+        "text_alignment": "center",
+        "color_bg": "#fbeae5",
+        "color_text": "#333333"
+      }
+    },
+    "main": {
+      "type": "page-sections-belmonds-template",
+      "blocks": {
+        "full_width_image_7YkMfc": {
+          "type": "full-width-image",
+          "settings": {
+            "image": "shopify://shop_images/3_1979fc28-8085-4a8f-8ce6-f3362c723fdb.jpg",
+            "color_overlay_background": "#ffffff",
+            "color_overlay_text": "#333333",
+            "overlay_title": "",
+            "overlay_text": "",
+            "overlay_url_text": "",
+            "overlay_url": "shopify://collections/cosi-care",
+            "overlay_url_style": "button_1",
+            "overlay_position_x": 50,
+            "overlay_position_y": 70
+          }
+        },
+        "richtext_3VFzQ7": {
+          "type": "richtext",
+          "settings": {
+            "title": "What Should Toddlers with Eczema Wear?",
+            "text": "<p>Toddlers with eczema need clothing that helps reduce irritation, overheating and scratching, especially at night when flare-ups can feel worse.</p><p>At ages 2–4, children are more mobile and independent, but their skin is still extremely delicate. Seams, synthetic fabrics, exposed elastic and chemical finishes can all trigger itching and discomfort.</p><p>The best clothes for toddlers with eczema are:</p><ul><li>Made from 100% breathable cotton (ideally organic)<br/></li><li>Free from harsh chemical treatments<br/></li><li>Designed with flat or soft seams<br/></li><li>Label-free or with easy-remove cotton labels<br/></li><li>Washable at 60°C to remove creams, bacteria and allergens<br/></li><li>Protective at night to reduce skin damage from scratching<br/></li></ul><p>In our March 2025 customer survey, over half of respondents reported sleep disruption linked to their skin condition, and 51.6% said clothing irritation worsened their symptoms. Choosing the right nightwear and base layers can make a meaningful difference.</p><p>Our toddler range (ages 2–4) is specifically designed to break the itch-scratch cycle. Featuring integrated scratch mittens, flat seams and 100% organic cotton, these garments are created to soothe irritation and help protect fragile skin while your child sleeps and plays.</p><p>For a full explanation of the best clothing for toddlers, see our below recommendations.</p>",
+            "richtext_background_colour": "#f2f2f2",
+            "richtext_text_colour": "#333333",
+            "align": "left"
+          }
+        },
+        "richtext_UnfFqd": {
+          "type": "richtext",
+          "settings": {
+            "title": "Navigate your child's eczema clothing minefield with ease!",
+            "text": "<p>For active 2-4 year olds, our all-in-one Scratch Mitten PJ prevents scratching with built-in mittens and easy back buttons for quick toilet visits. Or choose separates like the Scratch Mitten Body and Ankle Protect PJ bottoms. </p><h3>To make life easier we've broken our recommendations down into..</h3><ul><li><strong>night time essentials</strong> - if you buy one thing, get this.</li><li><strong>night time alternatives </strong>- great back ups or alternatives.</li><li><strong>other options or add ons</strong> - for greater flexibility and daytime solutions.</li></ul>",
+            "richtext_background_colour": "#ffffff",
+            "richtext_text_colour": "#0b1e4c",
+            "align": "center"
+          }
+        },
+        "image_with_text_dCCirC": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/C551.5-2.5yrs_71a2a02f-9e1b-495d-a4c6-7dfbdb211037.jpg",
+            "section_background_colour": "#f5f5f5",
+            "section_text_colour": "#333333",
+            "align": "left",
+            "title": "Save 40% on Starter packs",
+            "text": "<p>Each carefully curated pack consists of our recommended products by age, designed to make your life easier:</p><ul><li><a href=\"https://eczemaclothing.com/products/100-organic-cotton-eczema-baby-bundle-for-3-9-months-copy\" target=\"_blank\" title=\"https://eczemaclothing.com/products/100-organic-cotton-eczema-baby-bundle-for-3-9-months-copy\"><strong>1.5-2 years:</strong></a><strong> £68.95 - </strong>worth over £115, <strong>saving you £46!</strong></li><li><a href=\"https://eczemaclothing.com/products/100-organic-cotton-eczema-3-yrs-bundle?ose=false\" title=\"https://eczemaclothing.com/products/100-organic-cotton-eczema-3-yrs-bundle?ose=false\"><strong>3 years:</strong></a><strong> £70.91 </strong>- worth over £118, <strong>saving you over £47!</strong></li><li><a href=\"https://eczemaclothing.com/products/100-organic-cotton-eczema-4-yrs-bundle?ose=false\" title=\"4 years eczema clothing starter pack\"><strong>4 years:</strong></a><strong> £73.95</strong> - worth over £120, <strong>saving you over £50!</strong></li></ul><p><strong>Buy our Starter Eczema Packs for MASSIVE savings and convenience.</strong></p>",
+            "url_text": "SHOP 2-4 YEARS HERE",
+            "url": "shopify://collections/2-4-years",
+            "url_style": "button_1"
+          }
+        },
+        "collection_aiCDYc": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "title": "Shop ages 2-4y",
+            "link_text": "Shop now",
+            "collection": "2-4-years",
+            "show_vendor": false,
+            "enable_carousel": true,
+            "grid": 4,
+            "row_count": 1
+          }
+        }
+      },
+      "block_order": [
+        "full_width_image_7YkMfc",
+        "richtext_3VFzQ7",
+        "richtext_UnfFqd",
+        "image_with_text_dCCirC",
+        "collection_aiCDYc"
+      ],
+      "settings": {
+        "show_title": false
+      }
+    },
+    "promotional_images_section_TpzcgV": {
+      "type": "promotional-images-section",
+      "blocks": {
+        "image_qFWQbw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2-4y_Age_Range_Graphics_2026_2.png",
+            "image_link": "",
+            "layout": "image_after",
+            "color_background": "#ffffff",
+            "color_text": "#333333",
+            "title": "",
+            "offer": "",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_cayGmC": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2-4y_Age_Range_Graphics_2026_3.png",
+            "image_link": "",
+            "layout": "image_before",
+            "color_background": "#ffffff",
+            "color_text": "#333333",
+            "title": "",
+            "offer": "",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "image_qFWQbw",
+        "image_cayGmC"
+      ],
+      "settings": {}
+    },
+    "promotional_images_section_WggrWG": {
+      "type": "promotional-images-section",
+      "blocks": {
+        "image_YFFqTz": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2-4y_Age_Range_Graphics_2026_4.png",
+            "image_link": "shopify://collections/2-4-years",
+            "layout": "image_before",
+            "color_background": "#ffffff",
+            "color_text": "#333333",
+            "title": "",
+            "offer": "",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_EjREAd": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/REX8919.jpg",
+            "image_link": "",
+            "layout": "text_over_image",
+            "color_background": "#ffffff",
+            "color_text": "#333333",
+            "title": "Shop the collection",
+            "offer": "All 2-4y",
+            "url_text": "Shop All",
+            "url": "shopify://collections/2-4-years",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "image_YFFqTz",
+        "image_EjREAd"
+      ],
+      "settings": {}
+    },
+    "rich_text_KMPWit": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "title": "Save 40% on Starter Packs",
+        "text": "<p>Each carefully curated pack consists of our recommended products by age, designed to make your life easier:</p><ul><li><a href=\"https://eczemaclothing.com/products/starter-eczema-pack-for-1-5-2-5-years\" target=\"_blank\" title=\"https://eczemaclothing.com/products/starter-eczema-pack-for-1-5-2-5-years\"><strong>1.5-2 years:</strong></a><strong> £68.95 - </strong>worth over £115, <strong>saving you £46!</strong></li><li><a href=\"https://eczemaclothing.com/products/starter-eczema-pack-for-3-years\" target=\"_blank\" title=\"eczema starter pack for 3 year old\"><strong>3 years:</strong></a><strong> £70.91 </strong>- worth over £118, <strong>saving you over £47!</strong></li><li><a href=\"https://eczemaclothing.com/products/starter-eczema-pack-for-4-years\" target=\"_blank\" title=\"https://eczemaclothing.com/products/starter-eczema-pack-for-4-years\"><strong>4 years:</strong></a><strong> £73.95</strong> - worth over £120, <strong>saving you over £50!</strong></li></ul><p><strong>Buy our Starter Eczema Packs for MASSIVE savings and convenience.</strong></p>",
+        "button_label": "",
+        "button_link": "",
+        "section_url_style": "button_1",
+        "enlarge_text": false,
+        "full_width": false,
+        "color_bg": "#fafafa",
+        "color_title": "#333333",
+        "color_text": "#333333"
+      }
+    },
+    "featured_collection_wydMtq": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "title": "Shop Eczema Clothing for Kids Ages 2-4 Years",
+        "link_text": "Shop now",
+        "collection": "2-4-years",
+        "show_vendor": false,
+        "enable_carousel": true,
+        "grid": 4,
+        "row_count": 1
+      }
+    },
+    "eq_11_faq_CzVgUi": {
+      "type": "eq-11-faq",
+      "blocks": {
+        "faq_m8Dp44": {
+          "type": "faq",
+          "settings": {
+            "question": "What fabric is best for toddlers with eczema?",
+            "answer": "<p>The safest choice is 100% breathable cotton, ideally organic. Cotton helps regulate temperature, reduces friction and allows the skin to breathe. Synthetic fabrics can trap heat and moisture, increasing the risk of flare-ups.</p>"
+          }
+        },
+        "faq_pceEKd": {
+          "type": "faq",
+          "settings": {
+            "question": "Should toddlers with eczema wear cotton pyjamas?",
+            "answer": "<p>Yes. Soft cotton pyjamas without internal labels, harsh seams or exposed elastic can reduce night-time irritation and help minimise scratching during sleep.</p>"
+          }
+        },
+        "faq_9HhiwT": {
+          "type": "faq",
+          "settings": {
+            "question": "How can clothing help stop toddlers scratching at night?",
+            "answer": "<p>Specialist eczema nightwear may include integrated scratch mittens and enclosed feet. These features protect fragile skin and reduce damage caused by unconscious scratching.</p>"
+          }
+        },
+        "faq_6VNrBH": {
+          "type": "faq",
+          "settings": {
+            "question": "Is bamboo clothing good for toddler eczema?",
+            "answer": "<p>Bamboo can feel soft, but some bamboo fabrics cannot be washed at 60°C, which is often necessary to remove embedded creams and allergens. Always check wash guidance carefully.</p>"
+          }
+        },
+        "faq_NBLjkF": {
+          "type": "faq",
+          "settings": {
+            "question": "How often should eczema clothing be washed?",
+            "answer": "<p>Clothing worn with heavy creams or ointments should ideally be washed at 60°C to remove residue, bacteria and dust mites.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_m8Dp44",
+        "faq_pceEKd",
+        "faq_9HhiwT",
+        "faq_6VNrBH",
+        "faq_NBLjkF"
+      ],
+      "name": "EQ 11 Faq's",
+      "settings": {
+        "heading": "<b>Frequently</b> Asked Questions",
+        "text": "",
+        "btn_text": "Shop Eczema Clothing for Toddlers",
+        "btn_url": "shopify://collections/2-4-years"
+      }
+    },
+    "image_with_text_nATbgV": {
+      "type": "image-with-text",
+      "blocks": {
+        "logos_g9jnpr": {
+          "type": "logos",
+          "settings": {
+            "logo_image": "shopify://shop_images/main-logo.png"
+          }
+        }
+      },
+      "block_order": [
+        "logos_g9jnpr"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/3151---Product-Info-Graphics-2024_All-in-One.gif",
+        "image_link": "shopify://products/eczema-scratch-mitten-pj-1-4yrs",
+        "image_size": "0",
+        "image_position": "left",
+        "title": "Why our Cotton Comfort Range is so good?",
+        "text": "<p>A great product doesn’t happen by accident, it happens by design. And by saying no.</p><p>No to scratchy labels, no to irritating  seams, no to tight collars and cuffs, no to ties, Velcro, poppers or zips, no to chemicals and unethical production.</p><p>But YES! to certified organic cotton. Light enough to float over irritated skin yet strong enough to protect it, our clothing feels and looks good, even through those deep-clean hot washes.</p><p>Cotton. Simple, organic comfort. To help you look good, sleep better and, well, yes – feel human again.</p>",
+        "button_label": "",
+        "button_link": "",
+        "url_style": "button_1",
+        "text_alignment": "center",
+        "color_bg": "#f5f5f5",
+        "color_text": "#333333"
+      }
+    },
+    "image_with_text_DwATnF": {
+      "type": "image-with-text",
+      "settings": {
+        "image": "shopify://shop_images/best-fabric-icons_7c15deed-603a-416a-bb4b-35c14dfab7e5.jpg",
+        "image_link": "",
+        "image_size": "0",
+        "image_position": "right",
+        "title": "Best Fabric - 100% Organic Cotton",
+        "text": "<p>Fabric for itchy skin needs to be natural - with no manmade synthetics like elastane or polyester. It needs to be free of irritating chemicals and washable at 60 degrees to properly remove creams, dead skin and allergens like dust mites. </p><p>Organic Cotton fits the bill perfectly! This breathable sustainable fabric is light enough to float over burning skin yet strong enough to protect it. It looks good and lasts well.</p>",
+        "button_label": "",
+        "button_link": "",
+        "url_style": "button_1",
+        "text_alignment": "center",
+        "color_bg": "#f5f5f5",
+        "color_text": "#333333"
+      }
+    },
+    "eq_09_customer_review_EFwpLi": {
+      "type": "eq-09-customer-review",
+      "blocks": {
+        "review_kawfcC": {
+          "type": "review",
+          "settings": {
+            "reviewer_image": "shopify://shop_images/1.svg",
+            "reviewer_heading": "Excellent Product",
+            "reviewer_comment": "My son would always scratch his legs during the night but this top has completely stopped this  and have seen improvements already. Plus he absolutely loves wearing it.",
+            "reviewer_name": "Nine",
+            "reviewer_verified_text": "Verified Purchase"
+          }
+        },
+        "review_aX3DiX": {
+          "type": "review",
+          "settings": {
+            "reviewer_image": "shopify://shop_images/3.svg",
+            "reviewer_heading": "Essential",
+            "reviewer_comment": "These are essential for my son for sleeping. The flat seams are especially helpful and the quality is excellent.",
+            "reviewer_name": "Emma",
+            "reviewer_verified_text": "Verified Purchase"
+          }
+        },
+        "review_QyFFeU": {
+          "type": "review",
+          "settings": {
+            "reviewer_image": "shopify://shop_images/2.svg",
+            "reviewer_heading": "Life Saver",
+            "reviewer_comment": "This outfit has been nothing short of a miracle and life saver for both my self and my son.",
+            "reviewer_name": "Anonymous",
+            "reviewer_verified_text": "Verified Purchase"
+          }
+        }
+      },
+      "block_order": [
+        "review_kawfcC",
+        "review_aX3DiX",
+        "review_QyFFeU"
+      ],
+      "custom_css": [
+        ".our-customers-saying__payment-wrap,.shop-by-category__payment-wrap {display: none !important;}"
+      ],
+      "settings": {
+        "review_line": "<p>Rated <strong>4.64</strong> based on <strong>1,800+</strong> reviews</p>",
+        "heading": "What Our Customers Are Saying",
+        "text": "<p>Read the latest reviews from our happy customers.</p>",
+        "button_text": "shop now",
+        "button_link": "shopify://collections/2-4-years",
+        "guaranteed_text": "Guaranteed Secure Checkout"
+      }
+    },
+    "page_sections_belmonds_template_gUNaQ7": {
+      "type": "page-sections-belmonds-template",
+      "blocks": {
+        "image_with_text_FHNVPY": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/Copy_of_Laundry_Socials_24a7c4d0-cdca-44d2-a13c-2fc190e5a8bc.jpg",
+            "section_background_colour": "#f5f5f5",
+            "section_text_colour": "#333333",
+            "align": "left",
+            "title": "Itchy Skin Matters",
+            "text": "<p>We’re a hub of support and information for people with sensitive skin. Through our blog ’Itchy Skin Matters’ we aim to raise the voices of those who are often overlooked within the eczema community. You’ll also find our personal insights, top tips and expert advice on our website.  </p>",
+            "url_text": "Read More",
+            "url": "https://eczemaclothing.com/blogs/itchy-skin-matters",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_FHNVPY"
+      ],
+      "settings": {
+        "show_title": true
+      }
+    }
+  },
+  "order": [
+    "image_with_text_AbCdNe",
+    "main",
+    "promotional_images_section_TpzcgV",
+    "promotional_images_section_WggrWG",
+    "rich_text_KMPWit",
+    "featured_collection_wydMtq",
+    "eq_11_faq_CzVgUi",
+    "image_with_text_nATbgV",
+    "image_with_text_DwATnF",
+    "eq_09_customer_review_EFwpLi",
+    "page_sections_belmonds_template_gUNaQ7"
+  ]
+}

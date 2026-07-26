@@ -1,0 +1,279 @@
+{{ 'eq-subscribe.css' | asset_url | stylesheet_tag }}
+
+<section class="eq-subscribe">
+  <div class="cus-container">
+    <div class="eq-subscribe__wrap">
+      <h2>{{ section.settings.heading }}</h2>
+      <div class="title-desc">
+        <p>{{ section.settings.text }}</p>
+      </div>
+      <div class="eq-subscribe__form-wrap">
+        <form
+          id="email_signup"
+          class="klaviyo_gdpr_embed_QYZJnV  registration__form"
+          action="//manage.kmail-lists.com/subscriptions/subscribe"
+          method="GET"
+          target="_blank"
+          novalidate="novalidate"
+        >
+          <input type="hidden" name="g" value="QYZJnV">
+          <input type="hidden" name="$fields" value="$consent">
+          <div class="klaviyo_messages">
+            <div class="success_message" style="display:none;">
+              Thanks for Signing Up, please check your inbox
+            </div>
+            <div class="error_message" style="display:none;color:#ff0000;">Invalid email address</div>
+          </div>
+          <input type="hidden" id="contact_tags" name="contact[tags]" value="prospect,newsletter">
+          <div class="c-form-group">
+            <input type="text" placeholder="Name" id="full_name" class="c-form-control">
+          </div>
+          <div class="c-form-group">
+            <input type="email" id="k_id_email" name="email" placeholder="Your Email" class="c-form-control">
+          </div>
+          <div class="c-form-group">
+            <label class="c-form-label">Select the categories you would like updates from, or subscribe to all.</label>
+            <div class="c-form-group__wrap">
+              {% for block in section.blocks %}
+                {% if block.settings.blog_categories != '' %}
+                    <div class="c-group">
+                <input
+                  type="checkbox"
+                  name="interests[]"
+                  id="{{ block.settings.blog_categories }}_{{ forloop.index }}"
+                  class="c-form-control"
+                  value="{{ block.settings.blog_categories }}"
+                  checked
+                >
+                <label for="{{ block.settings.blog_categories }}_{{ forloop.index }}"><span class="icon-checkmark"></span> <i>{{ block.settings.blog_categories }}</i></label>
+              </div>
+                {% endif %}
+              {% endfor %}
+              {% comment %}
+              <div class="c-group">
+                <input
+                  type="checkbox"
+                  name="interests[]"
+                  id="Clothing_for_Eczema"
+                  class="c-form-control"
+                  value="Clothing for Eczema"
+                  checked
+                >
+                <label for="Clothing_for_Eczema"><span class="icon-checkmark"></span> <i>Clothing for Eczema</i></label>
+              </div>
+              <div class="c-group">
+                <input
+                  type="checkbox"
+                  name="interests[]"
+                  id="Lifestyle_Solutions"
+                  class="c-form-control"
+                  value="Lifestyle Solutions"
+                  checked
+                >
+                <label for="Lifestyle_Solutions"><span class="icon-checkmark"></span> <i>Lifestyle Solutions</i></label>
+              </div>
+              <div class="c-group">
+                <input
+                  type="checkbox"
+                  name="interests[]"
+                  id="Eczema_Mental_Health"
+                  class="c-form-control"
+                  value="Eczema & Mental Health"
+                  checked
+                >
+                <label for="Eczema_Mental_Health"
+                  ><span class="icon-checkmark"></span> <i>Eczema & Mental Health</i></label
+                >
+              </div>
+              <div class="c-group">
+                <input
+                  type="checkbox"
+                  name="interests[]"
+                  id="Skin_Conditions_Treatments"
+                  class="c-form-control"
+                  value="Skin Conditions & Treatments"
+                  checked
+                >
+                <label for="Skin_Conditions_Treatments"
+                  ><span class="icon-checkmark"></span> <i>Skin Conditions & Treatments</i></label
+                >
+              </div>
+              <div class="c-group">
+                <input
+                  type="checkbox"
+                  name="interests[]"
+                  id="Eczema_in_Kids_Babies"
+                  class="c-form-control"
+                  value="Eczema in Kids & Babies"
+                  checked
+                >
+                <label for="Eczema_in_Kids_Babies"
+                  ><span class="icon-checkmark"></span> <i>Eczema in Kids & Babies</i></label
+                >
+              </div>
+              <div class="c-group">
+                <input
+                  type="checkbox"
+                  name="interests[]"
+                  id="Eczema_Allergies"
+                  class="c-form-control"
+                  value="Eczema & Allergies"
+                  checked
+                >
+                <label for="Eczema_Allergies"><span class="icon-checkmark"></span> <i>Eczema & Allergies</i></label>
+              </div>
+              {% endcomment %}
+            </div>
+          </div>
+          <div class="c-form-group">
+            {% if section.settings.button_text != '' %}
+            <div class="subscribe__btn-wrap">
+              <button class="subscribe__btn" type="submit">{{ section.settings.button_text }}</button>
+            </div>
+        {% endif %}
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    document.getElementById('email_signup').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const emailInput = document.getElementById('k_id_email');
+      const emailAddress = emailInput.value.trim();
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      let fullName = document.getElementById('full_name').value;
+      if (!emailPattern.test(emailAddress)) {
+        document.querySelector('.error_message').style.display = 'block';
+        document.querySelector('.success_message').style.display = 'none';
+        emailInput.value = '';
+        return;
+      }
+
+      const selectedInterests = Array.from(document.querySelectorAll('input[name="interests[]"]:checked')).map(
+        (checkbox) => checkbox.value
+      );
+
+      const customProperties = {
+        "Source": 'Blog Page Newsletter',
+        'Full Name': fullName,
+        interests: selectedInterests,
+      }; 
+
+      const options = {
+        method: 'POST',
+        headers: {
+          revision: '2024-06-15',
+          'content-type': 'application/json',
+        },
+        body: JSON.stringify({
+          data: {
+            type: 'subscription',
+            attributes: {
+              profile: {
+                data: {
+                  type: 'profile',
+                  attributes: {
+                    email: emailAddress,
+                    properties: customProperties,
+                  },
+                },
+              },
+            },
+            relationships: {
+              list: {
+                data: {
+                  type: 'list',
+                  id: 'Tz7Vat',
+                },
+              },
+            },
+          },
+        }),
+      };
+
+      fetch('https://a.klaviyo.com/client/subscriptions/?company_id=VzaZH3', options)
+        .then((response) => {
+          if (response.ok) {
+            document.querySelector('.success_message').style.display = 'block';
+            document.querySelector('.error_message').style.display = 'none';
+            emailInput.value = '';
+            document.querySelectorAll('input[name="interests[]"]').forEach((cb) => (cb.checked = false));
+          } else {
+            throw new Error('Subscription failed');
+          }
+        })
+        .catch((error) => {
+          document.querySelector('.error_message').style.display = 'block';
+          document.querySelector('.success_message').style.display = 'none';
+          emailInput.value = '';
+          console.error(error);
+        });
+    });
+  });
+</script>
+<style>
+.success_message {
+    color: #008000;
+    font-weight: 600;
+    text-align: center;
+}
+.error_message{
+    color: #ff0000;
+    font-weight: 600;
+    text-align: center;
+}
+</style>
+{% schema %}
+{
+  "name": "EQ Subscribe",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Subscribe"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text",
+      "default": "for blog updates straight to your inbox"
+    },
+    {
+      "type": "textarea",
+      "id": "button_text",
+      "label": "Button Text",
+      "default": "subscribe"
+    }
+  ],
+  "blocks":[
+      {
+         "type":"blog-categories",
+         "name":"Blog Categories",
+         "settings":[
+            {
+                "type": "textarea",
+                "id": "blog_categories",
+                "label": "Blog Categories"
+            }
+         ]
+      }
+   ],
+  "presets": [
+    {
+      "name": "EQ Subscribe"
+    }
+  ]
+}
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

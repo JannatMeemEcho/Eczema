@@ -1,0 +1,33 @@
+
+{%  assign fl-collection-list = collection.metafields.custom.slider_collections.value %}
+{% if fl-collection-list != blank %}
+<div class="page-width fl-collection">
+  <div class="fl-collection-slider slick-carousel" >
+    {% for coll in fl-collection-list %}
+    <div class="fl-collection-slider-item {% if collection.handle == coll.handle  %}item-active {% endif %}">
+      <a class="fl-collection-url" href="{{ coll.url }}">
+        {% if coll.metafields.custom.collection_logo != blank %}
+        <div class="fl-collection-img">
+          <img class="fl-img" src="{{ coll.metafields.custom.collection_logo | img_url: '36x36' }}" loading="lazy">
+        </div>
+        {% else %}
+          <div class="fl-collection-img">
+          <img class="fl-img" src="https://cdn.shopify.com/s/files/1/0376/7258/3227/files/scarf-svgrepo-com_1.svg?v=1690788691" loading="lazy">
+        </div>
+        {% endif %}
+      {% if coll.metafields.custom.collection_name_show_on_collection_page != blank %}
+        <div class="fl-collection-title">
+          <p>{{ coll.metafields.custom.collection_name_show_on_collection_page }}</p>
+        </div>
+        {% else %}
+        <div class="fl-collection-title">
+          <p>{{ coll.title }}</p>
+        </div>
+        {% endif %}
+      </a>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}
+

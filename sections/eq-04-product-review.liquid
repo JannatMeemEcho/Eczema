@@ -1,0 +1,55 @@
+<!-- eq-img-content section start  -->
+{{ 'eq-img-content.css' | asset_url | stylesheet_tag }}
+
+<section class="eq-img-content" id="reviews-div">
+    <div class="cus-container">
+        <div class="eq-choose-us__title">
+            {% if section.settings.pre_heading != blank %}
+            <h4>{{ section.settings.pre_heading }}</h4>
+            {% endif %}
+            {% if section.settings.main_heading != blank %}
+                <h2>{{ section.settings.main_heading }}</h2>
+            {% endif %}
+        </div>
+        <div class="eq-img-content__wrap">
+            {% for block in section.blocks %}
+            {% render block %}
+          {% endfor %}
+      
+        </div> 
+    </div>
+</section>
+<!-- eq-img-content section END  -->
+
+{% schema %}
+{
+    "name":"EQ Review",
+    "settings":[
+    {
+        "type": "textarea",
+        "id": "main_heading",
+        "label": "Heading",
+        "default": "Here’s What Our Customers Are Saying"
+    },
+    {
+        "type": "textarea",
+        "id": "pre_heading",
+        "label": "Preheading",
+        "default": "Customer Reviews"
+    }
+    ],
+    "blocks":[
+        {
+        "type": "@app"
+      }
+    ],
+    "presets":[
+       {
+          "name":"EQ 04 Product Review",
+          "settings":{
+             
+          }
+       }
+    ]
+ }
+{% endschema %}

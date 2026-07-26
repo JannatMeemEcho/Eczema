@@ -1,0 +1,167 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page-sections-team-template",
+      "blocks": {
+        "richtext_4zjtaH": {
+          "type": "richtext",
+          "settings": {
+            "title": "Meet Our Team",
+            "text": "<p>At Eczema Clothing we are a small team who are extremely passionate about what we do. Most of us have either experienced eczema and other skin conditions ourselves, or have seen family members suffer with these, and understand the impact that they can have on us. Together, our aim is to provide you and your family with carefully designed clothing solutions to help alleviate discomfort, allowing you to live a happier life. </p>",
+            "richtext_background_colour": "#ffffff",
+            "richtext_text_colour": "#0b1e4c",
+            "align": "left"
+          }
+        },
+        "image_with_text_KiiqHW": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/jo-web.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Jo – Managing Director",
+            "text": "<p>Jo comes from a family of eczema and allergy sufferers and took over Cotton Comfort / Eczema Clothing in 2021, after spending 30 years in business and finance across a range of private, listed and charitable entities.  Jo is passionate about helping others and is also a Trustee of Ark Schools, one of the largest multi academy trusts in the UK.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_wVriX9": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/peter-web.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Peter – Director",
+            "text": "<p>Pete has spent most of his career working as a management consultant leading large scale projects and change programmes, including 2½ enjoyable years on the London Olympics. Pete’s focus is process efficiency and he now oversees our back office operations.  As someone who has suffered badly from eczema and allergies in the past (and feels guilty about having passed on the gene to his children!), Pete is delighted to be working with Cotton Comfort to help fellow sufferers.  When not at his desk, Pete can generally be found either on his bike as a fully signed-up MAMIL (‘middle-aged man in lycra’ – to which thankfully he’s not allergic!) or on/near water.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_CQmCzw": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/amy-web.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Amy – Company Advisor",
+            "text": "<p>Amy is an adviser to Eczema Clothing, working with Jo on strategy, marketing and business development. She also advises and invests in start-ups and venture capital funds designed for impact as well as helping social entrepreneurs and charities. She is passionate about the potential of doing good with business and loves the social mission Eczema Clothing has in supporting people with itchy skin. She too suffers from eczema flare ups, usually on her feet and ankles - so especially loves our socks!</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_4FpbmN": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/tanja-web.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Tanja – Sales Manager",
+            "text": "<p>Tanja has always worked in a sales environment. She loves reaching out to new people and identifying new growth opportunities. One of the reasons that Tanja enjoys working for Eczema Clothing is that we sell products that can truly make a difference to people’s lives and well-being. As a young child and throughout her teenage years, Tanja suffered from eczema. She still has dry and sensitive skin, but the eczema is under control, for now.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_HdQBaU": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/miranda-web.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Miranda – Content Creator",
+            "text": "<p>With a background as an actress and screenwriter, Miranda is passionate about using her creativity to make meaningful content and develop a community. Having had Eczema as a child and coming from a family with severe Eczema, Miranda understands that there’s no such thing as ‘just itchy skin.’ She is particularly passionate about raising awareness of the mental health impacts of skin conditions.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_Lpd6dX": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "right",
+            "image": "shopify://shop_images/ruth-web_07e7f578-1d79-46e8-b91c-645927fd5ff0.jpg",
+            "section_background_colour": "#ffffff",
+            "section_text_colour": "#0b1e4c",
+            "align": "left",
+            "title": "Ruth - Marketing & Customer Relations Manager",
+            "text": "<p>Ruth has a background in womenswear and is excited to now be part of a company that can offer the whole family clothing that makes a real difference. Ruth enjoys interacting with our customers as well as adding new products to our website ready to share with you all. As a parent of young children, Ruth understands the importance of a good night’s sleep, and is a big fan of our super soft children’s PJs. </p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_FNgagf": {
+          "type": "image-with-text",
+          "settings": {
+            "layout": "left",
+            "image": "shopify://shop_images/47b9dee2-03fb-4f7d-84ed-0f6a6ee0f664_png.png",
+            "section_background_colour": "#FFFFFF",
+            "section_text_colour": "#333333",
+            "align": "left",
+            "title": "Robyn - Digital Marketing Manager",
+            "text": "<p>Robyn has worked both for marketing agencies and in-house, but has always worked on E-commerce businesses. She loves data, hands on implementation of PPC and marketing campaigns and coming up with creative growth strategy. Robyn has young children, one of which suffered from severe eczema as a baby. Her husband also struggles with eczema. So she understands our mission in helping people find solutions to their eczema with specialist and organic cotton clothing.</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        },
+        "image_with_text_hieMmx": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "right",
+            "section_background_colour": "#FFFFFF",
+            "section_text_colour": "#333333",
+            "align": "left",
+            "title": "Francis -",
+            "text": "<p>Add a highlight from your story page</p>",
+            "url_text": "",
+            "url": "",
+            "url_style": "button_1"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_4zjtaH",
+        "image_with_text_KiiqHW",
+        "image_with_text_wVriX9",
+        "image_with_text_CQmCzw",
+        "image_with_text_4FpbmN",
+        "image_with_text_HdQBaU",
+        "image_with_text_Lpd6dX",
+        "image_with_text_FNgagf",
+        "image_with_text_hieMmx"
+      ],
+      "settings": {
+        "show_title": false
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
