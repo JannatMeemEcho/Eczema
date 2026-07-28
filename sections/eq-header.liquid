@@ -1,237 +1,248 @@
 {{ 'eq-announcement-bar.css' | asset_url | stylesheet_tag }}
-{% if section.settings.announcement-bar-text != '' %}
-<section class="announcement-bar">
+{% if section.settings['announcement-bar-text'] != '' %}
+  <section class="announcement-bar">
     <div class="cus-container">
-        <div class="announcement-bar__wrap">
-            {{ section.settings.announcement-bar-text }}
-        </div>
+      <div class="announcement-bar__wrap">
+        {{ section.settings['announcement-bar-text'] }}
+      </div>
     </div>
-</section>
+  </section>
 {% endif %}
-{% comment %}
-<section class="">
-    <div class="section-top-bar container">
-       <div class="cus-container">
-          <div class="page-width">
-             <div class="main-top">
-                <div class="top-left top-navv">
-                   <!-- MAIN MENU -->
-                   <ul class="top-bar-nav top-site ">
-                    {% for block in section.blocks %}
-                    {% for link in linklists[block.settings.top_linklist].links %}
-                      <li class=" top-nav">
-                         <a href="{{ link.url }}" class="top-link">{{ link.title }}</a>
-                      </li>
-                      {% endfor %}
-                    {% endfor %}  
-                   </ul>
-                </div>
-                 {% comment %}
-                <div class="top-right top-social">
-                   <ul>
-                      <li><a href="https://mobile.twitter.com/eczemaclothing1" target="_blank"><img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/files/twitterx.png?v=1692200473" height="25px" alt="twitter logo"></a></li>
-                      <li><a href="https://www.facebook.com/EczemaClothing/" target="_blank"><img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/files/fbIcon.png?v=1690279741" alt=""></a></li>
-                      <li><a href="https://www.linkedin.com/company/cotton-comfort-limited" target="_blank"><img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/files/LinkedinIcon.png?v=1690279741" alt=""></a></li>
-                      <li><a href="https://www.instagram.com/eczema_clothing/" target="_blank"><img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/files/InstagramIcon.png?v=1690279741" alt=""></a></li>
-                      <li><a href="https://www.tiktok.com/@eczemaclothing" target="_blank"><img src="https://cdn.shopify.com/s/files/1/0376/7258/3227/files/tiktoklogo1.png?v=1692203357" alt="" height="25px"></a></li>
-                   </ul>
-                </div>
-                {% endcomment %}
-             </div>
-          </div>
-       </div>
-    </div>
- </section>
-{% endcomment %}
+
 {{ 'eq-header.css' | asset_url | stylesheet_tag }}
 <header class="eq-header">
-    <div class="cus-container">
-        <div class="eq-header__wrap">
-            {% if section.settings.header_logo != blank %}
-            <figure class="eq-header__main-logo">
-                <a href="/"><img src="{{ section.settings.header_logo | img_url: 'master' }}" alt="Main Logo" /></a>
-            </figure>
-            {% endif %}
-            <div class="eq-header__right">
-                <nav class="eq-header__nav">
-                    <ul class="eq-header__nav-link">
-                        {% for link in linklists[section.settings.header_menu].links %}
-                        <li>
-                            <a href="{{link.url}}">{{link.title}}</a>
-                            {% if link.links != blank %}
-                            <svg width="25" height="19" viewBox="0 0 13 7" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M6.05559 6.44441C6.17827 6.56709 6.33938 6.62857 6.5 6.62857C6.66062 6.62857 6.82174 6.56709 6.94441 6.44441L11.9444 1.44447C12.19 1.19895 12.1898 0.80117 11.9444 0.555646C11.6989 0.310007 11.3011 0.310049 11.0556 0.555617L6.5 5.11118L1.94447 0.555646C1.94446 0.555636 1.94445 0.555626 1.94444 0.555617C1.69892 0.30997 1.30116 0.31023 1.05565 0.555588C0.810007 0.80107 0.810049 1.19887 1.05562 1.44444L6.05559 6.44441Z" fill="#0B1E4C" stroke="#0B1E4C" stroke-width="0.257143"></path>
-                            </svg>
-                            {% endif %}
-                            {% if link.links != blank %}
-                            <div class="eq-header__sub-menu">
-                                <button class="back-to-menu"><img src="{{ 'cw-back-arrow.svg' | file_url}}" alt="back Arrow"> {{link.title}}</button>
-                                {% comment %} <ul class="eq-header__sub-menu-list">
-                                   {% for child_link in link.links %} 
-                                    {% if link.child_link == blank %}{% endif %}
-                                    {% if child_link.title == 'Shop by Age' %}
-                                    {% else %}
-                                    <li>
-                                        <a href="{{ child_link.url }}">{{ child_link.title }}</a>
-                                    </li>
-                                    {% endif %}
-                                    {% if child_link.links != blank %}
-                                    <h4>{{child_link.title}}</h4>
-                                    {% for grandchild_link in child_link.links %}   
-                                    <li>
-                                        <a href="{{ grandchild_link.url }}">{{ grandchild_link.title }}</a>
-                                    </li>
-                                   {% endfor %}
-                                   {% endif %} 
-                                   {% endfor %} 
-                                </ul> 
-{% endcomment %}
-                             {% comment %} <ul class="eq-header__sub-menu-list">
-                                   {% for child_link in link.links %} 
-                                    {% if link.child_link == blank %}{% endif %}
-                                    {% if child_link.title == 'Shop by Age' %}
-                                    {% else %}
-                                    <li>
-                                        <a href="{{ child_link.url }}">{{ child_link.title }}</a>
-                                    </li>
-                                    {% endif %}
-                                    {% if child_link.links != blank %}
-                                    <h4>{{child_link.title}}</h4>
-                                    {% for grandchild_link in child_link.links %}   
-                                    <li>
-                                        <a href="{{ grandchild_link.url }}">{{ grandchild_link.title }}</a>
-                                    </li>
-                                   {% endfor %}
-                                   {% endif %} 
-                                   {% endfor %} 
-                                </ul>  
- {% endcomment %}
-                                <ul class="eq-header__sub-menu-list">
-                                  {% for childlink in link.links %}
-                                    <li class="">
-                                      {% if childlink.links != blank %}
-                                       <h4> {{ childlink.title }}</h4>
-                                        
-                                        
-                                            {% for sublink in childlink.links %}
-                                              {% assign count_links = count_links | plus: 1 %}
-                                              <li class="">
-                                                <a href="{{ sublink.url }}" class="">{{ sublink.title }}</a>
-                                              </li>
-                                            {% endfor %}
-                                         
-                                       
-                                      {% else %}
-                                        <a href="{{ childlink.url }}" class="">{{ childlink.title }}</a>
-                                      {% endif %}
-                                    </li>
-                                  {% endfor %}
-                                </ul>
-                               
+  <div class="cus-container">
+    <div class="eq-header__wrap">
+      {% if section.settings.header_logo != blank %}
+        <figure class="eq-header__main-logo">
+          <a href="/"><img src="{{ section.settings.header_logo | img_url: 'master' }}" alt="Main Logo" /></a>
+        </figure>
+      {% endif %}
+      <nav class="eq-header__nav">
+        <ul class="eq-header__nav-link">
+          {% for link in linklists[section.settings.header_menu].links %}
+            <li class="eq-header__nav-link-item {% if link.links != blank %}has-dropdown{% endif %}">
+              <a href="{{link.url}}">{{ link.title }}</a>
+              {% if link.links != blank %}
+                <svg width="25" height="19" viewBox="0 0 13 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M6.05559 6.44441C6.17827 6.56709 6.33938 6.62857 6.5 6.62857C6.66062 6.62857 6.82174 6.56709 6.94441 6.44441L11.9444 1.44447C12.19 1.19895 12.1898 0.80117 11.9444 0.555646C11.6989 0.310007 11.3011 0.310049 11.0556 0.555617L6.5 5.11118L1.94447 0.555646C1.94446 0.555636 1.94445 0.555626 1.94444 0.555617C1.69892 0.30997 1.30116 0.31023 1.05565 0.555588C0.810007 0.80107 0.810049 1.19887 1.05562 1.44444L6.05559 6.44441Z" fill="#0B1E4C" stroke="#0B1E4C" stroke-width="0.257143"></path>
+                </svg>
+              {% endif %}
+
+              {% if link.links != blank %}
+                <div class="eq-header__sub-menu mega-menu-container">
+                  <button class="back-to-menu">
+                    <svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M5.09126 9.17807C4.92139 9.34793 4.83627 9.57101 4.83627 9.79341C4.83627 10.0158 4.92139 10.2389 5.09126 10.4087L12.0143 17.3318C12.3542 17.6719 12.905 17.6716 13.2449 17.3318C13.585 16.9919 13.585 16.4411 13.245 16.1012L6.93727 9.79341L13.2449 3.48575C13.2449 3.48574 13.2449 3.48576 13.2449 3.48575C13.5851 3.1458 13.5847 2.59501 13.245 2.25508C12.9051 1.91495 12.3543 1.91501 12.0143 2.25503L5.09126 9.17807Z" fill="currentColor"/>
+                      <path d="M13.2449 3.48575L6.93727 9.79341L13.245 16.1012C13.585 16.4411 13.585 16.9919 13.2449 17.3318C12.905 17.6716 12.3542 17.6719 12.0143 17.3318L5.09126 10.4087C4.92139 10.2389 4.83627 10.0158 4.83627 9.79341C4.83627 9.57101 4.92139 9.34793 5.09126 9.17807L12.0143 2.25503C12.3543 1.91501 12.9051 1.91495 13.245 2.25508C13.5847 2.59501 13.5851 3.1458 13.2449 3.48575ZM13.2449 3.48575C13.2449 3.48574 13.2449 3.48576 13.2449 3.48575Z" stroke="currentColor" stroke-width="0.356044"/>
+                    </svg>
+
+                    {% comment %} <img src="{{ 'cw-back-arrow.svg' | file_url}}" height="" width="" alt="back Arrow"> {% endcomment %}
+                    {{ link.title }}
+                  </button>
+
+                  <div class="cus-container mega-menu-inner">
+                    <!-- Column 1 & 2: Navigation Links -->
+                    <div class="mega-menu__columns">
+                      {% for childlink in link.links %}
+                        <div class="mega-menu__column">
+                          <h4 class="mega-menu__title">{{ childlink.title }}</h4>
+                          {% if childlink.links != blank %}
+                            <ul class="eq-header__sub-menu-list">
+                              {% for sublink in childlink.links %}
+                                {%- assign sublink_title_downcase = sublink.title | downcase -%}
+                                <li class="{% if sublink_title_downcase == 'shop all' %}nav-shop-all{% endif %}">
+                                  <a href="{{ sublink.url }}">{{ sublink.title }}</a>
+                                </li>
+                              {% endfor %}
+                            </ul>
+                          {% endif %}
+                        </div>
+                      {% endfor %}
+                    </div>
+
+                    <!-- Column 3: Featured Best Sellers Block (Desktop Design) -->
+                    {% assign featured_collection = collections[section.settings.mega_menu_collection] %}
+                    {% if featured_collection != blank %}
+                      <div class="mega-menu__featured">
+                        <div class="mega-menu__featured-header">
+                          <h3>Best Sellers</h3>
+                          <a href="{{ featured_collection.url }}" class="view-all-link">View All &rarr;</a>
+                        </div>
+                        <div class="mega-menu__products-grid">
+                          {% for product in featured_collection.products limit: 4 %}
+                            <div class="mega-menu__product-card">
+                              <a href="{{ product.url }}" class="mega-menu__product-image">
+                                <img
+                                  src="{{ product.featured_image | img_url: '300x' }}"
+                                  height=""
+                                  width=""
+                                  alt="{{ product.title | escape }}"
+                                  loading="lazy"
+                                >
+                              </a>
+                              <h5 class="mega-menu__product-title">
+                                <a href="{{ product.url }}">{{ product.title }}</a>
+                              </h5>
+                              <div class="mega-menu__product-price">
+                                {{ product.price | money }}
+                              </div>
                             </div>
-                            {% endif %}
-                        </li>
-                        {% endfor %}
-                    </ul>
-                    {% if section.settings.sale_label != '' %}
-                    <a href="{{ section.settings.sale_url }}" class="button__sale">{{section.settings.sale_label}}</a>
+                          {% endfor %}
+                        </div>
+                      </div>
                     {% endif %}
-                </nav>
-                <div class="eq-header__account-wrap">
-                    <div class="eq-header__account eq-header__search-icon">
-                        <a href="/search"><img src="{{ 'icon-search.svg' | file_url }}" alt="Icon Search" /></a>
-                    </div>
-                    <div class="eq-header__account eq-header__cart-icon js-eq-cart-icon">
-                        <a href="jacascript:;"><img src="{{ 'icon-cart.svg' | file_url }}" alt="Icon Cart" /></a>
-                    </div>
-                    <div class="eq-header__account eq-header__menu-icon js-header-humberger">
-                        <a href="javascript:void(0)"><img src="{{ 'icon-menu.svg' | file_url }}" alt="Icon Menu" /></a>
-                    </div>
+                  </div>
                 </div>
-            </div>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+        {% if section.settings.sale_label != '' %}
+          <div class="eq-header__nav-link-item">
+            <a href="{{ section.settings.sale_url }}" class="button__sale">
+              {{- section.settings.sale_label }}
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9.72034 1.3335H12.0337C13.2748 1.3335 13.8954 1.3335 14.2809 1.71906C14.6665 2.10462 14.6665 2.72518 14.6665 3.96628V6.27966C14.6665 7.08676 14.6665 7.49036 14.5162 7.85323C14.3659 8.2161 14.0805 8.50143 13.5098 9.07216L9.88973 12.6922C8.5733 14.0086 7.91517 14.6668 7.09724 14.6668C6.2793 14.6668 5.62117 14.0086 4.30477 12.6922L3.30777 11.6952C1.99137 10.3788 1.33317 9.7207 1.33317 8.90276C1.33317 8.08483 1.99137 7.4267 3.30777 6.11027L6.92784 2.49018C7.49857 1.91947 7.7839 1.63411 8.14677 1.4838C8.50964 1.3335 8.91324 1.3335 9.72034 1.3335Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M10.8745 4.92367H11.0412M10.7078 4.92367C10.7078 5.10776 10.8571 5.257 11.0412 5.257C11.2253 5.257 11.3745 5.10776 11.3745 4.92367C11.3745 4.73957 11.2253 4.59033 11.0412 4.59033C10.8571 4.59033 10.7078 4.73957 10.7078 4.92367Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        {% endif %}
+      </nav>
+      <div class="eq-header__account-wrap">
+        <div class="eq-header__account eq-header__search-icon">
+          <a href="/search"><img src="{{ 'icon-search.svg' | file_url }}" alt="Icon Search" /></a>
         </div>
+        <div class="eq-header__account eq-header__cart-icon js-eq-cart-icon">
+          <a href="javascript:;"><img src="{{ 'icon-cart.svg' | file_url }}" alt="Icon Cart" /></a>
+        </div>
+        <div class="eq-header__account eq-header__menu-icon js-header-humberger">
+          <a href="javascript:void(0)"><img src="{{ 'icon-menu.svg' | file_url }}" alt="Icon Menu" /></a>
+        </div>
+      </div>
+      {% comment %}
+        <div class="eq-header__right">
+
+        </div>
+      {% endcomment %}
     </div>
+  </div>
 </header>
 
 {% if section.settings.enable_sticky_nav %}
-<style>
-:root {
-    --sticky-header-offset: 130px;
-    --sticky-header-offset-vw: 12vw;
-    --sticky-header-eq-cart-overlay-z-index: 12;
-}
-#shopify-section-{{ section.id }} {
-    position: sticky;
-    top: 0;
-    z-index: 12;
-    background-color: #ffffff;
-    transition: top 0.3s ease-in-out;
-}
-.eq-side-cart {
-    z-index: 13 !important;
-}
-</style>
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-    const headerSection = document.getElementById('shopify-section-{{ section.id }}');
-    if (!headerSection) return;
-    
-    const announcementBar = headerSection.querySelector('.announcement-bar');
-    let lastScrollTop = 0;
-    
-    function updateVisibleTop(isScrollingDown, announcementHeight) {
-        if (isScrollingDown) {
-            headerSection.style.top = '-' + announcementHeight + 'px';
-            document.documentElement.style.setProperty('--header-visible-top', (headerSection.offsetHeight - announcementHeight) + 'px');
-        } else {
-            headerSection.style.top = '0';
-            document.documentElement.style.setProperty('--header-visible-top', headerSection.offsetHeight + 'px');
-        }
+  <style>
+    :root {
+        --sticky-header-offset: 130px;
+        --sticky-header-offset-vw: 12vw;
+        --sticky-header-eq-cart-overlay-z-index: 12;
     }
-    document.documentElement.style.setProperty('--header-visible-top', headerSection.offsetHeight + 'px');
-    if (announcementBar) {
-        window.addEventListener('scroll', function() {
+    #shopify-section-{{ section.id }} {
+        position: sticky;
+        top: 0;
+        z-index: 12;
+        background-color: #ffffff;
+        transition: top 0.3s ease-in-out;
+    }
+    .eq-side-cart {
+        z-index: 13 !important;
+    }
+  </style>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const dropdownItems = document.querySelectorAll('.eq-header__nav-link > li.has-dropdown');
+      let leaveTimeout;
+
+      dropdownItems.forEach((item) => {
+        item.addEventListener('mouseenter', function () {
+          console.log('enter----------1');
+          // Only run desktop hover-delay logic on screens wider than 991px
+          if (window.innerWidth > 991) {
+            clearTimeout(leaveTimeout); // Clear any pending close timer
+            dropdownItems.forEach((el) => el.classList.remove('is-hovered')); // Close other active menus immediately
+            this.classList.add('is-hovered'); // Keep current menu open
+          }
+        });
+
+        item.addEventListener('mouseleave', function () {
+          if (window.innerWidth > 991) {
+            // Set a 300ms delay before closing the menu
+            leaveTimeout = setTimeout(() => {
+              console.log('closing----------1');
+              this.classList.remove('is-hovered');
+            }, 500);
+          }
+        });
+      });
+
+      const headerSection = document.getElementById('shopify-section-{{ section.id }}');
+      if (!headerSection) return;
+
+      const announcementBar = headerSection.querySelector('.announcement-bar');
+      let lastScrollTop = 0;
+
+      function updateVisibleTop(isScrollingDown, announcementHeight) {
+        if (isScrollingDown) {
+          headerSection.style.top = '-' + announcementHeight + 'px';
+          document.documentElement.style.setProperty(
+            '--header-visible-top',
+            headerSection.offsetHeight - announcementHeight + 'px'
+          );
+        } else {
+          headerSection.style.top = '0';
+          document.documentElement.style.setProperty('--header-visible-top', headerSection.offsetHeight + 'px');
+        }
+      }
+      document.documentElement.style.setProperty('--header-visible-top', headerSection.offsetHeight + 'px');
+      if (announcementBar) {
+        window.addEventListener(
+          'scroll',
+          function () {
             let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
             let announcementHeight = announcementBar.offsetHeight;
-            
+
             if (scrollTop > lastScrollTop && scrollTop > announcementHeight) {
-                updateVisibleTop(true, announcementHeight);
+              updateVisibleTop(true, announcementHeight);
             } else {
-                updateVisibleTop(false, announcementHeight);
+              updateVisibleTop(false, announcementHeight);
             }
             lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
-        }, { passive: true });
-        
-        window.addEventListener('resize', function() {
+          },
+          { passive: true }
+        );
+
+        window.addEventListener(
+          'resize',
+          function () {
             let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
             let announcementHeight = announcementBar.offsetHeight;
-            
+
             if (scrollTop > lastScrollTop && scrollTop > announcementHeight) {
-                updateVisibleTop(true, announcementHeight);
+              updateVisibleTop(true, announcementHeight);
             } else {
-                updateVisibleTop(false, announcementHeight);
+              updateVisibleTop(false, announcementHeight);
             }
-        }, { passive: true });
-    } else {
-        window.addEventListener('resize', function() {
+          },
+          { passive: true }
+        );
+      } else {
+        window.addEventListener(
+          'resize',
+          function () {
             document.documentElement.style.setProperty('--header-visible-top', headerSection.offsetHeight + 'px');
-        }, { passive: true });
-    }
-});
-</script>
+          },
+          { passive: true }
+        );
+      }
+    });
+  </script>
 {% endif %}
 
 <style>
-    a.swym-wishlist {
-      display: none;
-  }
-    .header-cart__count {
-      left: 26%;
-      top: 47%;
-    }
-  a.fl-mobile-logo {
-      display: none;
-  }
+  /* --- Existing Base Styles --- */
+  a.swym-wishlist { display: none; }
+  .header-cart__count { left: 26%; top: 47%; }
+  a.fl-mobile-logo { display: none; }
   a.sale-text {
       color: #DC2626 !important;
       font-size: 16px;
@@ -240,329 +251,339 @@ document.addEventListener('DOMContentLoaded', function() {
       line-height: normal;
       text-decoration-line: underline !important;
   }
-   .main-top {
-      display: flex;
-    justify-content: space-between;
-    
+  .main-top { display: flex; justify-content: space-between; }
+  .top-social { width: 30%; }
+  .top-navv { width: 100%; }
+  .align-right { float: right; }
+  .top-social ul { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
+  .announcement-bar__content.container { padding-top: 10px; padding-bottom: 10px; }
+  .show-mobile { display: none; }
+  ul.top-bar-nav { display: flex; flex-direction: row; gap: 0; }
+  ul.top-bar-nav li.top-nav { padding: 0 6px; }
+  ul.top-bar-nav li a { font-family: Quicksand; font-size: 13px; font-weight:500; text-decoration: none; line-height: normal; }
+  ul.top-bar-nav li:nth-child(3) { padding-right: 0 !important; }
+  .announcement-bar.show-desktop a.announcement-bar__content {
+    color: #FFF; font-family: Quicksand; font-size: 14px; font-weight: 500; line-height: normal; text-decoration: none; text-align: center; text-transform: uppercase;
   }
-    .top-social {
-      width: 30%;
-  }  
-    .top-navv {
+  .announcement-bar.show-desktop {
+    display: flex; height: 50px; padding: 10px 40px; justify-content: space-between; align-items: center; flex-shrink: 0; background: #0B1E4D;
+  }
+  .storeFeatures { border-top: 1px solid #E5E7EB; padding: 10px 12px; }
+  .storeFeatures ul { text-align: center; line-height: 0; }
+  .storeFeatures ul li { color: #2E2E2E; font-size: 12px; font-style: normal; font-weight: 600; line-height: normal; display: inline-block; max-width: 250px; width: 100%; }
+  .storeFeatures ul li img { vertical-align: middle; margin-right: 12px; }
+  .mb-burg { display: flex; gap: 8px; }
+  .top-social ul li { height: 25px; }
+  .sale_page_div { margin-right: 24px; }
+  .utils__item.customer-account { margin: 0 16px; }
+
+  /* --- DESKTOP MEGA MENU STYLES --- */
+  @media screen and (min-width: 992px) {
+    .eq-header {
+      position: relative;
+    }
+
+    .eq-header__nav-link > li.has-dropdown {
+      position: static; /* Allows menu to take full container width */
+    }
+
+    .eq-header__sub-menu.mega-menu-container {
+      position: absolute;
+      top: 100%;
+      left: 0;
       width: 100%;
-  }
-  
-    .align-right{
-      float: right;
+      background: #ffffff;
+      box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.08);
+      border-top: 1px solid #E5E7EB;
+      padding: 24px 0;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.25s ease-in-out;
+      z-index: 99;
+      display: block !important;
     }
-  
-  .top-social ul {
+    /* Hide sub-menu by default */
+    .eq-header__sub-menu.mega-menu-container {
+      transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out !important;
+    }
+
+    /* Show menu when JS adds .is-hovered class */
+    .eq-header__nav-link > li.has-dropdown.is-hovered .eq-header__sub-menu.mega-menu-container {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: all
+    }
+    .eq-header__nav-link > li:hover .eq-header__sub-menu.mega-menu-container {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .mega-menu-inner {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 30px;
+      align-items: start;
+    }
+    .mega-menu__column{
+        display: flex;
+        flex-direction: column;
+        padding: 12px 0 8px;
+        gap: 12px;
+        color: var(--color-primary);
+    }
+    .mega-menu__columns {
       display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      justify-content: flex-end;
-  }
-  
-    .announcement-bar__content.container {
-      padding-top: 10px;
-      padding-bottom: 10px;
-  }
-    .show-mobile {
-      display: none;
-  }
-  ul.top-bar-nav {
-    display: -webkit-box;
-    display: -ms-flexbox;
-    display: flex;
-    -webkit-box-orient: horizontal;
-    -webkit-box-direction: normal;
-    -ms-flex-direction: row;
-    flex-direction: row;
-    gap: 0;
-  }
-  ul.top-bar-nav li.top-nav {
-      padding: 0 6px;
-  }
-  ul.top-bar-nav li a {
-    font-family: Quicksand;
-    font-size: 13px;
-    font-weight:500;
-    text-decoration: none;
-    line-height: normal;
-  }
-  ul.top-bar-nav li:nth-child(3) {
-    padding-right: 0 !important;
-  }
-   .announcement-bar.show-desktop a.announcement-bar__content {
-    color: #FFF;
-    font-family: Quicksand;
-    font-size: 14px;
-    font-weight: 500;
-    line-height: normal;
-    text-decoration: none;
-    text-align: center;
-      text-transform: uppercase;
-  }
-  
-    .announcement-bar.show-desktop {
-    display: flex;
-  /*   width: 1440px; */
-    height: 50px;
-    padding: 10px 40px;
-    justify-content: space-between;
-    align-items: center;
-    flex-shrink: 0;
-    background: #0B1E4D;
-  }
-  
-    /* storeFeatures */
-  .storeFeatures {
-    border-top: 1px solid #E5E7EB;
-    padding: 10px 12px;
-  }
-  .storeFeatures ul {
-    text-align: center;
-    line-height: 0;
-  }
-  .storeFeatures ul li {
-    color: #2E2E2E;
-    font-size: 12px;
-    font-style: normal;
-    font-weight: 600;
-    line-height: normal;
-    display: inline-block;
-    max-width: 250px;
-    width: 100%;
-  }
-  .storeFeatures ul li img {
-    vertical-align: middle;
-    margin-right: 12px;
-  }
-    .mb-burg {
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .mega-menu__title {
+      margin: 0 !important;
+      color: #757575 !important;
+    }
+
+    .eq-header__sub-menu-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
       display: flex;
-      gap: 8px;
-  }
-   
-    .top-social ul li {
-      height: 25px;
-  }
-    .sale_page_div {
-    margin-right: 24px;
-  }
-    .utils__item.customer-account {
-    margin: 0 16px;
-  }
-  @media(max-width:768px){
-  
-      .storeFeatures {
-      background-color: #0B1E4D;
-  }
-   
-    .storeFeatures ul li {
-      color: #fff;
-  }
-        .main-top {
-      padding-left: 20px;
-      padding-right: 20px;
-  }
-   
-    .storeFeatures ul li img {
-    filter: brightness(1000%) saturate(0%);
-  }
-    .announcement-bar.show-mobile a {
-    font-size: 12px;
-    text-transform: uppercase;
-  }
-   
-  }  
-  @media(max-width:600px){
-  .utils__item.customer-account {
-      margin: 0 8px;
-  }
-    .storeFeatures ul li {
-      max-width: none;
-      width: auto;
-  }
-     .storeFeatures ul {
-      display: flex;
-      width: 631px !important;
-      gap: 10px;
-  }
-    .sale_page_div {
-      margin-right: 12px;
-  }
-    a.sale-text {
-      font-size: 14px;
-  }
-    {% comment %} .section-top-bar{
-      display:none;
-    } {% endcomment %}
-    .header-cart__count {
-    left: 20px;
-    top: 6px;
-    font-size: 12px;
-    background: rgba(11, 30, 77, 0.20);
-    border-radius: 5px;
-    font-weight:600;
-  }
-  
-    .show-mobile {
-      display: block;
-  }
-     .show-desktop {
-      display: none !important;
-  }
-  
-    .show-mobile .announcement-bar__content.container {
-      background: #000;
-      color: #fff;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .eq-header__sub-menu-list li {
+      padding: 6px 0;
+      margin-bottom: 0;
+
+    }
+
+    .eq-header__sub-menu-list li a {
       font-weight: 500;
-  }
-    .utils.mb-space {
-      padding-top: 20px;
-      padding-bottom: 20px;
-  }
-    .utils__item svg {
-    max-width: 24px;
-  }
-  }
-   @media only screen and (min-width: 940px){
-  .settings-close-bar--left {
-      top: 18px;
-      background: #fff;
-    border: 2px solid;
-  }
-     .center-dk{
-       text-align:center;
-     }
+        font-size: 16px;
+        line-height: 20px;
+        letter-spacing: 0%;
+        vertical-align: middle;
+        color: #0B1E4C;
+        text-decoration: none;
+        transition: color 0.2s ease;
     }
-  @media(max-width:940px){
-     .fl-desktop-logo {
-      display: none !important;
-  }  
-      a.fl-mobile-logo {
-      display: block;
-  }
-  }
-  @media(max-width:1013px){
-     .storeFeatures ul {
+
+    .eq-header__sub-menu-list li a:hover {
+      color: #0B1E4D;
+      font-weight: 600;
+    }
+    .nav-shop-all a{
+        font-weight: 700 !important;
+    }
+    /* Featured Products (Best Sellers) */
+    .mega-menu__featured-header {
       display: flex;
-      width: 780px;
-  }
-      .storeFeatures {
-          overflow-y: scroll;
-  }
-  
-  }
-  @media(max-width: 575px){
-    ul.top-bar-nav {
-      -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
       justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .mega-menu__featured-header h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #0B1E4D;
+      margin: 0;
+    }
+
+    .mega-menu__featured-header .view-all-link {
+      font-size: 14px;
+      color: #0B1E4D;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .mega-menu__products-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .mega-menu__product-card {
+      text-align: left;
+    }
+
+    .mega-menu__product-image img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .mega-menu__product-title {
+      font-size: 13px;
+      margin: 8px 0 4px;
+      line-height: 1.3;
+      font-weight: 600;
+    }
+
+    .mega-menu__product-title a {
+      color: #0B1E4D;
+      text-decoration: none;
+    }
+
+    .mega-menu__product-price {
+      font-size: 13px;
+      font-weight: 700;
+      color: #0B1E4D;
+    }
+
+    .back-to-menu {
+      display: none;
     }
   }
-    
-    
+
+  /* --- Mobile Layout Adjustments --- */
+  @media(max-width:991px){
+    .mega-menu-inner {
+      display: block;
+    }
+    .mega-menu__featured {
+      display: none; /* Hides product cards on mobile drawer */
+    }
+  }
+
+  @media(max-width:768px){
+    .storeFeatures { background-color: #0B1E4D; }
+    .storeFeatures ul li { color: #fff; }
+    .main-top { padding-left: 20px; padding-right: 20px; }
+    .storeFeatures ul li img { filter: brightness(1000%) saturate(0%); }
+    .announcement-bar.show-mobile a { font-size: 12px; text-transform: uppercase; }
+  }
+
+  @media(max-width:600px){
+    .utils__item.customer-account { margin: 0 8px; }
+    .storeFeatures ul li { max-width: none; width: auto; }
+    .storeFeatures ul { display: flex; width: 631px !important; gap: 10px; }
+    .sale_page_div { margin-right: 12px; }
+    a.sale-text { font-size: 14px; }
+    .header-cart__count {
+      left: 20px; top: 6px; font-size: 12px; background: rgba(11, 30, 77, 0.20); border-radius: 5px; font-weight:600;
+    }
+    .show-mobile { display: block; }
+    .show-desktop { display: none !important; }
+    .show-mobile .announcement-bar__content.container { background: #000; color: #fff; font-weight: 500; }
+    .utils.mb-space { padding-top: 20px; padding-bottom: 20px; }
+    .utils__item svg { max-width: 24px; }
+  }
+
+  @media only screen and (min-width: 940px){
+    .settings-close-bar--left { top: 18px; background: #fff; border: 2px solid; }
+    .center-dk { text-align:center; }
+  }
+
+  @media(max-width:940px){
+    .fl-desktop-logo { display: none !important; }
+    a.fl-mobile-logo { display: block; }
+  }
+
+  @media(max-width:1013px){
+    .storeFeatures ul { display: flex; width: 780px; }
+    .storeFeatures { overflow-y: scroll; }
+  }
+
+  @media(max-width: 575px){
+    ul.top-bar-nav { justify-content: space-between; }
+  }
+
   {% for block in section.blocks %}
   .section-top-bar {
-      background-color: {{ block.settings.top-bg-color }};
+     background-color: {{ block.settings.top-bg-color }};
      padding-top: 6px;
-    padding-bottom: 6px;
-  } 
+     padding-bottom: 6px;
+  }
   ul.top-bar-nav li a {
     color: {{ block.settings.top-text-color }};
   }
   {% endfor %}
-  
-  
-    
-  </style>
-  
-
+</style>
 {% schema %}
 {
-    "name":"CW Header",
-    "settings":[
-       {
-          "type":"header",
-          "content":"Announcement Bar"
-       },
-       {
-          "type":"richtext",
-          "id":"announcement-bar-text",
-          "label":"Announcement Bar"
-       },
-       {
-          "type":"image_picker",
-          "id":"header_logo",
-          "label":"Header Logo"
-       },
-       {
-          "type":"link_list",
-          "id":"header_menu",
-          "label":"Menu"
-       },
-       {
-          "type":"text",
-          "id":"sale_label",
-          "label":"Sale Label"
-       },
-       {
-          "type":"url",
-          "id":"sale_url",
-          "label":"Select Sale Page"
-       },
-       {
-          "type":"checkbox",
-          "id":"enable_sticky_nav",
-          "label":"Enable sticky navigation",
-          "default": false
-       }
-    ],
-    "blocks":[
-       {
-          "type":"privacy-menu",
-          "name":"Privacy Menu",
-          "limit": 1,
-          "settings":[
-             {
-                "type":"header",
-                "content":"Privacy Menu"
-             },
-             {
-                "type":"checkbox",
-                "id":"show-top-bar",
-                "default":true,
-                "label":"Show Top Bar"
-             },
-             {
-                "type":"header",
-                "content":"Navigation"
-             },
-             {
-                "type":"link_list",
-                "id":"top_linklist",
-                "label":"Menu"
-             },
-             {
-                "type":"header",
-                "content":"color"
-             },
-             {
-                "type":"color",
-                "id":"top-bg-color",
-                "label":"Background Color",
-                "default":"#000"
-             },
-             {
-                "type":"color",
-                "id":"top-text-color",
-                "label":"Text Color",
-                "default":"#000"
-             }
-          ]
-       }
-    ]
- }
-
+  "name": "CW Header",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Announcement Bar"
+    },
+    {
+      "type": "richtext",
+      "id": "announcement-bar-text",
+      "label": "Announcement Bar"
+    },
+    {
+      "type": "image_picker",
+      "id": "header_logo",
+      "label": "Header Logo"
+    },
+    {
+      "type": "link_list",
+      "id": "header_menu",
+      "label": "Menu"
+    },
+    {
+      "type": "text",
+      "id": "sale_label",
+      "label": "Sale Label"
+    },
+    {
+      "type": "url",
+      "id": "sale_url",
+      "label": "Select Sale Page"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_sticky_nav",
+      "label": "Enable sticky navigation",
+      "default": false
+    }
+  ],
+  "blocks": [
+    {
+      "type": "privacy-menu",
+      "name": "Privacy Menu",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "header",
+          "content": "Privacy Menu"
+        },
+        {
+          "type": "checkbox",
+          "id": "show-top-bar",
+          "default": true,
+          "label": "Show Top Bar"
+        },
+        {
+          "type": "header",
+          "content": "Navigation"
+        },
+        {
+          "type": "link_list",
+          "id": "top_linklist",
+          "label": "Menu"
+        },
+        {
+          "type": "header",
+          "content": "color"
+        },
+        {
+          "type": "color",
+          "id": "top-bg-color",
+          "label": "Background Color",
+          "default": "#000"
+        },
+        {
+          "type": "color",
+          "id": "top-text-color",
+          "label": "Text Color",
+          "default": "#000"
+        }
+      ]
+    }
+  ]
+}
 {% endschema %}

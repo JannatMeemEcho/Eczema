@@ -3978,7 +3978,7 @@
         "settings": {
           "announcement-bar-text": "<p>Free UK Shipping for Orders Over <strong>£60       <br/>NEW </strong>- Overseas Delivered <span style=\"text-decoration:underline\">Duties Paid</span>  <strong>    </strong></p>",
           "header_logo": "shopify://shop_images/main-logo.png",
-          "header_menu": "new-header-menu",
+          "header_menu": "header-menu-new",
           "sale_label": "Sale",
           "sale_url": "shopify://collections/navigation-sale",
           "enable_sticky_nav": true
