@@ -1,0 +1,191 @@
+{% stylesheet %}
+  .mega-menu__product-card {
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    height: 100%;
+    gap: 16px;
+  }
+
+  .mega-menu__product-card:hover {
+    transform: translateY(-3px);
+  }
+
+  /* Image Wrapper */
+  .mega-menu__product-image-wrapper {
+    display: block;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 242/282;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .mega-menu__product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+
+  .mega-menu__product-card:hover .mega-menu__product-image {
+    transform: scale(1.04);
+  }
+
+  /* Product Info */
+  .mega-menu__product-info {
+    /* padding: 10px 0; */
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .mega-menu__product-vendor {
+    font-size: 11px;
+    text-transform: uppercase;
+    color: #6b7280;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+  }
+
+  .mega-menu__product-price {
+    font-size: 13px;
+    font-weight: 700;
+    color: #0b1e4c;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+  }
+
+  .mega-menu__product-price .price--compare {
+    color: #747474;
+    text-decoration: line-through;
+    font-weight: 400;
+    font-size: 14px;
+  }
+
+  /* Color Swatches */
+  .mega-menu__product-swatches {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .mega-menu__swatch-dot {
+    width: 23px;
+    height: 23px;
+    border-radius: 50%;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: none;
+    box-shadow: 0 0 0 2px #ffffff, 0 0 0 3.5px #e6e6e6, inset 0 0 0 1px rgba(0, 0, 0, 0.1);
+    margin: 3px;
+    transition: box-shadow 0.2s ease;
+  }
+{% endstylesheet %}
+{% if card_product != blank %}
+  <div class="mega-menu__product-card card-{{ serial }}">
+    <!-- Product Image -->
+    <a href="{{ card_product.url }}" class="mega-menu__product-image-wrapper">
+      {% if card_product.featured_image != blank %}
+        <img
+          src="{{ card_product.featured_image | img_url: '400x400', crop: 'center' }}"
+          alt="{{ card_product.featured_image.alt | default: card_product.title | escape }}"
+          width="400"
+          height="400"
+          loading="lazy"
+          class="mega-menu__product-image"
+        >
+      {% else %}
+        {{ 'product-1' | placeholder_svg_tag: 'placeholder-svg' }}
+      {% endif %}
+    </a>
+
+    <!-- Product Info -->
+    <div class="mega-menu__product-info">
+      <h5 class="boost-sd__product-title mega-menu__product-title">
+        <a href="{{ card_product.url }}">{{ card_product.title }}</a>
+      </h5>
+
+      {% comment %}
+        {% if card_product.vendor != blank %}
+          <div class="boost-sd__product-vendor mega-menu__product-vendor">{{ card_product.vendor }}</div>
+        {% endif %}
+      {% endcomment %}
+
+      <!-- Native Lipscore Rating Widget Container -->
+      {%- assign sku_list = card_product.variants | map: 'sku' | join: ';' -%}
+      <div
+        class="lipscore-rating-small"
+        data-ls-product-name="{{ card_product.title | escape }}"
+        data-ls-brand="{{ card_product.vendor | escape }}"
+        data-ls-sku="{{ sku_list | escape }}"
+        data-ls-product-id="{{ card_product.id }}"
+        data-ls-product-url="{{ shop.url }}{{ card_product.url }}"
+        data-ls-image-url="https:{{ card_product.featured_image | img_url: 'master' }}"
+        data-ls-price="{{ card_product.price | money_without_currency }}"
+        data-ls-price-currency="{{ cart.currency.iso_code }}"
+        data-ls-availability="{% if card_product.available %}1{% else %}0{% endif %}"
+      ></div>
+
+      <div class="mega-menu__product-price">
+        {% if card_product.compare_at_price > card_product.price %}
+          <span class="price--sale boost-sd__format-currency">{{ card_product.price | money }}</span>
+          <s class="price--compare">{{ card_product.compare_at_price | money }}</s>
+        {% else %}
+          <span class="boost-sd__format-currency">{{ card_product.price | money }}</span>
+        {% endif %}
+      </div>
+
+      <!-- Color Swatches Logic -->
+      {%- assign swatch_option_name = settings.swatch_option_name | default: 'Color' | downcase -%}
+      {%- for option in card_product.options_with_values -%}
+        {%- assign option_name_downcase = option.name | downcase -%}
+        {%- if option_name_downcase == swatch_option_name
+          or option_name_downcase == 'color'
+          or option_name_downcase == 'colour'
+        -%}
+          <div class="mega-menu__product-swatches">
+            {%- for value in option.values -%}
+              {%- assign color_handle = value | handle -%}
+              <span
+                class="mega-menu__swatch-dot"
+                title="{{ value | escape }}"
+                style="
+                  {% if settings.swatch_method == 'images' %}
+                    background-image: url({{ color_handle | append: '.png' | file_img_url: '40x40', crop: 'center' }});
+                  {% else %}
+                    background-color: {{ color_handle }};
+                  {% endif %}
+                "
+              ></span>
+            {%- endfor -%}
+          </div>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </div>
+{% endif %}
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    // Initialize Lipscore when page loads
+    if (typeof lipscore !== 'undefined' && typeof lipscore.initWidgets === 'function') {
+      lipscore.initWidgets();
+    }
+
+    // Re-initialize Lipscore when hovering over mega menu items (ensures proper star rendering)
+    const navDropdowns = document.querySelectorAll('.eq-header__nav-link-item.has-dropdown');
+    navDropdowns.forEach((item) => {
+      item.addEventListener('mouseenter', () => {
+        if (typeof lipscore !== 'undefined' && typeof lipscore.initWidgets === 'function') {
+          lipscore.initWidgets();
+        }
+      });
+    });
+  });
+</script>

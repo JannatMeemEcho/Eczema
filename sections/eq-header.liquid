@@ -36,8 +36,6 @@
                       <path d="M5.09126 9.17807C4.92139 9.34793 4.83627 9.57101 4.83627 9.79341C4.83627 10.0158 4.92139 10.2389 5.09126 10.4087L12.0143 17.3318C12.3542 17.6719 12.905 17.6716 13.2449 17.3318C13.585 16.9919 13.585 16.4411 13.245 16.1012L6.93727 9.79341L13.2449 3.48575C13.2449 3.48574 13.2449 3.48576 13.2449 3.48575C13.5851 3.1458 13.5847 2.59501 13.245 2.25508C12.9051 1.91495 12.3543 1.91501 12.0143 2.25503L5.09126 9.17807Z" fill="currentColor"/>
                       <path d="M13.2449 3.48575L6.93727 9.79341L13.245 16.1012C13.585 16.4411 13.585 16.9919 13.2449 17.3318C12.905 17.6716 12.3542 17.6719 12.0143 17.3318L5.09126 10.4087C4.92139 10.2389 4.83627 10.0158 4.83627 9.79341C4.83627 9.57101 4.92139 9.34793 5.09126 9.17807L12.0143 2.25503C12.3543 1.91501 12.9051 1.91495 13.245 2.25508C13.5847 2.59501 13.5851 3.1458 13.2449 3.48575ZM13.2449 3.48575C13.2449 3.48574 13.2449 3.48576 13.2449 3.48575Z" stroke="currentColor" stroke-width="0.356044"/>
                     </svg>
-
-                    {% comment %} <img src="{{ 'cw-back-arrow.svg' | file_url}}" height="" width="" alt="back Arrow"> {% endcomment %}
                     {{ link.title }}
                   </button>
 
@@ -61,33 +59,36 @@
                       {% endfor %}
                     </div>
 
-                    <!-- Column 3: Featured Best Sellers Block (Desktop Design) -->
-                    {% assign featured_collection = collections[section.settings.mega_menu_collection] %}
-                    {% if featured_collection != blank %}
+                    <!-- Column 3: Dynamic Category Best Sellers -->
+                    {% assign dynamic_collection = link.object %}
+
+                    {% if link.type == 'collection_link'
+                      and dynamic_collection != blank
+                      and dynamic_collection.products.size > 0
+                    %}
+                      <!-- Dynamic Category Best Sellers -->
                       <div class="mega-menu__featured">
                         <div class="mega-menu__featured-header">
                           <h3>Best Sellers</h3>
-                          <a href="{{ featured_collection.url }}" class="view-all-link">View All &rarr;</a>
+                          <a href="{{ dynamic_collection.url }}" class="view-all-link">View All &rarr;</a>
                         </div>
                         <div class="mega-menu__products-grid">
-                          {% for product in featured_collection.products limit: 4 %}
-                            <div class="mega-menu__product-card">
-                              <a href="{{ product.url }}" class="mega-menu__product-image">
-                                <img
-                                  src="{{ product.featured_image | img_url: '300x' }}"
-                                  height=""
-                                  width=""
-                                  alt="{{ product.title | escape }}"
-                                  loading="lazy"
-                                >
-                              </a>
-                              <h5 class="mega-menu__product-title">
-                                <a href="{{ product.url }}">{{ product.title }}</a>
-                              </h5>
-                              <div class="mega-menu__product-price">
-                                {{ product.price | money }}
-                              </div>
-                            </div>
+                          {% for product in dynamic_collection.products limit: 4 %}
+                            {% render 'mega-menu-product-card', card_product: product, serial: forloop.index %}
+                          {% endfor %}
+                        </div>
+                      </div>
+
+                    {% elsif section.settings.mega_menu_product_list != blank %}
+                      <!-- Fallback to Custom Product List Setting -->
+                      <div class="mega-menu__featured">
+                        <div class="mega-menu__featured-header">
+                          <h3>Best Sellers</h3>
+                          <a href="/collections/all" class="view-all-link">View All &rarr;</a>
+                        </div>
+                        <div class="mega-menu__products-grid">
+                          {% for product in section.settings.mega_menu_product_list %}
+                            {% render 'mega-menu-product-card', card_product: product, serial: forloop.index %}
                           {% endfor %}
                         </div>
                       </div>
@@ -98,6 +99,7 @@
             </li>
           {% endfor %}
         </ul>
+
         {% if section.settings.sale_label != '' %}
           <div class="eq-header__nav-link-item">
             <a href="{{ section.settings.sale_url }}" class="button__sale">
@@ -110,6 +112,7 @@
           </div>
         {% endif %}
       </nav>
+
       <div class="eq-header__account-wrap">
         <div class="eq-header__account eq-header__search-icon">
           <a href="/search"><img src="{{ 'icon-search.svg' | file_url }}" alt="Icon Search" /></a>
@@ -121,11 +124,6 @@
           <a href="javascript:void(0)"><img src="{{ 'icon-menu.svg' | file_url }}" alt="Icon Menu" /></a>
         </div>
       </div>
-      {% comment %}
-        <div class="eq-header__right">
-
-        </div>
-      {% endcomment %}
     </div>
   </div>
 </header>
@@ -277,6 +275,23 @@
   .sale_page_div { margin-right: 24px; }
   .utils__item.customer-account { margin: 0 16px; }
 
+
+  .mega-menu__products-grid .card-4,
+  .mega-menu__products-grid .card-3{
+    display:none
+  }
+  @media screen and (min-width: 1025px) {
+    .mega-menu__products-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr) !important;
+      gap: 16px !important;
+    }
+
+    .mega-menu__products-grid .card-4{
+      display:flex !important
+    }
+  }
+
   /* --- DESKTOP MEGA MENU STYLES --- */
   @media screen and (min-width: 992px) {
     .eq-header {
@@ -302,12 +317,11 @@
       z-index: 99;
       display: block !important;
     }
-    /* Hide sub-menu by default */
+
     .eq-header__sub-menu.mega-menu-container {
       transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out !important;
     }
 
-    /* Show menu when JS adds .is-hovered class */
     .eq-header__nav-link > li.has-dropdown.is-hovered .eq-header__sub-menu.mega-menu-container {
       opacity: 1;
       visibility: visible;
@@ -320,8 +334,8 @@
 
     .mega-menu-inner {
       display: grid;
-      grid-template-columns: 260px 1fr;
-      gap: 30px;
+      grid-template-columns: 220px 1fr;
+      gap: 24px;
       align-items: start;
     }
     .mega-menu__column{
@@ -375,34 +389,40 @@
     .nav-shop-all a{
         font-weight: 700 !important;
     }
+
     /* Featured Products (Best Sellers) */
     .mega-menu__featured-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 16px;
     }
 
     .mega-menu__featured-header h3 {
-      font-size: 16px;
-      font-weight: 700;
-      color: #0B1E4D;
+      font-size: 18px;
+      line-height: 24px;
+      font-weight: 600;
+      color: #757575;
       margin: 0;
     }
 
     .mega-menu__featured-header .view-all-link {
-      font-size: 14px;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 20px;
+      letter-spacing: 0%;
+      vertical-align: middle;
       color: #0B1E4D;
       text-decoration: none;
-      font-weight: 600;
     }
 
     .mega-menu__products-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
     }
-
+    .mega-menu__products-grid .card-3{
+      display:flex !important;
+    }
     .mega-menu__product-card {
       text-align: left;
     }
@@ -416,8 +436,7 @@
 
     .mega-menu__product-title {
       font-size: 13px;
-      margin: 8px 0 4px;
-      line-height: 1.3;
+      line-height: 1.3 !important;
       font-weight: 600;
     }
 
@@ -435,6 +454,12 @@
     .back-to-menu {
       display: none;
     }
+    .mega-menu__featured {
+      padding-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
   }
 
   /* --- Mobile Layout Adjustments --- */
@@ -443,7 +468,12 @@
       display: block;
     }
     .mega-menu__featured {
-      display: none; /* Hides product cards on mobile drawer */
+      {% comment %} display: none; /* Hides product cards on mobile drawer */ {% endcomment %}
+    }
+    .mega-menu__products-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
     }
   }
 
@@ -539,6 +569,13 @@
       "id": "enable_sticky_nav",
       "label": "Enable sticky navigation",
       "default": false
+    },
+    {
+      "type": "product_list",
+      "id": "mega_menu_product_list",
+      "label": "Mega Menu Featured Products",
+      "limit": 4,
+      "info": "Select up to 4 specific products to display in the mega menu for fallback."
     }
   ],
   "blocks": [

@@ -439,7 +439,8 @@
         display: block;
     }
 
-    .eq-header__nav-link>li:hover>a,.eq-header__nav .button__sale:hover{
+    .eq-header__nav-link>li:hover>a,
+    .eq-header__nav .button__sale:hover {
         font-weight: 700;
     }
 
@@ -470,6 +471,12 @@
 @media only screen and (max-width: 575px) {
     .eq-header__nav {
         width: 100%;
+    }
+}
+
+@media only screen and (min-width: 1440px) {
+    .eq-header .cus-container {
+        max-width: 1260px !important;
     }
 }
 
