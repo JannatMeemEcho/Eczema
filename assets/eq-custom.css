@@ -378,6 +378,7 @@
         font-size: 18px;
         color: var(--color-primary);
         margin: 20px 0 8px;
+        display: none;
     }
 }
 

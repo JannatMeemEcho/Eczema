@@ -3982,11 +3982,18 @@
           "sale_label": "Sale",
           "sale_url": "shopify://collections/navigation-sale",
           "enable_sticky_nav": true,
+          "feature_label": "Best Sellers",
           "mega_menu_product_list": [
             "no-elastic-socks-100-organic-cotton",
             "eczema-gloves-adult-2-pairs-100-organic-cotton",
             "ankle-socks-100-organic-cotton",
             "mid-rise-briefs"
+          ],
+          "blog_label": "Featured Article",
+          "mega_menu_article_list": [
+            "clothing-for-eczema/why-we-designed-our-own-bras-instead-of-selling-someone-else-s",
+            "allergies-eczema-triggers/summer-eczema-why-heat-makes-worse",
+            "allergies-eczema-triggers/could-household-allergens-be-affecting-your-skin"
           ]
         }
       },

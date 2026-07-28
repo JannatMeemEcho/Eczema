@@ -71,6 +71,7 @@
 
   /* Color Swatches */
   .mega-menu__product-swatches {
+    padding: 5px 0;
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
@@ -110,15 +111,9 @@
 
     <!-- Product Info -->
     <div class="mega-menu__product-info">
-      <h5 class="boost-sd__product-title mega-menu__product-title">
+      <h5 class="mega-menu__product-title">
         <a href="{{ card_product.url }}">{{ card_product.title }}</a>
       </h5>
-
-      {% comment %}
-        {% if card_product.vendor != blank %}
-          <div class="boost-sd__product-vendor mega-menu__product-vendor">{{ card_product.vendor }}</div>
-        {% endif %}
-      {% endcomment %}
 
       <!-- Native Lipscore Rating Widget Container -->
       {%- assign sku_list = card_product.variants | map: 'sku' | join: ';' -%}

@@ -77,7 +77,7 @@
                           </div>
                           <div class="mega-menu__articles-grid">
                             {% for article in section.settings.mega_menu_article_list %}
-                              <div class="mega-menu__article-card">
+                              <div class="mega-menu__article-card article-card-{{  forloop.index }}">
                                 <a href="{{ article.url }}" class="mega-menu__article-image-wrapper">
                                   {% if article.image %}
                                     <img
@@ -111,7 +111,8 @@
                       <div class="mega-menu__featured">
                         <div class="mega-menu__featured-header">
                           <h3>{{- section.settings.feature_label }}</h3>
-                          <a href="{{ dynamic_collection.url }}" class="view-all-link">View All
+                          <a href="{{ dynamic_collection.url }}" class="view-all-link"
+                            >View All
                             {% render 'view-more-arrow' %}
                           </a>
                         </div>
@@ -141,19 +142,18 @@
               {% endif %}
             </li>
           {% endfor %}
+          {% if section.settings.sale_label != '' %}
+            <div class="eq-header__nav-link-item">
+              <a href="{{ section.settings.sale_url }}" class="button__sale">
+                {{- section.settings.sale_label }}
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9.72034 1.3335H12.0337C13.2748 1.3335 13.8954 1.3335 14.2809 1.71906C14.6665 2.10462 14.6665 2.72518 14.6665 3.96628V6.27966C14.6665 7.08676 14.6665 7.49036 14.5162 7.85323C14.3659 8.2161 14.0805 8.50143 13.5098 9.07216L9.88973 12.6922C8.5733 14.0086 7.91517 14.6668 7.09724 14.6668C6.2793 14.6668 5.62117 14.0086 4.30477 12.6922L3.30777 11.6952C1.99137 10.3788 1.33317 9.7207 1.33317 8.90276C1.33317 8.08483 1.99137 7.4267 3.30777 6.11027L6.92784 2.49018C7.49857 1.91947 7.7839 1.63411 8.14677 1.4838C8.50964 1.3335 8.91324 1.3335 9.72034 1.3335Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                  <path d="M10.8745 4.92367H11.0412M10.7078 4.92367C10.7078 5.10776 10.8571 5.257 11.0412 5.257C11.2253 5.257 11.3745 5.10776 11.3745 4.92367C11.3745 4.73957 11.2253 4.59033 11.0412 4.59033C10.8571 4.59033 10.7078 4.73957 10.7078 4.92367Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          {% endif %}
         </ul>
-
-        {% if section.settings.sale_label != '' %}
-          <div class="eq-header__nav-link-item">
-            <a href="{{ section.settings.sale_url }}" class="button__sale">
-              {{- section.settings.sale_label }}
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M9.72034 1.3335H12.0337C13.2748 1.3335 13.8954 1.3335 14.2809 1.71906C14.6665 2.10462 14.6665 2.72518 14.6665 3.96628V6.27966C14.6665 7.08676 14.6665 7.49036 14.5162 7.85323C14.3659 8.2161 14.0805 8.50143 13.5098 9.07216L9.88973 12.6922C8.5733 14.0086 7.91517 14.6668 7.09724 14.6668C6.2793 14.6668 5.62117 14.0086 4.30477 12.6922L3.30777 11.6952C1.99137 10.3788 1.33317 9.7207 1.33317 8.90276C1.33317 8.08483 1.99137 7.4267 3.30777 6.11027L6.92784 2.49018C7.49857 1.91947 7.7839 1.63411 8.14677 1.4838C8.50964 1.3335 8.91324 1.3335 9.72034 1.3335Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-                <path d="M10.8745 4.92367H11.0412M10.7078 4.92367C10.7078 5.10776 10.8571 5.257 11.0412 5.257C11.2253 5.257 11.3745 5.10776 11.3745 4.92367C11.3745 4.73957 11.2253 4.59033 11.0412 4.59033C10.8571 4.59033 10.7078 4.73957 10.7078 4.92367Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-          </div>
-        {% endif %}
       </nav>
 
       <div class="eq-header__account-wrap">
@@ -170,7 +170,6 @@
     </div>
   </div>
 </header>
-
 {% if section.settings.enable_sticky_nav %}
   <style>
     :root {
@@ -194,27 +193,41 @@
       const dropdownItems = document.querySelectorAll('.eq-header__nav-link > li.has-dropdown');
       let leaveTimeout;
 
+      const overlay = document.querySelector('.mega-menu-overlay');
+
       dropdownItems.forEach((item) => {
         item.addEventListener('mouseenter', function () {
-          console.log('enter----------1');
-          // Only run desktop hover-delay logic on screens wider than 991px
           if (window.innerWidth > 991) {
-            clearTimeout(leaveTimeout); // Clear any pending close timer
-            dropdownItems.forEach((el) => el.classList.remove('is-hovered')); // Close other active menus immediately
-            this.classList.add('is-hovered'); // Keep current menu open
+            clearTimeout(leaveTimeout); // Clear close delay
+            dropdownItems.forEach((el) => el.classList.remove('is-hovered')); // Close siblings
+
+            this.classList.add('is-hovered');
+            if (overlay) overlay.classList.add('is-active'); // Show overlay
           }
         });
 
         item.addEventListener('mouseleave', function () {
           if (window.innerWidth > 991) {
-            // Set a 300ms delay before closing the menu
             leaveTimeout = setTimeout(() => {
-              console.log('closing----------1');
               this.classList.remove('is-hovered');
-            }, 500);
+
+              // Check if any other dropdown is active before hiding overlay
+              const hasActiveDropdown = document.querySelector('.eq-header__nav-link > li.has-dropdown.is-hovered');
+              if (!hasActiveDropdown && overlay) {
+                overlay.classList.remove('is-active'); // Hide overlay
+              }
+            }, 300);
           }
         });
       });
+
+      // Optional: Close menu & overlay if user clicks directly on overlay
+      if (overlay) {
+        overlay.addEventListener('click', function () {
+          dropdownItems.forEach((el) => el.classList.remove('is-hovered'));
+          overlay.classList.remove('is-active');
+        });
+      }
 
       const headerSection = document.getElementById('shopify-section-{{ section.id }}');
       if (!headerSection) return;
@@ -323,6 +336,7 @@
   .mega-menu__products-grid .card-3{
     display:none
   }
+
   @media screen and (min-width: 1025px) {
     .mega-menu__products-grid {
       display: grid;
@@ -347,12 +361,11 @@
 
     .eq-header__sub-menu.mega-menu-container {
       position: absolute;
-      top: 100%;
+      top: 99%;
       left: 0;
       width: 100%;
       background: #ffffff;
-      box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.08);
-      border-top: 1px solid #E5E7EB;
+      border-top: 2px solid #E5E7EB;
       padding: 24px 0;
       opacity: 0;
       visibility: hidden;
@@ -434,11 +447,6 @@
     }
 
     /* Featured Products (Best Sellers) */
-    .mega-menu__featured-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
 
     .mega-menu__featured-header h3 {
       font-size: 18px;
@@ -477,28 +485,13 @@
       object-fit: cover;
     }
 
-    .mega-menu__product-title {
-      font-size: 13px;
-      line-height: 1.3 !important;
-      font-weight: 600;
-    }
-
-    .mega-menu__product-title a {
-      color: #0B1E4D;
-      text-decoration: none;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      word-break: break-word;
-    }
 
     .back-to-menu {
       display: none;
     }
     .mega-menu__featured {
       padding-top: 12px;
+      padding-bottom: 16px;
       display: flex;
       flex-direction: column;
       gap: 12px;
@@ -509,14 +502,30 @@
   @media(max-width:991px){
     .mega-menu-inner {
       display: block;
-    }
-    .mega-menu__featured {
-      {% comment %} display: none; /* Hides product cards on mobile drawer */ {% endcomment %}
+      padding: 0;
     }
     .mega-menu__products-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 16px;
+    }
+    .mega-menu__columns{
+      margin-bottom:16px
+    }
+    .mega-menu__featured {
+        margin-bottom: 16px;
+    }
+    .mega-menu__featured-header .view-all-link,
+    .mega-menu__article-read-more{
+      text-decoration: underline !important;
+    }
+    .mega-menu__featured-header .view-all-link svg,
+    .mega-menu__article-read-more svg{
+      display:none
+    }
+    .mega-menu__article-title {
+      font-weight: 500;
+      margin: 0 0 5px 0;
     }
   }
 
