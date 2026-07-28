@@ -3981,7 +3981,13 @@
           "header_menu": "header-menu-new",
           "sale_label": "Sale",
           "sale_url": "shopify://collections/navigation-sale",
-          "enable_sticky_nav": true
+          "enable_sticky_nav": true,
+          "mega_menu_product_list": [
+            "no-elastic-socks-100-organic-cotton",
+            "eczema-gloves-adult-2-pairs-100-organic-cotton",
+            "ankle-socks-100-organic-cotton",
+            "mid-rise-briefs"
+          ]
         }
       },
       "eq-footer": {

@@ -61,8 +61,49 @@
 
                     <!-- Column 3: Dynamic Category Best Sellers -->
                     {% assign dynamic_collection = link.object %}
+                    <!-- Column 3: Dynamic Best Sellers OR Blog Posts -->
+                    {% assign link_title_downcase = link.title | downcase %}
 
-                    {% if link.type == 'collection_link'
+                    {% if link_title_downcase == 'blog' or link.type == 'blog_link' %}
+                      <!-- Featured Blog Posts Section -->
+                      {% if section.settings.mega_menu_article_list != blank %}
+                        <div class="mega-menu__featured mega-menu__featured--blogs">
+                          <div class="mega-menu__featured-header">
+                            <h3>Featured Article</h3>
+                            <a href="{{ link.url }}" class="view-all-link">
+                              View All
+                              {% render 'view-more-arrow' %}
+                            </a>
+                          </div>
+                          <div class="mega-menu__articles-grid">
+                            {% for article in section.settings.mega_menu_article_list %}
+                              <div class="mega-menu__article-card">
+                                <a href="{{ article.url }}" class="mega-menu__article-image-wrapper">
+                                  {% if article.image %}
+                                    <img
+                                      src="{{ article.image | img_url: '400x230', crop: 'center' }}"
+                                      alt="{{ article.image.alt | default: article.title | escape }}"
+                                      loading="lazy"
+                                      width="400"
+                                      height="230"
+                                      class="mega-menu__article-image"
+                                    >
+                                  {% endif %}
+                                </a>
+                                <h5 class="mega-menu__article-title">
+                                  <a href="{{ article.url }}">{{ article.title }}</a>
+                                </h5>
+                                <a href="{{ article.url }}" class="mega-menu__article-read-more">
+                                  Read article
+                                  {% render 'view-more-arrow' %}
+                                </a>
+                              </div>
+                            {% endfor %}
+                          </div>
+                        </div>
+                      {% endif %}
+
+                    {% elsif link.type == 'collection_link'
                       and dynamic_collection != blank
                       and dynamic_collection.products.size > 0
                     %}
@@ -70,7 +111,9 @@
                       <div class="mega-menu__featured">
                         <div class="mega-menu__featured-header">
                           <h3>Best Sellers</h3>
-                          <a href="{{ dynamic_collection.url }}" class="view-all-link">View All &rarr;</a>
+                          <a href="{{ dynamic_collection.url }}" class="view-all-link">View All
+                            {% render 'view-more-arrow' %}
+                          </a>
                         </div>
                         <div class="mega-menu__products-grid">
                           {% for product in dynamic_collection.products limit: 4 %}
@@ -84,7 +127,7 @@
                       <div class="mega-menu__featured">
                         <div class="mega-menu__featured-header">
                           <h3>Best Sellers</h3>
-                          <a href="/collections/all" class="view-all-link">View All &rarr;</a>
+                          <a href="/collections/all" class="view-all-link">View All {% render 'view-more-arrow' %}</a>
                         </div>
                         <div class="mega-menu__products-grid">
                           {% for product in section.settings.mega_menu_product_list %}
@@ -443,12 +486,12 @@
     .mega-menu__product-title a {
       color: #0B1E4D;
       text-decoration: none;
-    }
-
-    .mega-menu__product-price {
-      font-size: 13px;
-      font-weight: 700;
-      color: #0B1E4D;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      word-break: break-word;
     }
 
     .back-to-menu {
@@ -576,6 +619,13 @@
       "label": "Mega Menu Featured Products",
       "limit": 4,
       "info": "Select up to 4 specific products to display in the mega menu for fallback."
+    },
+    {
+      "type": "article_list",
+      "id": "mega_menu_article_list",
+      "label": "Mega Menu Featured Blog Posts",
+      "limit": 3,
+      "info": "Select up to 3 articles to display when hovering over the Blog menu item."
     }
   ],
   "blocks": [

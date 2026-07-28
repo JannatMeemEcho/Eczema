@@ -52,12 +52,14 @@
   }
 
   .mega-menu__product-price {
-    font-size: 13px;
     font-weight: 700;
+    color: #0b1e4d;
+    font-size: 20px;
     color: #0b1e4c;
-    display: flex;
-    gap: 6px;
-    align-items: center;
+    line-height: 28px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: capitalize;
   }
 
   .mega-menu__product-price .price--compare {
@@ -135,10 +137,10 @@
 
       <div class="mega-menu__product-price">
         {% if card_product.compare_at_price > card_product.price %}
-          <span class="price--sale boost-sd__format-currency">{{ card_product.price | money }}</span>
+          <span class="price--sale">{{ card_product.price | money }}</span>
           <s class="price--compare">{{ card_product.compare_at_price | money }}</s>
         {% else %}
-          <span class="boost-sd__format-currency">{{ card_product.price | money }}</span>
+          <span class="">{{ card_product.price | money }}</span>
         {% endif %}
       </div>
 
