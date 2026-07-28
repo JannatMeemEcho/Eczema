@@ -69,7 +69,7 @@
                       {% if section.settings.mega_menu_article_list != blank %}
                         <div class="mega-menu__featured mega-menu__featured--blogs">
                           <div class="mega-menu__featured-header">
-                            <h3>Featured Article</h3>
+                            <h3>{{- section.settings.blog_label }}</h3>
                             <a href="{{ link.url }}" class="view-all-link">
                               View All
                               {% render 'view-more-arrow' %}
@@ -110,7 +110,7 @@
                       <!-- Dynamic Category Best Sellers -->
                       <div class="mega-menu__featured">
                         <div class="mega-menu__featured-header">
-                          <h3>Best Sellers</h3>
+                          <h3>{{- section.settings.feature_label }}</h3>
                           <a href="{{ dynamic_collection.url }}" class="view-all-link">View All
                             {% render 'view-more-arrow' %}
                           </a>
@@ -614,11 +614,23 @@
       "default": false
     },
     {
+      "type": "text",
+      "id": "feature_label",
+      "label": "Featur Label",
+      "default": "Best Sellers"
+    },
+    {
       "type": "product_list",
       "id": "mega_menu_product_list",
       "label": "Mega Menu Featured Products",
       "limit": 4,
       "info": "Select up to 4 specific products to display in the mega menu for fallback."
+    },
+    {
+      "type": "text",
+      "id": "blog_label",
+      "label": "Blog Label",
+      "default": "Featured Article"
     },
     {
       "type": "article_list",
