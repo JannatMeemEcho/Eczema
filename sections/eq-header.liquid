@@ -71,7 +71,7 @@
                           <div class="mega-menu__featured-header">
                             <h3>{{- section.settings.blog_label }}</h3>
                             <a href="{{ link.url }}" class="view-all-link">
-                              View All
+                              {{ 'general.accessibility_labels.view-all' | t }}
                               {% render 'view-more-arrow' %}
                             </a>
                           </div>
@@ -94,7 +94,7 @@
                                   <a href="{{ article.url }}">{{ article.title }}</a>
                                 </h5>
                                 <a href="{{ article.url }}" class="mega-menu__article-read-more">
-                                  Read article
+                                  {{ 'general.accessibility_labels.read_article' | t }}
                                   {% render 'view-more-arrow' %}
                                 </a>
                               </div>
@@ -112,7 +112,7 @@
                         <div class="mega-menu__featured-header">
                           <h3>{{- section.settings.feature_label }}</h3>
                           <a href="{{ dynamic_collection.url }}" class="view-all-link"
-                            >View All
+                            >{{ 'general.accessibility_labels.view-all' | t }}
                             {% render 'view-more-arrow' %}
                           </a>
                         </div>
@@ -127,8 +127,8 @@
                       <!-- Fallback to Custom Product List Setting -->
                       <div class="mega-menu__featured">
                         <div class="mega-menu__featured-header">
-                          <h3>Best Sellers</h3>
-                          <a href="/collections/all" class="view-all-link">View All {% render 'view-more-arrow' %}</a>
+                          <h3>{{- section.settings.feature_label }}</h3>
+                          <a href="/collections/all?sort=best-selling" class="view-all-link">{{ 'general.accessibility_labels.view-all' | t }} {% render 'view-more-arrow' %}</a>
                         </div>
                         <div class="mega-menu__products-grid">
                           {% for product in section.settings.mega_menu_product_list %}
@@ -137,6 +137,12 @@
                         </div>
                       </div>
                     {% endif %}
+                  </div>
+                  <div class="eq-header__sub-menu-footer">
+                    <a href="/collections/all?sort=best-selling" class="shop-all-button">
+                      {% render 'bag-icon' %}
+                      <span>{{ 'general.accessibility_labels.shop-all' | t }}</span>
+                    </a>
                   </div>
                 </div>
               {% endif %}
@@ -510,10 +516,12 @@
       gap: 16px;
     }
     .mega-menu__columns{
-      margin-bottom:16px
+      margin-bottom:16px;
+      padding: 0 16px;
     }
     .mega-menu__featured {
-        margin-bottom: 16px;
+      margin-bottom: 16px;
+      padding: 0 16px;
     }
     .mega-menu__featured-header .view-all-link,
     .mega-menu__article-read-more{

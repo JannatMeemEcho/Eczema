@@ -38,6 +38,9 @@
       "page": "Page {{ page }}"
     },
     "accessibility_labels": {
+      "read_article":"Read article",
+      "shop-all":"Shop All",
+      "view-all":"View All",
       "close": "Close",
       "previous": "Previous",
       "next": "Next",
