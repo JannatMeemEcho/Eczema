@@ -131,7 +131,7 @@
       "settings": {
         "variant_qty": "10",
         "short_desc": "Our bestselling Adult Eczema Scratch Mitten T is designed to help break the scratch-itch cycle, reduce itching and help you sleep better at night.",
-        "offer_text": "<p>Get <strong><a href=\"#bundler-target-element\" class=\"scrollTo\">10% off*</a></strong> when you buy two or more items from this range.</p>",
+        "offer_text": "<p>Get <strong><a href=\"#bundler-target-element\">10% off*</a></strong> when you buy two or more items from this range.</p>",
         "offer_percentage": "",
         "offer_text2": "",
         "offer_text_link": "See below",

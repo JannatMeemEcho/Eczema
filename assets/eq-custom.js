@@ -1,7 +1,8 @@
 $(document).ready(function () {
     // Header js start here
     $(document).on('click', '.js-header-humberger', function () {
-        $(this).parents('.eq-header__right').find('.eq-header__nav').toggleClass('open-sidebar');
+        // $(this).parents('.eq-header__right').find('.eq-header__nav').toggleClass('open-sidebar');
+        $(this).parents('.eq-header__wrap').find('.eq-header__nav').toggleClass('open-sidebar');
         $('body').toggleClass('scroll-hide')
         $(this).toggleClass('active');
     });
